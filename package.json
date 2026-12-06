@@ -1,0 +1,15 @@
+{
+  "name": "cork-vagas",
+  "version": "1.0.0",
+  "type": "module",
+  "private": true,
+  "description": "Radar de Vagas em Cork para cleaner, kitchen porter, housekeeper, estoque e lavanderia.",
+  "scripts": {
+    "collect": "node scripts/collect.mjs",
+    "start": "node scripts/serve.mjs",
+    "test": "node --test scripts/test-pipeline.mjs"
+  },
+  "dependencies": {
+    "cheerio": "^1.0.0"
+  }
+}

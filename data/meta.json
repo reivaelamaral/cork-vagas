@@ -1,0 +1,73 @@
+{
+  "updatedAt": "2026-12-06T17:05:33.081Z",
+  "totalJobs": 66,
+  "newToday": 66,
+  "partTimeOrFlexible": 26,
+  "highChanceCount": 33,
+  "duplicatesRemoved": 33,
+  "sources": [
+    {
+      "id": "jobsie",
+      "name": "Jobs.ie",
+      "requiresKey": false,
+      "status": "ok",
+      "rawCount": 62,
+      "acceptedCount": 13,
+      "message": "13 vagas de Cork aproveitadas (de 62 lidas)"
+    },
+    {
+      "id": "simplyhired",
+      "name": "SimplyHired.ie",
+      "requiresKey": false,
+      "status": "ok",
+      "rawCount": 74,
+      "acceptedCount": 38,
+      "message": "38 vagas de Cork aproveitadas (de 74 lidas)"
+    },
+    {
+      "id": "talent",
+      "name": "Talent.com Ireland",
+      "requiresKey": false,
+      "status": "ok",
+      "rawCount": 89,
+      "acceptedCount": 36,
+      "message": "36 vagas de Cork aproveitadas (de 89 lidas)"
+    },
+    {
+      "id": "linkedin",
+      "name": "LinkedIn Jobs (Público)",
+      "requiresKey": false,
+      "status": "ok",
+      "rawCount": 50,
+      "acceptedCount": 16,
+      "message": "16 vagas de Cork aproveitadas (de 50 lidas)"
+    },
+    {
+      "id": "adzuna",
+      "name": "Adzuna Ireland",
+      "requiresKey": true,
+      "status": "unconfigured",
+      "rawCount": 0,
+      "acceptedCount": 0,
+      "message": "Chave gratuita ainda não configurada"
+    },
+    {
+      "id": "jooble",
+      "name": "Jooble Ireland",
+      "requiresKey": true,
+      "status": "unconfigured",
+      "rawCount": 0,
+      "acceptedCount": 0,
+      "message": "Chave gratuita ainda não configurada"
+    },
+    {
+      "id": "careerjet",
+      "name": "Careerjet Ireland",
+      "requiresKey": true,
+      "status": "unconfigured",
+      "rawCount": 0,
+      "acceptedCount": 0,
+      "message": "Chave gratuita ainda não configurada"
+    }
+  ]
+}

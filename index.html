@@ -1,0 +1,280 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0, viewport-fit=cover" />
+  <title>Radar de Vagas · Cork</title>
+  <meta name="theme-color" content="#0f766e" />
+  <meta name="apple-mobile-web-app-capable" content="yes" />
+  <meta name="apple-mobile-web-app-status-bar-style" content="default" />
+  <meta name="apple-mobile-web-app-title" content="Vagas Cork" />
+  <link rel="manifest" href="manifest.webmanifest" />
+  <link rel="icon" type="image/svg+xml" href="icon.svg" />
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link
+    href="https://fonts.googleapis.com/css2?family=JetBrains+Mono:wght@500;600&family=Plus+Jakarta+Sans:wght@400;500;600;700&display=swap"
+    rel="stylesheet"
+  />
+  <link rel="stylesheet" href="styles.css" />
+</head>
+<body>
+  <div class="page-shell">
+    <!-- HEADER -->
+    <header class="top-header">
+      <div class="brand-row">
+        <div class="brand-badge" aria-hidden="true">
+          <img src="icon.svg" alt="" width="36" height="36" />
+        </div>
+        <div class="brand-copy">
+          <h1 class="page-title">Radar de Vagas · Cork</h1>
+          <p class="page-subtitle" id="header-meta" aria-live="polite">
+            Carregando vagas de Cork...
+          </p>
+        </div>
+      </div>
+
+      <div class="header-actions">
+        <span class="auto-badge" id="auto-mode-badge" hidden>
+          Atualização diária automática
+        </span>
+        <button type="button" class="btn btn-primary" id="btn-refresh">
+          Buscar vagas agora
+        </button>
+        <button type="button" class="btn btn-secondary" id="btn-sources">
+          Sites e Backup
+        </button>
+      </div>
+    </header>
+
+    <!-- STATUS MESSAGE -->
+    <div class="status-banner" id="status-banner" role="status" aria-live="polite" hidden></div>
+
+    <!-- KPI CARDS -->
+    <section class="kpi-grid" aria-label="Resumo das vagas">
+      <button type="button" class="kpi-card" data-kpi="new">
+        <span class="kpi-label">Novas hoje</span>
+        <strong class="kpi-value" id="kpi-new">0</strong>
+        <span class="kpi-hint">Toque para filtrar</span>
+      </button>
+
+      <button type="button" class="kpi-card" data-kpi="part-time">
+        <span class="kpi-label">Part-time / Flexível</span>
+        <strong class="kpi-value" id="kpi-parttime">0</strong>
+        <span class="kpi-hint">Boas para estudante</span>
+      </button>
+
+      <button type="button" class="kpi-card" data-kpi="high">
+        <span class="kpi-label">Alta chance</span>
+        <strong class="kpi-value" id="kpi-high">0</strong>
+        <span class="kpi-hint">Sem alertas pesados</span>
+      </button>
+
+      <button type="button" class="kpi-card" data-kpi="applied">
+        <span class="kpi-label">Já me candidatei</span>
+        <strong class="kpi-value" id="kpi-applied">0</strong>
+        <span class="kpi-hint">Acompanhar respostas</span>
+      </button>
+    </section>
+
+    <!-- FILTER BAR -->
+    <section class="filter-panel" aria-label="Filtros de busca">
+      <div class="category-pills" role="group" aria-label="Tipo de vaga e currículo">
+        <button type="button" class="pill is-active" data-cv="all">Todas</button>
+        <button type="button" class="pill" data-cv="cleaner">Cleaner (CV 01)</button>
+        <button type="button" class="pill" data-cv="kitchen-porter">Kitchen Porter (CV 02)</button>
+        <button type="button" class="pill" data-cv="housekeeper">Housekeeper (CV 03)</button>
+        <button type="button" class="pill" data-cv="warehouse">Estoque (CV 04)</button>
+        <button type="button" class="pill" data-cv="laundry">Lavanderia (CV 05)</button>
+      </div>
+
+      <div class="controls-grid">
+        <div class="field-group field-search">
+          <label class="field-label" for="search-input">Buscar palavra, empresa ou bairro</label>
+          <input
+            type="search"
+            id="search-input"
+            class="control-input"
+            placeholder="Ex: Douglas, hotel, morning, dishwasher..."
+          />
+        </div>
+
+        <div class="field-group">
+          <label class="field-label" for="schedule-select">Horário</label>
+          <select id="schedule-select" class="control-select">
+            <option value="all">Todos os horários</option>
+            <option value="pt-flex">Part-time ou Flexível</option>
+            <option value="part-time">Só Part-time</option>
+            <option value="flexible">Só Flexível</option>
+            <option value="full-time">Full-time</option>
+          </select>
+        </div>
+
+        <div class="field-group">
+          <label class="field-label" for="zone-select">Local em Cork</label>
+          <select id="zone-select" class="control-select">
+            <option value="all">Toda Cork</option>
+            <option value="city">Só Cork City</option>
+            <option value="county">Cidades vizinhas</option>
+          </select>
+        </div>
+
+        <div class="field-group">
+          <label class="field-label" for="status-select">Sua lista</label>
+          <select id="status-select" class="control-select">
+            <option value="active">Ativas (sem descartadas)</option>
+            <option value="only-new">Só Novas de hoje</option>
+            <option value="saved">Salvas para depois</option>
+            <option value="applied">Já me candidatei</option>
+            <option value="interview">Entrevista</option>
+            <option value="discarded">Descartadas</option>
+            <option value="all">Todas</option>
+          </select>
+        </div>
+
+        <div class="field-group">
+          <label class="field-label" for="sort-select">Ordem</label>
+          <select id="sort-select" class="control-select">
+            <option value="fit">Maior chance real</option>
+            <option value="recent">Mais recentes</option>
+            <option value="new-first">Novas hoje primeiro</option>
+          </select>
+        </div>
+      </div>
+
+      <div class="filter-footer">
+        <label class="checkbox-label">
+          <input type="checkbox" id="hide-heavy-alerts" />
+          <span>Esconder alertas pesados (exige carro próprio ou inglês muito avançado)</span>
+        </label>
+
+        <div class="results-counter" id="results-counter">
+          Mostrando 0 vagas
+        </div>
+      </div>
+    </section>
+
+    <!-- JOB LIST -->
+    <main id="jobs-container" class="jobs-list" aria-live="polite"></main>
+
+    <!-- EMPTY STATE -->
+    <section class="empty-state" id="empty-state" hidden>
+      <h2 class="empty-title">Nenhuma vaga encontrada com esses filtros</h2>
+      <p class="empty-copy">
+        Tente limpar alguns filtros ou mostrar também as vagas de cidades vizinhas e Full-time.
+      </p>
+      <button type="button" class="btn btn-primary" id="btn-clear-filters">
+        Limpar filtros
+      </button>
+    </section>
+  </div>
+
+  <!-- MODAL: DETALHES DA VAGA -->
+  <dialog id="job-dialog" class="app-dialog" closedby="any" aria-labelledby="dialog-job-title">
+    <div class="dialog-header">
+      <div>
+        <span class="dialog-eyebrow" id="dialog-job-cv">CV Recomendado</span>
+        <h2 class="dialog-title" id="dialog-job-title">Detalhes da vaga</h2>
+        <p class="dialog-subtitle" id="dialog-job-company"></p>
+      </div>
+      <form method="dialog">
+        <button type="submit" class="btn btn-secondary btn-compact" aria-label="Fechar janela">
+          Fechar
+        </button>
+      </form>
+    </div>
+
+    <div class="dialog-body">
+      <div class="dialog-badges" id="dialog-job-badges"></div>
+
+      <div class="dialog-box" id="dialog-alerts-box" hidden>
+        <h3 class="dialog-section-title">Pontos de atenção antes de mandar o currículo</h3>
+        <ul class="dialog-list" id="dialog-alerts-list"></ul>
+      </div>
+
+      <div class="dialog-box">
+        <h3 class="dialog-section-title">Por que esse currículo combina</h3>
+        <p class="dialog-text" id="dialog-cv-reason"></p>
+      </div>
+
+      <div class="dialog-box">
+        <h3 class="dialog-section-title">Descrição da vaga</h3>
+        <p class="dialog-text dialog-description" id="dialog-job-description"></p>
+      </div>
+
+      <div class="dialog-box">
+        <label class="field-label" for="dialog-note-input">Suas anotações sobre esta vaga</label>
+        <textarea
+          id="dialog-note-input"
+          class="dialog-textarea"
+          rows="3"
+          placeholder="Ex: Entreguei currículo por e-mail / Falar com gerente às 10h..."
+        ></textarea>
+      </div>
+    </div>
+
+    <div class="dialog-footer">
+      <div class="dialog-sources" id="dialog-sources-links"></div>
+      <div class="dialog-status-wrap">
+        <label class="sr-only" for="dialog-status-select">Status da vaga</label>
+        <select id="dialog-status-select" class="control-select">
+          <option value="new">Nova</option>
+          <option value="saved">Salva</option>
+          <option value="applied">Já me candidatei</option>
+          <option value="interview">Entrevista</option>
+          <option value="discarded">Descartar</option>
+        </select>
+      </div>
+    </div>
+  </dialog>
+
+  <!-- MODAL: SITES E BACKUP -->
+  <dialog id="sources-dialog" class="app-dialog" closedby="any" aria-labelledby="sources-dialog-title">
+    <div class="dialog-header">
+      <div>
+        <span class="dialog-eyebrow">De onde vêm as vagas</span>
+        <h2 class="dialog-title" id="sources-dialog-title">Sites consultados e Backup</h2>
+      </div>
+      <form method="dialog">
+        <button type="submit" class="btn btn-secondary btn-compact" aria-label="Fechar janela">
+          Fechar
+        </button>
+      </form>
+    </div>
+
+    <div class="dialog-body">
+      <div class="dialog-box">
+        <h3 class="dialog-section-title">Sites verificados na última busca</h3>
+        <ul class="sources-status-list" id="sources-status-list"></ul>
+      </div>
+
+      <div class="dialog-box">
+        <h3 class="dialog-section-title">Como ligar ainda mais sites de graça (sem cartão)</h3>
+        <p class="dialog-text">
+          O painel já busca sozinho em sites abertos da Irlanda. Se quiser multiplicar as vagas por dia, você pode criar chaves gratuitas (sem cartão de crédito) no
+          <a href="https://developer.adzuna.com/" target="_blank" rel="noopener noreferrer">Adzuna</a> e no
+          <a href="https://jooble.org/api/about" target="_blank" rel="noopener noreferrer">Jooble</a> e colocar no arquivo <code>.env</code> da pasta do projeto (ou nos segredos do GitHub).
+        </p>
+      </div>
+
+      <div class="dialog-box">
+        <h3 class="dialog-section-title">Salvar ou restaurar suas marcações</h3>
+        <p class="dialog-text">
+          Suas marcações ("Já me candidatei", "Salva", anotações) ficam guardadas neste navegador. Se trocar de celular ou computador, baixe um backup aqui.
+        </p>
+        <div class="backup-actions">
+          <button type="button" class="btn btn-secondary" id="btn-export-state">
+            Baixar backup (.json)
+          </button>
+          <label class="btn btn-secondary file-btn">
+            Restaurar backup
+            <input type="file" id="input-import-state" accept="application/json" hidden />
+          </label>
+        </div>
+      </div>
+    </div>
+  </dialog>
+
+  <script src="app.js" type="module"></script>
+</body>
+</html>

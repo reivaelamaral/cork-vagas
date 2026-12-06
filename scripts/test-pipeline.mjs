@@ -1,0 +1,203 @@
+import test from "node:test";
+import assert from "node:assert/strict";
+import { classifyJob } from "./classify.mjs";
+import { dedupeJobs } from "./dedupe.mjs";
+
+test("classifyJob recommends CV 01 for part-time cleaner in Cork City with high fit", () => {
+  const job = classifyJob({
+    source: "Jobs.ie",
+    title: "Part-Time Office Cleaner",
+    company: "CleanCo Ireland",
+    location: "Douglas, Cork City",
+    url: "https://example.com/jobs/1",
+    postedAt: "2026-12-06T09:00:00Z",
+    salary: "€14.50 per hour",
+    contractType: "Part-time",
+    description: "Morning cleaning duties. Full training provided. Immediate start.",
+  });
+
+  assert.ok(job);
+  assert.equal(job.recommendedCv.cvCode, "CV 01");
+  assert.equal(job.zone, "city");
+  assert.equal(job.schedule, "part-time");
+  assert.equal(job.fitTier, "high");
+  assert.equal(job.alerts.length, 0);
+});
+
+test("classifyJob flags driving and fluent English on Kitchen Porter in Kinsale", () => {
+  const job = classifyJob({
+    source: "SimplyHired.ie",
+    title: "Kitchen Porter",
+    company: "Harbour Hotel",
+    location: "Kinsale, Co. Cork",
+    url: "https://example.com/jobs/2",
+    description:
+      "Must have full clean driving licence and fluent English. Washing pots and dishes.",
+  });
+
+  assert.ok(job);
+  assert.equal(job.recommendedCv.cvCode, "CV 02");
+  assert.equal(job.zone, "county");
+  const alertIds = job.alerts.map((a) => a.id);
+  assert.ok(alertIds.includes("driving"));
+  assert.ok(alertIds.includes("english"));
+  assert.ok(job.fitScore < 50);
+});
+
+test("classifyJob recommends CV 03 for Housekeeper in Carrigaline", () => {
+  const job = classifyJob({
+    source: "Talent.com",
+    title: "Accommodation Assistant / Housekeeper",
+    company: "Carrigaline Court Hotel",
+    location: "Carrigaline, Cork",
+    url: "https://example.com/jobs/3",
+    description: "Bed making, room servicing and bathroom cleaning. Flexible hours.",
+  });
+
+  assert.ok(job);
+  assert.equal(job.recommendedCv.cvCode, "CV 03");
+  assert.equal(job.zone, "county");
+  assert.equal(job.schedule, "flexible");
+});
+
+test("classifyJob recommends CV 04 for Warehouse Operative in Little Island with manual handling alert", () => {
+  const job = classifyJob({
+    source: "Jobs.ie",
+    title: "Warehouse Operative",
+    company: "Cork Logistics Ltd",
+    location: "Little Island, Cork",
+    url: "https://example.com/jobs/4",
+    description: "Order picking and packing. Manual handling certificate required.",
+  });
+
+  assert.ok(job);
+  assert.equal(job.recommendedCv.cvCode, "CV 04");
+  assert.equal(job.zone, "city");
+  assert.ok(job.alerts.some((a) => a.id === "manual-handling" && a.level === "info"));
+});
+
+test("classifyJob recommends CV 05 for Laundry Operative in Midleton", () => {
+  const job = classifyJob({
+    source: "Jobs.ie",
+    title: "Laundry Operative",
+    company: "East Cork Linen",
+    location: "Midleton, County Cork",
+    url: "https://example.com/jobs/5",
+    description: "Sorting linen, loading washing machines, folding towels.",
+  });
+
+  assert.ok(job);
+  assert.equal(job.recommendedCv.cvCode, "CV 05");
+  assert.equal(job.zone, "county");
+});
+
+test("classifyJob excludes Software Engineer in Cork and Cleaner in Dublin", () => {
+  const devJob = classifyJob({
+    source: "Jobs.ie",
+    title: "Senior Software Engineer",
+    company: "Tech Corp",
+    location: "Cork City",
+    url: "https://example.com/jobs/6",
+    description: "Node.js and React.",
+  });
+  const dublinJob = classifyJob({
+    source: "Jobs.ie",
+    title: "Part-Time Cleaner",
+    company: "Dublin Clean",
+    location: "Dublin 2",
+    url: "https://example.com/jobs/7",
+    description: "Office cleaning in Dublin.",
+  });
+
+  assert.equal(devJob, null);
+  assert.equal(dublinJob, null);
+});
+
+test("dedupeJobs merges same vacancy across two sites and keeps richer details", () => {
+  const a = classifyJob({
+    source: "LinkedIn",
+    title: "Part-Time Cleaner - Cork",
+    company: "Sodexo Ireland Ltd",
+    location: "Cork City",
+    url: "https://www.linkedin.com/jobs/view/12345?utm_source=test",
+    postedAt: "2026-12-05T10:00:00Z",
+    description: "Short cleaning description.",
+  });
+  const b = classifyJob({
+    source: "Adzuna Ireland",
+    title: "Cleaner (Part Time)",
+    company: "Sodexo",
+    location: "Cork, County Cork",
+    url: "https://www.adzuna.ie/land/ad/99999",
+    postedAt: "2026-12-06T08:00:00Z",
+    salary: "€15.00 per hour",
+    description:
+      "Detailed part-time cleaner role in Cork City. Full training provided and immediate start available.",
+  });
+
+  const { jobs, duplicatesRemoved } = dedupeJobs([a, b]);
+  assert.equal(duplicatesRemoved, 1);
+  assert.equal(jobs.length, 1);
+  assert.equal(jobs[0].sources.length, 2);
+  assert.equal(jobs[0].salary, "€15.00 per hour");
+  assert.ok(jobs[0].description.includes("Full training provided"));
+});
+
+test("classifyJob keeps full-time title as full-time even if description mentions shifts", () => {
+  const job = classifyJob({
+    source: "Talent.com",
+    title: "Kitchen Porter - Full time",
+    company: "Cork International Hotel",
+    location: "Cork City",
+    url: "https://example.com/jobs/8",
+    description: "Various shifts across the week, 39 hours per week.",
+  });
+  assert.ok(job);
+  assert.equal(job.schedule, "full-time");
+});
+
+test("classifyJob excludes barista or healthcare assistant that only mention cleaning in description", () => {
+  const barista = classifyJob({
+    source: "SimplyHired.ie",
+    title: "Experienced Barista",
+    company: "Cafe Cork",
+    location: "Ballincollig, Cork",
+    url: "https://example.com/jobs/9",
+    description: "Coffee making and end of shift cleaning.",
+  });
+  const healthcare = classifyJob({
+    source: "SimplyHired.ie",
+    title: "Fertility Healthcare Assistant",
+    company: "Clinic Cork",
+    location: "Cork",
+    url: "https://example.com/jobs/10",
+    description: "Assist patients and maintain cleaning protocols.",
+  });
+  assert.equal(barista, null);
+  assert.equal(healthcare, null);
+});
+
+test("dedupeJobs keeps only one entry per source name when merging same-site reposts", () => {
+  const t1 = classifyJob({
+    source: "Talent.com",
+    title: "General Operative",
+    company: "FRS Recruitment",
+    location: "Cork",
+    url: "https://ie.talent.com/view?id=111",
+    description: "General warehouse and production operative.",
+  });
+  const t2 = classifyJob({
+    source: "Talent.com",
+    title: "General Operative",
+    company: "FRS Recruitment",
+    location: "Cork",
+    url: "https://ie.talent.com/view?id=222",
+    description: "General warehouse and production operative in Cork.",
+  });
+
+  const { jobs, duplicatesRemoved } = dedupeJobs([t1, t2]);
+  assert.equal(duplicatesRemoved, 1);
+  assert.equal(jobs.length, 1);
+  assert.equal(jobs[0].sources.length, 1);
+  assert.equal(jobs[0].sources[0].name, "Talent.com");
+});
