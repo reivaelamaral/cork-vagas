@@ -265,3 +265,46 @@ test("classifyJob leaves postedAt empty when source has no date, and dedupeJobs 
   assert.equal(jobs.length, 1);
   assert.equal(jobs[0].postedAt, "2026-11-24T13:23:27.000Z");
 });
+
+test("classifyJob names Safe Pass as high-level certificate-hard alert", () => {
+  const job = classifyJob({
+    source: "SimplyHired.ie",
+    title: "Construction Site Office Cleaner",
+    company: "MCR Group",
+    location: "Kinsale, Co. Cork",
+    url: "https://example.com/jobs/14",
+    description: "Part-time cleaner. Safepass Card and Manual Handling Certificate required.",
+  });
+  assert.ok(job);
+  const certAlert = job.alerts.find((a) => a.id === "certificate-hard");
+  assert.ok(certAlert);
+  assert.equal(certAlert.level, "high");
+  assert.ok(certAlert.label.includes("Safe Pass"));
+});
+
+test("classifyJob flags Access to vehicle required and HACCP cleanly", () => {
+  const job = classifyJob({
+    source: "SimplyHired.ie",
+    title: "Temporary School Meals Cover",
+    company: "The Lunch Bag",
+    location: "Cork",
+    url: "https://example.com/jobs/15",
+    description: "Access to vehicle required. Food hygiene and HACCP.",
+  });
+  assert.ok(job);
+  assert.ok(job.alerts.some((a) => a.id === "driving" && a.level === "high"));
+  assert.ok(job.alerts.some((a) => a.id === "certificate" && a.label.includes("HACCP")));
+});
+
+test("classifyJob avoids false positives for Great Place to Work certified employer", () => {
+  const job = classifyJob({
+    source: "Jobs.ie",
+    title: "Catering Assistant / Hospitality Host",
+    company: "CCSL",
+    location: "Cork City",
+    url: "https://example.com/jobs/16",
+    description: "CCSL is proud to be a Great Place to Work certified employer.",
+  });
+  assert.ok(job);
+  assert.ok(!job.alerts.some((a) => a.id === "certificate" || a.id === "certificate-hard"));
+});

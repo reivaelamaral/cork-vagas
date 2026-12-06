@@ -134,12 +134,64 @@ export function detectSchedule(contractType = "", title = "", description = "") 
   return "unknown";
 }
 
+function detectSpecificRequirements(combined) {
+  const hard = [];
+  const medium = [];
+
+  if (/\bsafe\s*pass\b/i.test(combined)) {
+    hard.push("Safe Pass (cartão de obra)");
+  }
+  if (
+    /\b(forklift|reach\s*truck|counterbalance|power pallet truck|ppt licen[cs]e)\b/i.test(
+      combined
+    )
+  ) {
+    hard.push("Empilhadeira (Forklift)");
+  }
+  if (/\b(psa licen[cs]e|security licen[cs]e|door security)\b/i.test(combined)) {
+    hard.push("Licença PSA (Segurança)");
+  }
+  if (/\b(cscs|mewp|ipaf|working at heights|abrasive wheels)\b/i.test(combined)) {
+    hard.push("Certificado técnico de obra (CSCS / Altura)");
+  }
+  if (/\b(qqi|fetac)\b/i.test(combined)) {
+    hard.push("Curso QQI / FETAC");
+  }
+  if (
+    hard.length === 0 &&
+    /\b(licen[cs]es?\s*\/\s*certif|certif(?:icate|ication)\s+required|must hold\s+(?:a\s+)?(?:valid\s+)?(?:licen[cs]e|certif)|valid\s+(?:licen[cs]e|certif)|required\s+licen[cs]e)\b/i.test(
+      combined
+    )
+  ) {
+    hard.push("Licença ou Certificado específico");
+  }
+
+  if (/\bgarda\s*vetting\b/i.test(combined)) {
+    medium.push("Garda Vetting (antecedentes)");
+  }
+  if (
+    /\b(haccp|food safety\s+(?:cert|certificate|level|training|and hygiene)|food hygiene\s+(?:cert|certificate|level))\b/i.test(
+      combined
+    )
+  ) {
+    medium.push("HACCP / Higiene Alimentar");
+  }
+  if (/\b(first aid|far cert|occupational first aid)\b/i.test(combined)) {
+    medium.push("Primeiros Socorros (First Aid)");
+  }
+  if (/\b(gmp|cleanroom|clean room)\b/i.test(combined)) {
+    medium.push("Regras GMP / Cleanroom");
+  }
+
+  return { hard, medium };
+}
+
 function detectAlerts(title, description, schedule) {
   const combined = `${title} ${description}`;
   const alerts = [];
 
   if (
-    /\b(full clean driving|driving licen[cs]e|driver'?s licen[cs]e|own transport|own car|must have a car|access to own vehicle)\b/i.test(
+    /\b(full clean driving|driving licen[cs]e|driver'?s licen[cs]e|own transport|own car|must have a car|access to own vehicle|access to vehicle|own vehicle|b licen[cs]e|full b|category b|cat b|valid driving)\b/i.test(
       combined
     )
   ) {
@@ -186,16 +238,23 @@ function detectAlerts(title, description, schedule) {
     });
   }
 
-  if (
-    /\b(safe pass|forklift|reach truck|counterbalance|garda vetting|haccp level [23])\b/i.test(
-      combined
-    )
-  ) {
+  const { hard, medium } = detectSpecificRequirements(combined);
+
+  if (hard.length > 0) {
+    alerts.push({
+      id: "certificate-hard",
+      level: "high",
+      label: `Exige licença/certificado: ${hard.join(", ")}`,
+      detail: `Esta vaga pede um documento ou licença específica que precisa ter antes de trabalhar: ${hard.join(", ")}.`,
+    });
+  }
+
+  if (medium.length > 0) {
     alerts.push({
       id: "certificate",
       level: "medium",
-      label: "Pede certificado específico",
-      detail: "Menciona curso ou documento específico (ex: Safe Pass, empilhadeira ou Garda Vetting).",
+      label: `Requisito específico: ${medium.join(", ")}`,
+      detail: `A vaga menciona um requisito ou curso específico: ${medium.join(", ")}.`,
     });
   }
 
@@ -208,7 +267,7 @@ function detectAlerts(title, description, schedule) {
     });
   }
 
-  return alerts;
+  return { alerts, specificRequirements: [...hard, ...medium] };
 }
 
 function detectPositives(title, description, schedule) {
@@ -259,7 +318,8 @@ export function computeFitScore({ schedule, zone, positives, salary, alerts }) {
     english: 22,
     experience: 18,
     "full-time-only": 14,
-    certificate: 12,
+    "certificate-hard": 18,
+    certificate: 10,
     "manual-handling": 4,
   };
 
@@ -317,7 +377,7 @@ export function classifyJob(rawJob) {
   const secondary = cvMatches.length > 1 && cvMatches[1].score >= 2 ? cvMatches[1] : null;
 
   const schedule = detectSchedule(contractType, title, description);
-  const alerts = detectAlerts(title, description, schedule);
+  const { alerts, specificRequirements } = detectAlerts(title, description, schedule);
   const positives = detectPositives(title, description, schedule);
   const { fitScore, fitTier, fitLabel } = computeFitScore({
     schedule,
@@ -368,6 +428,7 @@ export function classifyJob(rawJob) {
         }
       : null,
     alerts,
+    specificRequirements,
     positives,
     fitScore,
     fitTier,

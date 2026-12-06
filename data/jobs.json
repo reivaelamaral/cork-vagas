@@ -39,51 +39,7 @@
     },
     "secondaryCv": null,
     "alerts": [],
-    "positives": [
-      "Part-time / Flexível"
-    ],
-    "fitScore": 97,
-    "fitTier": "high",
-    "fitLabel": "Alta chance",
-    "isNewToday": false
-  },
-  {
-    "id": "e7b4e03b4c14",
-    "title": "Kitchen Porter/Kitchen Assistant",
-    "company": "Sage",
-    "rawLocation": "Douglas, County Cork",
-    "locationLabel": "Douglas · Cork City",
-    "town": "douglas",
-    "zone": "city",
-    "salary": "€14.15 an hour",
-    "contractType": "Part-time, Full-time, Monday to Friday",
-    "schedule": "flexible",
-    "description": "Apply today by submitting your CV and a brief cover note outlining your relevant experience.*. Assisting with cleaning schedules and deep-cleaning duties. Tags: Part-time, Full-time, Monday to Friday, No degree, Kitchen, Kitchen experience, Kitchen health and safety standards, Food hygiene, Industrial setting, Cleaning kitchen areas, Food safety sanitising procedures, HACCP, Proper waste disposal, Deep cleaning tasks, Food processing plant, On-site parking",
-    "url": "https://www.simplyhired.ie/job/f9-leEDODKz3qZOONH8mgKMXuEvQBPCYkozI93pKmkkCD1Jd9SUJqQ",
-    "sources": [
-      {
-        "name": "SimplyHired.ie",
-        "url": "https://www.simplyhired.ie/job/f9-leEDODKz3qZOONH8mgKMXuEvQBPCYkozI93pKmkkCD1Jd9SUJqQ"
-      }
-    ],
-    "postedAt": "2026-12-04T12:05:27.214Z",
-    "firstSeenAt": "2026-12-06T17:36:05.444Z",
-    "recommendedCv": {
-      "id": "kitchen-porter",
-      "cvCode": "CV 02",
-      "label": "Kitchen Porter (Cozinha/Pratos)",
-      "cvFile": "CV_02_Kitchen_Porter_PT.md",
-      "matchedKeywords": [
-        "kitchen porter",
-        "kitchen assistant"
-      ]
-    },
-    "secondaryCv": {
-      "id": "housekeeper",
-      "cvCode": "CV 03",
-      "label": "Housekeeper (Hotel/Arrumação)"
-    },
-    "alerts": [],
+    "specificRequirements": [],
     "positives": [
       "Part-time / Flexível"
     ],
@@ -128,6 +84,7 @@
       "label": "Eventos e Temporárias"
     },
     "alerts": [],
+    "specificRequirements": [],
     "positives": [
       "Part-time / Flexível",
       "Temporária / Evento"
@@ -169,6 +126,7 @@
     },
     "secondaryCv": null,
     "alerts": [],
+    "specificRequirements": [],
     "positives": [
       "Part-time / Flexível",
       "Temporária / Evento"
@@ -212,6 +170,7 @@
     },
     "secondaryCv": null,
     "alerts": [],
+    "specificRequirements": [],
     "positives": [
       "Part-time / Flexível"
     ],
@@ -253,58 +212,11 @@
     },
     "secondaryCv": null,
     "alerts": [],
+    "specificRequirements": [],
     "positives": [
       "Part-time / Flexível"
     ],
     "fitScore": 97,
-    "fitTier": "high",
-    "fitLabel": "Alta chance",
-    "isNewToday": false
-  },
-  {
-    "id": "e960d596403d",
-    "title": "GMP Cleaning Operative -Fixed Term (Bishopstown, Cork)",
-    "company": "ISS Facility Services",
-    "rawLocation": "Cork, County Cork",
-    "locationLabel": "Bishopstown · Cork City",
-    "town": "bishopstown",
-    "zone": "city",
-    "salary": "€16 an hour",
-    "contractType": "Weekend availability",
-    "schedule": "part-time",
-    "description": "Carry out GMP cleaning activities in accordance with Site SOPs and ISS procedures. Carry out GMP cleaning activities in accordance with Site SOPs and ISS… Tags: Weekend availability, Customer service, Maintenance, English, No degree, Communication skills, Employee onboarding, Record-keeping, Chemical handling safety procedures, Customer communication, Sanitising surfaces, Permanent, Client communication, Mops, GMP, Personal protective equipment (PPE) adherence, Cleaning kitchen areas, Manual handling protocols, Bike to work scheme, Factory, Proper waste disposal, Client services, Uniform provided, Relationship management, Safety equipment, Company events, Vacuum cleaners, Non-conformance reporting, Bathroom cleaning, On-site parking",
-    "url": "https://www.simplyhired.ie/job/VSAb8gZogWs3Qtoj8s1GoE5TVuJ_ebplyMaawGtJCmurpli2IDlxlw",
-    "sources": [
-      {
-        "name": "SimplyHired.ie",
-        "url": "https://www.simplyhired.ie/job/VSAb8gZogWs3Qtoj8s1GoE5TVuJ_ebplyMaawGtJCmurpli2IDlxlw"
-      }
-    ],
-    "postedAt": "2026-12-04T13:49:06.633Z",
-    "firstSeenAt": "2026-12-06T17:36:05.442Z",
-    "recommendedCv": {
-      "id": "cleaner",
-      "cvCode": "CV 01",
-      "label": "Cleaner (Limpeza)",
-      "cvFile": "CV_01_Cleaner_General_Cleaner_PT.md",
-      "matchedKeywords": [
-        "cleaning"
-      ]
-    },
-    "secondaryCv": null,
-    "alerts": [
-      {
-        "id": "manual-handling",
-        "level": "info",
-        "label": "Pede Manual Handling (curso rápido)",
-        "detail": "É um curso curto e comum na Irlanda que dá para fazer online em poucas horas."
-      }
-    ],
-    "positives": [
-      "Part-time / Flexível",
-      "Fins de semana / Turnos"
-    ],
-    "fitScore": 93,
     "fitTier": "high",
     "fitLabel": "Alta chance",
     "isNewToday": false
@@ -345,6 +257,7 @@
     },
     "secondaryCv": null,
     "alerts": [],
+    "specificRequirements": [],
     "positives": [
       "Part-time / Flexível",
       "Fins de semana / Turnos"
@@ -388,6 +301,7 @@
     },
     "secondaryCv": null,
     "alerts": [],
+    "specificRequirements": [],
     "positives": [
       "Part-time / Flexível"
     ],
@@ -428,6 +342,7 @@
     },
     "secondaryCv": null,
     "alerts": [],
+    "specificRequirements": [],
     "positives": [
       "Part-time / Flexível"
     ],
@@ -468,6 +383,7 @@
     },
     "secondaryCv": null,
     "alerts": [],
+    "specificRequirements": [],
     "positives": [
       "Part-time / Flexível"
     ],
@@ -513,11 +429,12 @@
       "matchedKeywords": [
         "housekeeping",
         "accommodation assistant",
-        "accommodation"
+        "accommodation assistant"
       ]
     },
     "secondaryCv": null,
     "alerts": [],
+    "specificRequirements": [],
     "positives": [
       "Part-time / Flexível"
     ],
@@ -559,6 +476,7 @@
     },
     "secondaryCv": null,
     "alerts": [],
+    "specificRequirements": [],
     "positives": [
       "Part-time / Flexível"
     ],
@@ -600,6 +518,7 @@
     },
     "secondaryCv": null,
     "alerts": [],
+    "specificRequirements": [],
     "positives": [
       "Part-time / Flexível"
     ],
@@ -640,6 +559,7 @@
     },
     "secondaryCv": null,
     "alerts": [],
+    "specificRequirements": [],
     "positives": [
       "Part-time / Flexível",
       "Fins de semana / Turnos"
@@ -681,6 +601,7 @@
     },
     "secondaryCv": null,
     "alerts": [],
+    "specificRequirements": [],
     "positives": [
       "Part-time / Flexível"
     ],
@@ -690,50 +611,56 @@
     "isNewToday": false
   },
   {
-    "id": "fbd1870259c2",
-    "title": "Construction Site Office Cleaner - Part Time - Kinsale GAA Club, Sleeven Co. Cork",
-    "company": "MCR GROUP",
-    "rawLocation": "Kinsale, County Cork",
-    "locationLabel": "Kinsale · Região de Cork",
-    "town": "kinsale",
-    "zone": "county",
-    "salary": "From €14.80 an hour",
-    "contractType": "Part-time, Monday to Friday",
-    "schedule": "part-time",
-    "description": "Previous cleaning experience is preferred. Originally established as an outsourcing company, over the years the Group has grown to provide a wide range of… Tags: Part-time, Monday to Friday, Construction site, English, Office, Permanent, Manual Handling Certificate, Manual handling protocols, Safepass Card, Commercial cleaning",
-    "url": "https://www.simplyhired.ie/job/e-su6VeCBuC8CDgdKaf38UfJJ7tYnSOymQBjtUurw8iVsmUWm4JJ-A",
+    "id": "e7b4e03b4c14",
+    "title": "Kitchen Porter/Kitchen Assistant",
+    "company": "Sage",
+    "rawLocation": "Douglas, County Cork",
+    "locationLabel": "Douglas · Cork City",
+    "town": "douglas",
+    "zone": "city",
+    "salary": "€14.15 an hour",
+    "contractType": "Part-time, Full-time, Monday to Friday",
+    "schedule": "flexible",
+    "description": "Apply today by submitting your CV and a brief cover note outlining your relevant experience.*. Assisting with cleaning schedules and deep-cleaning duties. Tags: Part-time, Full-time, Monday to Friday, No degree, Kitchen, Kitchen experience, Kitchen health and safety standards, Food hygiene, Industrial setting, Cleaning kitchen areas, Food safety sanitising procedures, HACCP, Proper waste disposal, Deep cleaning tasks, Food processing plant, On-site parking",
+    "url": "https://www.simplyhired.ie/job/f9-leEDODKz3qZOONH8mgKMXuEvQBPCYkozI93pKmkkCD1Jd9SUJqQ",
     "sources": [
       {
         "name": "SimplyHired.ie",
-        "url": "https://www.simplyhired.ie/job/e-su6VeCBuC8CDgdKaf38UfJJ7tYnSOymQBjtUurw8iVsmUWm4JJ-A"
+        "url": "https://www.simplyhired.ie/job/f9-leEDODKz3qZOONH8mgKMXuEvQBPCYkozI93pKmkkCD1Jd9SUJqQ"
       }
     ],
-    "postedAt": "2026-12-03T14:24:21.865Z",
-    "firstSeenAt": "2026-12-06T17:36:05.442Z",
+    "postedAt": "2026-12-04T12:05:27.214Z",
+    "firstSeenAt": "2026-12-06T17:36:05.444Z",
     "recommendedCv": {
-      "id": "cleaner",
-      "cvCode": "CV 01",
-      "label": "Cleaner (Limpeza)",
-      "cvFile": "CV_01_Cleaner_General_Cleaner_PT.md",
+      "id": "kitchen-porter",
+      "cvCode": "CV 02",
+      "label": "Kitchen Porter (Cozinha/Pratos)",
+      "cvFile": "CV_02_Kitchen_Porter_PT.md",
       "matchedKeywords": [
-        "cleaner",
-        "cleaning",
-        "office cleaner"
+        "kitchen porter",
+        "kitchen assistant"
       ]
     },
-    "secondaryCv": null,
+    "secondaryCv": {
+      "id": "housekeeper",
+      "cvCode": "CV 03",
+      "label": "Housekeeper (Hotel/Arrumação)"
+    },
     "alerts": [
       {
-        "id": "manual-handling",
-        "level": "info",
-        "label": "Pede Manual Handling (curso rápido)",
-        "detail": "É um curso curto e comum na Irlanda que dá para fazer online em poucas horas."
+        "id": "certificate",
+        "level": "medium",
+        "label": "Requisito específico: HACCP / Higiene Alimentar",
+        "detail": "A vaga menciona um requisito ou curso específico: HACCP / Higiene Alimentar."
       }
+    ],
+    "specificRequirements": [
+      "HACCP / Higiene Alimentar"
     ],
     "positives": [
       "Part-time / Flexível"
     ],
-    "fitScore": 85,
+    "fitScore": 87,
     "fitTier": "high",
     "fitLabel": "Alta chance",
     "isNewToday": false
@@ -774,6 +701,7 @@
     },
     "secondaryCv": null,
     "alerts": [],
+    "specificRequirements": [],
     "positives": [
       "Part-time / Flexível",
       "Fins de semana / Turnos",
@@ -785,41 +713,43 @@
     "isNewToday": false
   },
   {
-    "id": "ce9c8a5920c1",
-    "title": "Temporary School Meals Cover – 6-Month Fixed-Term - Cork",
-    "company": "The Lunch Bag",
+    "id": "e960d596403d",
+    "title": "GMP Cleaning Operative -Fixed Term (Bishopstown, Cork)",
+    "company": "ISS Facility Services",
     "rawLocation": "Cork, County Cork",
-    "locationLabel": "Região de Cork",
-    "town": "cork",
-    "zone": "county",
-    "salary": "€580 a week",
-    "contractType": "Monday to Friday, Holidays",
-    "schedule": "flexible",
-    "description": "We're looking for someone who can commit to the role for the full duration of the contract. Follow and maintain work and cleaning schedules. Tags: Monday to Friday, Holidays, English, Experience working with children, Driving, Cleaning, School, Kitchen health and safety standards, Record-keeping, Access to vehicle required, Food hygiene, Transport setting, Temporary, Catering, Manual Handling Certificate, Food temperature logging, Food safety and hygiene regulations, HACCP, Food delivery, Temperature monitoring, Stocking, Stock replenishment, Fixed term",
-    "url": "https://www.simplyhired.ie/job/bOAObZJmUO1H42_-6yqdv6iXC5JemWLbzxSF9ah7xSq3fFy74wCJ6g",
+    "locationLabel": "Bishopstown · Cork City",
+    "town": "bishopstown",
+    "zone": "city",
+    "salary": "€16 an hour",
+    "contractType": "Weekend availability",
+    "schedule": "part-time",
+    "description": "Carry out GMP cleaning activities in accordance with Site SOPs and ISS procedures. Carry out GMP cleaning activities in accordance with Site SOPs and ISS… Tags: Weekend availability, Customer service, Maintenance, English, No degree, Communication skills, Employee onboarding, Record-keeping, Chemical handling safety procedures, Customer communication, Sanitising surfaces, Permanent, Client communication, Mops, GMP, Personal protective equipment (PPE) adherence, Cleaning kitchen areas, Manual handling protocols, Bike to work scheme, Factory, Proper waste disposal, Client services, Uniform provided, Relationship management, Safety equipment, Company events, Vacuum cleaners, Non-conformance reporting, Bathroom cleaning, On-site parking",
+    "url": "https://www.simplyhired.ie/job/VSAb8gZogWs3Qtoj8s1GoE5TVuJ_ebplyMaawGtJCmurpli2IDlxlw",
     "sources": [
       {
         "name": "SimplyHired.ie",
-        "url": "https://www.simplyhired.ie/job/bOAObZJmUO1H42_-6yqdv6iXC5JemWLbzxSF9ah7xSq3fFy74wCJ6g"
-      },
-      {
-        "name": "LinkedIn",
-        "url": "https://ie.linkedin.com/jobs/view/temporary-school-meals-cover-%E2%80%93-6-month-fixed-term-cork-at-the-lunch-bag-4496961895"
+        "url": "https://www.simplyhired.ie/job/VSAb8gZogWs3Qtoj8s1GoE5TVuJ_ebplyMaawGtJCmurpli2IDlxlw"
       }
     ],
-    "postedAt": "2026-12-02T16:58:09.992Z",
-    "firstSeenAt": "2026-12-06T17:36:05.451Z",
+    "postedAt": "2026-12-04T13:49:06.633Z",
+    "firstSeenAt": "2026-12-06T17:36:05.442Z",
     "recommendedCv": {
-      "id": "events-temp",
-      "cvCode": "Geral / Eventos",
-      "label": "Eventos e Temporárias",
-      "cvFile": "CV_TODAS_AS_VAGAS_PT.md",
+      "id": "cleaner",
+      "cvCode": "CV 01",
+      "label": "Cleaner (Limpeza)",
+      "cvFile": "CV_01_Cleaner_General_Cleaner_PT.md",
       "matchedKeywords": [
-        "temporary"
+        "cleaning"
       ]
     },
     "secondaryCv": null,
     "alerts": [
+      {
+        "id": "certificate",
+        "level": "medium",
+        "label": "Requisito específico: Regras GMP / Cleanroom",
+        "detail": "A vaga menciona um requisito ou curso específico: Regras GMP / Cleanroom."
+      },
       {
         "id": "manual-handling",
         "level": "info",
@@ -827,11 +757,14 @@
         "detail": "É um curso curto e comum na Irlanda que dá para fazer online em poucas horas."
       }
     ],
+    "specificRequirements": [
+      "Regras GMP / Cleanroom"
+    ],
     "positives": [
       "Part-time / Flexível",
-      "Temporária / Evento"
+      "Fins de semana / Turnos"
     ],
-    "fitScore": 85,
+    "fitScore": 83,
     "fitTier": "high",
     "fitLabel": "Alta chance",
     "isNewToday": false
@@ -876,6 +809,7 @@
         "detail": "É um curso curto e comum na Irlanda que dá para fazer online em poucas horas."
       }
     ],
+    "specificRequirements": [],
     "positives": [
       "Part-time / Flexível",
       "Temporária / Evento"
@@ -917,6 +851,7 @@
     },
     "secondaryCv": null,
     "alerts": [],
+    "specificRequirements": [],
     "positives": [],
     "fitScore": 78,
     "fitTier": "high",
@@ -955,6 +890,7 @@
     },
     "secondaryCv": null,
     "alerts": [],
+    "specificRequirements": [],
     "positives": [],
     "fitScore": 78,
     "fitTier": "high",
@@ -998,151 +934,11 @@
     },
     "secondaryCv": null,
     "alerts": [],
+    "specificRequirements": [],
     "positives": [],
     "fitScore": 78,
     "fitTier": "high",
     "fitLabel": "Alta chance",
-    "isNewToday": false
-  },
-  {
-    "id": "860b213461f0",
-    "title": "Cleaner",
-    "company": "SBFM",
-    "rawLocation": "Cork, County Cork",
-    "locationLabel": "Região de Cork",
-    "town": "cork",
-    "zone": "county",
-    "salary": "€14.80 an hour",
-    "contractType": "Overtime",
-    "schedule": "unknown",
-    "description": "Shift Details: 8 am - 10 am Monday , 8 am - 0930 am Wednesday Friday - total 5 hours per week. Follow safety and cleaning protocols. Tags: Overtime, Shop, Sanitising surfaces, Permanent, Mops, Stocking, Vacuum cleaners, Waste removal, Bathroom cleaning",
-    "url": "https://www.simplyhired.ie/job/AnkmfxxdPPWzRoEuavLuXyFvcvLpGK73XJ73OafoZm-FUegUPgbiDw",
-    "sources": [
-      {
-        "name": "SimplyHired.ie",
-        "url": "https://www.simplyhired.ie/job/AnkmfxxdPPWzRoEuavLuXyFvcvLpGK73XJ73OafoZm-FUegUPgbiDw"
-      }
-    ],
-    "postedAt": "2026-12-03T13:11:25.487Z",
-    "firstSeenAt": "2026-12-06T17:36:05.443Z",
-    "recommendedCv": {
-      "id": "cleaner",
-      "cvCode": "CV 01",
-      "label": "Cleaner (Limpeza)",
-      "cvFile": "CV_01_Cleaner_General_Cleaner_PT.md",
-      "matchedKeywords": [
-        "cleaner",
-        "cleaning"
-      ]
-    },
-    "secondaryCv": null,
-    "alerts": [],
-    "positives": [
-      "Fins de semana / Turnos"
-    ],
-    "fitScore": 74,
-    "fitTier": "medium",
-    "fitLabel": "Boa chance",
-    "isNewToday": false
-  },
-  {
-    "id": "b063c4481b85",
-    "title": "Cleaner",
-    "company": "OCS Group",
-    "rawLocation": "Cork, County Cork",
-    "locationLabel": "Região de Cork",
-    "town": "cork",
-    "zone": "county",
-    "salary": "€14.80 an hour",
-    "contractType": "",
-    "schedule": "unknown",
-    "description": "Perform general cleaning duties, including sweeping, vacuuming, mopping, dusting, touch point sanitation, toilet cleaning, descaling, and window cleaning. Tags: Communication skills, Sanitising surfaces, Permanent, Mops, Cleaning kitchen areas, Window cleaning, Proper waste disposal, Stocking, Vacuum cleaners, Bathroom cleaning",
-    "url": "https://www.simplyhired.ie/job/1QGEpUuT9QMZWLMqO-7njhqqMigq6fksIZfuD8Y-NlY5-E-_o_Mh1g",
-    "sources": [
-      {
-        "name": "SimplyHired.ie",
-        "url": "https://www.simplyhired.ie/job/1QGEpUuT9QMZWLMqO-7njhqqMigq6fksIZfuD8Y-NlY5-E-_o_Mh1g"
-      },
-      {
-        "name": "LinkedIn",
-        "url": "https://ie.linkedin.com/jobs/view/cleaner-at-ocs-4496343492"
-      }
-    ],
-    "postedAt": "2026-12-02T00:00:00.000Z",
-    "firstSeenAt": "2026-12-06T17:36:05.443Z",
-    "recommendedCv": {
-      "id": "cleaner",
-      "cvCode": "CV 01",
-      "label": "Cleaner (Limpeza)",
-      "cvFile": "CV_01_Cleaner_General_Cleaner_PT.md",
-      "matchedKeywords": [
-        "cleaner",
-        "cleaning"
-      ]
-    },
-    "secondaryCv": null,
-    "alerts": [],
-    "positives": [],
-    "fitScore": 74,
-    "fitTier": "medium",
-    "fitLabel": "Boa chance",
-    "isNewToday": false
-  },
-  {
-    "id": "a819f64679ad",
-    "title": "Warehouse Operative",
-    "company": "Ashgrove Renewables",
-    "rawLocation": "Cork, County Cork",
-    "locationLabel": "Região de Cork",
-    "town": "cork",
-    "zone": "county",
-    "salary": "€35,000–€40,000 a year",
-    "contractType": "Full-time, Monday to Friday, Part-time",
-    "schedule": "flexible",
-    "description": "Basic computer skills (stock systems, handheld scanners, email). Experience with stock management systems (Zoho Inventory or similar). Tags: Monday to Friday, Computer literacy, Forklift, Warehouse, Cleaning, Warehouse experience, Computer skills, Construction experience, Communication skills, Reach truck, Record-keeping, Counterbalance forklift operation, Packing, Forklift Licence, Cycle-counting stock management, Reach Forklift Licence, Inbound logistics, Stock management software, Manual handling protocols, Bike to work scheme, Organising storage areas, Company pension, Incoming goods inspection, Materials handling, Pallet jack, Cross-functional collaboration, Order picker, Load & unload, On-site parking",
-    "url": "https://www.simplyhired.ie/job/vb1RrXveaLS6-IjXK-BEUCtD9NWU1X8wsfK-Jafxx0m8WrLKT5EZ5A",
-    "sources": [
-      {
-        "name": "SimplyHired.ie",
-        "url": "https://www.simplyhired.ie/job/vb1RrXveaLS6-IjXK-BEUCtD9NWU1X8wsfK-Jafxx0m8WrLKT5EZ5A"
-      }
-    ],
-    "postedAt": "2026-12-03T12:08:06.843Z",
-    "firstSeenAt": "2026-12-06T17:36:05.447Z",
-    "recommendedCv": {
-      "id": "warehouse",
-      "cvCode": "CV 04",
-      "label": "Warehouse / Estoque",
-      "cvFile": "CV_04_Warehouse_Estoque_PT.md",
-      "matchedKeywords": [
-        "warehouse",
-        "stock",
-        "picker",
-        "packing",
-        "order picker"
-      ]
-    },
-    "secondaryCv": null,
-    "alerts": [
-      {
-        "id": "certificate",
-        "level": "medium",
-        "label": "Pede certificado específico",
-        "detail": "Menciona curso ou documento específico (ex: Safe Pass, empilhadeira ou Garda Vetting)."
-      },
-      {
-        "id": "manual-handling",
-        "level": "info",
-        "label": "Pede Manual Handling (curso rápido)",
-        "detail": "É um curso curto e comum na Irlanda que dá para fazer online em poucas horas."
-      }
-    ],
-    "positives": [
-      "Part-time / Flexível"
-    ],
-    "fitScore": 73,
-    "fitTier": "medium",
-    "fitLabel": "Boa chance",
     "isNewToday": false
   },
   {
@@ -1189,8 +985,8 @@
       {
         "id": "certificate",
         "level": "medium",
-        "label": "Pede certificado específico",
-        "detail": "Menciona curso ou documento específico (ex: Safe Pass, empilhadeira ou Garda Vetting)."
+        "label": "Requisito específico: HACCP / Higiene Alimentar",
+        "detail": "A vaga menciona um requisito ou curso específico: HACCP / Higiene Alimentar."
       },
       {
         "id": "manual-handling",
@@ -1199,12 +995,15 @@
         "detail": "É um curso curto e comum na Irlanda que dá para fazer online em poucas horas."
       }
     ],
+    "specificRequirements": [
+      "HACCP / Higiene Alimentar"
+    ],
     "positives": [
       "Part-time / Flexível"
     ],
-    "fitScore": 73,
-    "fitTier": "medium",
-    "fitLabel": "Boa chance",
+    "fitScore": 75,
+    "fitTier": "high",
+    "fitLabel": "Alta chance",
     "isNewToday": false
   },
   {
@@ -1242,15 +1041,104 @@
       {
         "id": "certificate",
         "level": "medium",
-        "label": "Pede certificado específico",
-        "detail": "Menciona curso ou documento específico (ex: Safe Pass, empilhadeira ou Garda Vetting)."
+        "label": "Requisito específico: HACCP / Higiene Alimentar",
+        "detail": "A vaga menciona um requisito ou curso específico: HACCP / Higiene Alimentar."
       }
+    ],
+    "specificRequirements": [
+      "HACCP / Higiene Alimentar"
     ],
     "positives": [
       "Part-time / Flexível",
       "Fins de semana / Turnos"
     ],
-    "fitScore": 73,
+    "fitScore": 75,
+    "fitTier": "high",
+    "fitLabel": "Alta chance",
+    "isNewToday": false
+  },
+  {
+    "id": "860b213461f0",
+    "title": "Cleaner",
+    "company": "SBFM",
+    "rawLocation": "Cork, County Cork",
+    "locationLabel": "Região de Cork",
+    "town": "cork",
+    "zone": "county",
+    "salary": "€14.80 an hour",
+    "contractType": "Overtime",
+    "schedule": "unknown",
+    "description": "Shift Details: 8 am - 10 am Monday , 8 am - 0930 am Wednesday Friday - total 5 hours per week. Follow safety and cleaning protocols. Tags: Overtime, Shop, Sanitising surfaces, Permanent, Mops, Stocking, Vacuum cleaners, Waste removal, Bathroom cleaning",
+    "url": "https://www.simplyhired.ie/job/AnkmfxxdPPWzRoEuavLuXyFvcvLpGK73XJ73OafoZm-FUegUPgbiDw",
+    "sources": [
+      {
+        "name": "SimplyHired.ie",
+        "url": "https://www.simplyhired.ie/job/AnkmfxxdPPWzRoEuavLuXyFvcvLpGK73XJ73OafoZm-FUegUPgbiDw"
+      }
+    ],
+    "postedAt": "2026-12-03T13:11:25.487Z",
+    "firstSeenAt": "2026-12-06T17:36:05.443Z",
+    "recommendedCv": {
+      "id": "cleaner",
+      "cvCode": "CV 01",
+      "label": "Cleaner (Limpeza)",
+      "cvFile": "CV_01_Cleaner_General_Cleaner_PT.md",
+      "matchedKeywords": [
+        "cleaner",
+        "cleaning"
+      ]
+    },
+    "secondaryCv": null,
+    "alerts": [],
+    "specificRequirements": [],
+    "positives": [
+      "Fins de semana / Turnos"
+    ],
+    "fitScore": 74,
+    "fitTier": "medium",
+    "fitLabel": "Boa chance",
+    "isNewToday": false
+  },
+  {
+    "id": "b063c4481b85",
+    "title": "Cleaner",
+    "company": "OCS Group",
+    "rawLocation": "Cork, County Cork",
+    "locationLabel": "Região de Cork",
+    "town": "cork",
+    "zone": "county",
+    "salary": "€14.80 an hour",
+    "contractType": "",
+    "schedule": "unknown",
+    "description": "Perform general cleaning duties, including sweeping, vacuuming, mopping, dusting, touch point sanitation, toilet cleaning, descaling, and window cleaning. Tags: Communication skills, Sanitising surfaces, Permanent, Mops, Cleaning kitchen areas, Window cleaning, Proper waste disposal, Stocking, Vacuum cleaners, Bathroom cleaning",
+    "url": "https://www.simplyhired.ie/job/1QGEpUuT9QMZWLMqO-7njhqqMigq6fksIZfuD8Y-NlY5-E-_o_Mh1g",
+    "sources": [
+      {
+        "name": "SimplyHired.ie",
+        "url": "https://www.simplyhired.ie/job/1QGEpUuT9QMZWLMqO-7njhqqMigq6fksIZfuD8Y-NlY5-E-_o_Mh1g"
+      },
+      {
+        "name": "LinkedIn",
+        "url": "https://ie.linkedin.com/jobs/view/cleaner-at-ocs-4496343492"
+      }
+    ],
+    "postedAt": "2026-12-02T00:00:00.000Z",
+    "firstSeenAt": "2026-12-06T17:36:05.443Z",
+    "recommendedCv": {
+      "id": "cleaner",
+      "cvCode": "CV 01",
+      "label": "Cleaner (Limpeza)",
+      "cvFile": "CV_01_Cleaner_General_Cleaner_PT.md",
+      "matchedKeywords": [
+        "cleaner",
+        "cleaning"
+      ]
+    },
+    "secondaryCv": null,
+    "alerts": [],
+    "specificRequirements": [],
+    "positives": [],
+    "fitScore": 74,
     "fitTier": "medium",
     "fitLabel": "Boa chance",
     "isNewToday": false
@@ -1301,6 +1189,7 @@
         "detail": "É um curso curto e comum na Irlanda que dá para fazer online em poucas horas."
       }
     ],
+    "specificRequirements": [],
     "positives": [
       "Treinamento incluso"
     ],
@@ -1341,6 +1230,7 @@
     },
     "secondaryCv": null,
     "alerts": [],
+    "specificRequirements": [],
     "positives": [],
     "fitScore": 70,
     "fitTier": "medium",
@@ -1379,6 +1269,7 @@
     },
     "secondaryCv": null,
     "alerts": [],
+    "specificRequirements": [],
     "positives": [],
     "fitScore": 70,
     "fitTier": "medium",
@@ -1417,6 +1308,7 @@
     },
     "secondaryCv": null,
     "alerts": [],
+    "specificRequirements": [],
     "positives": [],
     "fitScore": 70,
     "fitTier": "medium",
@@ -1455,63 +1347,9 @@
     },
     "secondaryCv": null,
     "alerts": [],
+    "specificRequirements": [],
     "positives": [],
     "fitScore": 70,
-    "fitTier": "medium",
-    "fitLabel": "Boa chance",
-    "isNewToday": false
-  },
-  {
-    "id": "7bad9aa0e079",
-    "title": "General Labourer",
-    "company": "Clark Executive Ltd",
-    "rawLocation": "Ringaskiddy, County Cork",
-    "locationLabel": "Ringaskiddy · Região de Cork",
-    "town": "ringaskiddy",
-    "zone": "county",
-    "salary": "",
-    "contractType": "",
-    "schedule": "flexible",
-    "description": "This is a practical, hands-on role involving outdoor work, manual handling, materials movement and forklift operation. Tags: Maintenance, Forklift, Quality control, Record-keeping, Packing, Machine operation, Labelling, Machine cleaning, Temporary, GMP, Personal protective equipment (PPE) adherence, Production in-process inspection, Factory, Receiving shipments, Safety equipment, Materials handling, Load & unload",
-    "url": "https://www.simplyhired.ie/job/VUn5-CVdTljHwiTnO7cibNFFIgRnkMB5ErXc_SreOdkep5BBkFbnZw",
-    "sources": [
-      {
-        "name": "SimplyHired.ie",
-        "url": "https://www.simplyhired.ie/job/VUn5-CVdTljHwiTnO7cibNFFIgRnkMB5ErXc_SreOdkep5BBkFbnZw"
-      }
-    ],
-    "postedAt": "2026-11-24T12:14:05.969Z",
-    "firstSeenAt": "2026-12-06T17:36:05.451Z",
-    "recommendedCv": {
-      "id": "events-temp",
-      "cvCode": "Geral / Eventos",
-      "label": "Eventos e Temporárias",
-      "cvFile": "CV_TODAS_AS_VAGAS_PT.md",
-      "matchedKeywords": [
-        "temporary",
-        "labourer"
-      ]
-    },
-    "secondaryCv": null,
-    "alerts": [
-      {
-        "id": "certificate",
-        "level": "medium",
-        "label": "Pede certificado específico",
-        "detail": "Menciona curso ou documento específico (ex: Safe Pass, empilhadeira ou Garda Vetting)."
-      },
-      {
-        "id": "manual-handling",
-        "level": "info",
-        "label": "Pede Manual Handling (curso rápido)",
-        "detail": "É um curso curto e comum na Irlanda que dá para fazer online em poucas horas."
-      }
-    ],
-    "positives": [
-      "Part-time / Flexível",
-      "Temporária / Evento"
-    ],
-    "fitScore": 69,
     "fitTier": "medium",
     "fitLabel": "Boa chance",
     "isNewToday": false
@@ -1559,6 +1397,7 @@
         "detail": "Verifique se aceitam estudante ou se o horário bate com o seu."
       }
     ],
+    "specificRequirements": [],
     "positives": [],
     "fitScore": 68,
     "fitTier": "medium",
@@ -1605,8 +1444,127 @@
         "detail": "Verifique se aceitam estudante ou se o horário bate com o seu."
       }
     ],
+    "specificRequirements": [],
     "positives": [],
     "fitScore": 68,
+    "fitTier": "medium",
+    "fitLabel": "Boa chance",
+    "isNewToday": false
+  },
+  {
+    "id": "fbd1870259c2",
+    "title": "Construction Site Office Cleaner - Part Time - Kinsale GAA Club, Sleeven Co. Cork",
+    "company": "MCR GROUP",
+    "rawLocation": "Kinsale, County Cork",
+    "locationLabel": "Kinsale · Região de Cork",
+    "town": "kinsale",
+    "zone": "county",
+    "salary": "From €14.80 an hour",
+    "contractType": "Part-time, Monday to Friday",
+    "schedule": "part-time",
+    "description": "Previous cleaning experience is preferred. Originally established as an outsourcing company, over the years the Group has grown to provide a wide range of… Tags: Part-time, Monday to Friday, Construction site, English, Office, Permanent, Manual Handling Certificate, Manual handling protocols, Safepass Card, Commercial cleaning",
+    "url": "https://www.simplyhired.ie/job/e-su6VeCBuC8CDgdKaf38UfJJ7tYnSOymQBjtUurw8iVsmUWm4JJ-A",
+    "sources": [
+      {
+        "name": "SimplyHired.ie",
+        "url": "https://www.simplyhired.ie/job/e-su6VeCBuC8CDgdKaf38UfJJ7tYnSOymQBjtUurw8iVsmUWm4JJ-A"
+      }
+    ],
+    "postedAt": "2026-12-03T14:24:21.865Z",
+    "firstSeenAt": "2026-12-06T17:36:05.442Z",
+    "recommendedCv": {
+      "id": "cleaner",
+      "cvCode": "CV 01",
+      "label": "Cleaner (Limpeza)",
+      "cvFile": "CV_01_Cleaner_General_Cleaner_PT.md",
+      "matchedKeywords": [
+        "cleaner",
+        "cleaning",
+        "office cleaner"
+      ]
+    },
+    "secondaryCv": null,
+    "alerts": [
+      {
+        "id": "certificate-hard",
+        "level": "high",
+        "label": "Exige licença/certificado: Safe Pass (cartão de obra)",
+        "detail": "Esta vaga pede um documento ou licença específica que precisa ter antes de trabalhar: Safe Pass (cartão de obra)."
+      },
+      {
+        "id": "manual-handling",
+        "level": "info",
+        "label": "Pede Manual Handling (curso rápido)",
+        "detail": "É um curso curto e comum na Irlanda que dá para fazer online em poucas horas."
+      }
+    ],
+    "specificRequirements": [
+      "Safe Pass (cartão de obra)"
+    ],
+    "positives": [
+      "Part-time / Flexível"
+    ],
+    "fitScore": 67,
+    "fitTier": "medium",
+    "fitLabel": "Boa chance",
+    "isNewToday": false
+  },
+  {
+    "id": "a819f64679ad",
+    "title": "Warehouse Operative",
+    "company": "Ashgrove Renewables",
+    "rawLocation": "Cork, County Cork",
+    "locationLabel": "Região de Cork",
+    "town": "cork",
+    "zone": "county",
+    "salary": "€35,000–€40,000 a year",
+    "contractType": "Full-time, Monday to Friday, Part-time",
+    "schedule": "flexible",
+    "description": "Basic computer skills (stock systems, handheld scanners, email). Experience with stock management systems (Zoho Inventory or similar). Tags: Monday to Friday, Computer literacy, Forklift, Warehouse, Cleaning, Warehouse experience, Computer skills, Construction experience, Communication skills, Reach truck, Record-keeping, Counterbalance forklift operation, Packing, Forklift Licence, Cycle-counting stock management, Reach Forklift Licence, Inbound logistics, Stock management software, Manual handling protocols, Bike to work scheme, Organising storage areas, Company pension, Incoming goods inspection, Materials handling, Pallet jack, Cross-functional collaboration, Order picker, Load & unload, On-site parking",
+    "url": "https://www.simplyhired.ie/job/vb1RrXveaLS6-IjXK-BEUCtD9NWU1X8wsfK-Jafxx0m8WrLKT5EZ5A",
+    "sources": [
+      {
+        "name": "SimplyHired.ie",
+        "url": "https://www.simplyhired.ie/job/vb1RrXveaLS6-IjXK-BEUCtD9NWU1X8wsfK-Jafxx0m8WrLKT5EZ5A"
+      }
+    ],
+    "postedAt": "2026-12-03T12:08:06.843Z",
+    "firstSeenAt": "2026-12-06T17:36:05.447Z",
+    "recommendedCv": {
+      "id": "warehouse",
+      "cvCode": "CV 04",
+      "label": "Warehouse / Estoque",
+      "cvFile": "CV_04_Warehouse_Estoque_PT.md",
+      "matchedKeywords": [
+        "warehouse",
+        "stock",
+        "picker",
+        "packing",
+        "order picker"
+      ]
+    },
+    "secondaryCv": null,
+    "alerts": [
+      {
+        "id": "certificate-hard",
+        "level": "high",
+        "label": "Exige licença/certificado: Empilhadeira (Forklift)",
+        "detail": "Esta vaga pede um documento ou licença específica que precisa ter antes de trabalhar: Empilhadeira (Forklift)."
+      },
+      {
+        "id": "manual-handling",
+        "level": "info",
+        "label": "Pede Manual Handling (curso rápido)",
+        "detail": "É um curso curto e comum na Irlanda que dá para fazer online em poucas horas."
+      }
+    ],
+    "specificRequirements": [
+      "Empilhadeira (Forklift)"
+    ],
+    "positives": [
+      "Part-time / Flexível"
+    ],
+    "fitScore": 67,
     "fitTier": "medium",
     "fitLabel": "Boa chance",
     "isNewToday": false
@@ -1651,6 +1609,7 @@
         "detail": "Verifique se aceitam estudante ou se o horário bate com o seu."
       }
     ],
+    "specificRequirements": [],
     "positives": [
       "Treinamento incluso"
     ],
@@ -1699,57 +1658,9 @@
         "detail": "Verifique se aceitam estudante ou se o horário bate com o seu."
       }
     ],
+    "specificRequirements": [],
     "positives": [],
     "fitScore": 64,
-    "fitTier": "medium",
-    "fitLabel": "Boa chance",
-    "isNewToday": false
-  },
-  {
-    "id": "6b85fc1bf901",
-    "title": "Warehouse Operative - Builders Providers",
-    "company": "Elite Talent Hub",
-    "rawLocation": "County Cork",
-    "locationLabel": "Região de Cork",
-    "town": "cork",
-    "zone": "county",
-    "salary": "€28,000–€32,000 a year",
-    "contractType": "Overtime",
-    "schedule": "unknown",
-    "description": "Salary up to EUR 32,000 per year, depending on experience (DOE). Load and unload vehicles and move and store products in the correct areas. Tags: Overtime, Customer service, Forklift, Quality control, Warehouse, Communication skills, Customer communication, Permanent, Packing, Stock auditing, Forklift Licence, Put-away, Client communication, Organising storage areas, Packaging, Receiving shipments, Customer engagement, Quality inspection, Incoming goods inspection, Document review, Materials handling, Picking & packing, Documentation review, Order picker, Load & unload, On-site parking",
-    "url": "https://www.simplyhired.ie/job/86oMEAaQLeACf3sm8KvaAiLaz5rc5EgkDk1I3Elb4ct7oV8wOTsgEQ",
-    "sources": [
-      {
-        "name": "SimplyHired.ie",
-        "url": "https://www.simplyhired.ie/job/86oMEAaQLeACf3sm8KvaAiLaz5rc5EgkDk1I3Elb4ct7oV8wOTsgEQ"
-      }
-    ],
-    "postedAt": "2026-12-01T12:01:31.792Z",
-    "firstSeenAt": "2026-12-06T17:36:05.446Z",
-    "recommendedCv": {
-      "id": "warehouse",
-      "cvCode": "CV 04",
-      "label": "Warehouse / Estoque",
-      "cvFile": "CV_04_Warehouse_Estoque_PT.md",
-      "matchedKeywords": [
-        "warehouse",
-        "stock",
-        "picker",
-        "picking",
-        "packing"
-      ]
-    },
-    "secondaryCv": null,
-    "alerts": [
-      {
-        "id": "certificate",
-        "level": "medium",
-        "label": "Pede certificado específico",
-        "detail": "Menciona curso ou documento específico (ex: Safe Pass, empilhadeira ou Garda Vetting)."
-      }
-    ],
-    "positives": [],
-    "fitScore": 62,
     "fitTier": "medium",
     "fitLabel": "Boa chance",
     "isNewToday": false
@@ -1798,6 +1709,7 @@
         "detail": "Verifique se aceitam estudante ou se o horário bate com o seu."
       }
     ],
+    "specificRequirements": [],
     "positives": [],
     "fitScore": 60,
     "fitTier": "medium",
@@ -1856,6 +1768,7 @@
         "detail": "Verifique se aceitam estudante ou se o horário bate com o seu."
       }
     ],
+    "specificRequirements": [],
     "positives": [
       "Fins de semana / Turnos"
     ],
@@ -1904,6 +1817,7 @@
         "detail": "Verifique se aceitam estudante ou se o horário bate com o seu."
       }
     ],
+    "specificRequirements": [],
     "positives": [],
     "fitScore": 60,
     "fitTier": "medium",
@@ -1946,7 +1860,7 @@
       "cvFile": "CV_03_Housekeeper_PT.md",
       "matchedKeywords": [
         "housekeeping",
-        "accommodation"
+        "accommodation associate"
       ]
     },
     "secondaryCv": null,
@@ -1958,9 +1872,62 @@
         "detail": "Verifique se aceitam estudante ou se o horário bate com o seu."
       }
     ],
+    "specificRequirements": [],
     "positives": [
       "Fins de semana / Turnos"
     ],
+    "fitScore": 56,
+    "fitTier": "medium",
+    "fitLabel": "Boa chance",
+    "isNewToday": false
+  },
+  {
+    "id": "6b85fc1bf901",
+    "title": "Warehouse Operative - Builders Providers",
+    "company": "Elite Talent Hub",
+    "rawLocation": "County Cork",
+    "locationLabel": "Região de Cork",
+    "town": "cork",
+    "zone": "county",
+    "salary": "€28,000–€32,000 a year",
+    "contractType": "Overtime",
+    "schedule": "unknown",
+    "description": "Salary up to EUR 32,000 per year, depending on experience (DOE). Load and unload vehicles and move and store products in the correct areas. Tags: Overtime, Customer service, Forklift, Quality control, Warehouse, Communication skills, Customer communication, Permanent, Packing, Stock auditing, Forklift Licence, Put-away, Client communication, Organising storage areas, Packaging, Receiving shipments, Customer engagement, Quality inspection, Incoming goods inspection, Document review, Materials handling, Picking & packing, Documentation review, Order picker, Load & unload, On-site parking",
+    "url": "https://www.simplyhired.ie/job/86oMEAaQLeACf3sm8KvaAiLaz5rc5EgkDk1I3Elb4ct7oV8wOTsgEQ",
+    "sources": [
+      {
+        "name": "SimplyHired.ie",
+        "url": "https://www.simplyhired.ie/job/86oMEAaQLeACf3sm8KvaAiLaz5rc5EgkDk1I3Elb4ct7oV8wOTsgEQ"
+      }
+    ],
+    "postedAt": "2026-12-01T12:01:31.792Z",
+    "firstSeenAt": "2026-12-06T17:36:05.446Z",
+    "recommendedCv": {
+      "id": "warehouse",
+      "cvCode": "CV 04",
+      "label": "Warehouse / Estoque",
+      "cvFile": "CV_04_Warehouse_Estoque_PT.md",
+      "matchedKeywords": [
+        "warehouse",
+        "stock",
+        "picker",
+        "picking",
+        "packing"
+      ]
+    },
+    "secondaryCv": null,
+    "alerts": [
+      {
+        "id": "certificate-hard",
+        "level": "high",
+        "label": "Exige licença/certificado: Empilhadeira (Forklift)",
+        "detail": "Esta vaga pede um documento ou licença específica que precisa ter antes de trabalhar: Empilhadeira (Forklift)."
+      }
+    ],
+    "specificRequirements": [
+      "Empilhadeira (Forklift)"
+    ],
+    "positives": [],
     "fitScore": 56,
     "fitTier": "medium",
     "fitLabel": "Boa chance",
@@ -2012,6 +1979,7 @@
         "detail": "É um curso curto e comum na Irlanda que dá para fazer online em poucas horas."
       }
     ],
+    "specificRequirements": [],
     "positives": [
       "Fins de semana / Turnos"
     ],
@@ -2063,6 +2031,7 @@
         "detail": "Verifique se aceitam estudante ou se o horário bate com o seu."
       }
     ],
+    "specificRequirements": [],
     "positives": [],
     "fitScore": 56,
     "fitTier": "medium",
@@ -2112,6 +2081,7 @@
         "detail": "Verifique se aceitam estudante ou se o horário bate com o seu."
       }
     ],
+    "specificRequirements": [],
     "positives": [],
     "fitScore": 56,
     "fitTier": "medium",
@@ -2161,10 +2131,143 @@
         "detail": "Verifique se aceitam estudante ou se o horário bate com o seu."
       }
     ],
+    "specificRequirements": [],
     "positives": [],
     "fitScore": 56,
     "fitTier": "medium",
     "fitLabel": "Boa chance",
+    "isNewToday": false
+  },
+  {
+    "id": "7bad9aa0e079",
+    "title": "General Labourer",
+    "company": "Clark Executive Ltd",
+    "rawLocation": "Ringaskiddy, County Cork",
+    "locationLabel": "Ringaskiddy · Região de Cork",
+    "town": "ringaskiddy",
+    "zone": "county",
+    "salary": "",
+    "contractType": "",
+    "schedule": "flexible",
+    "description": "This is a practical, hands-on role involving outdoor work, manual handling, materials movement and forklift operation. Tags: Maintenance, Forklift, Quality control, Record-keeping, Packing, Machine operation, Labelling, Machine cleaning, Temporary, GMP, Personal protective equipment (PPE) adherence, Production in-process inspection, Factory, Receiving shipments, Safety equipment, Materials handling, Load & unload",
+    "url": "https://www.simplyhired.ie/job/VUn5-CVdTljHwiTnO7cibNFFIgRnkMB5ErXc_SreOdkep5BBkFbnZw",
+    "sources": [
+      {
+        "name": "SimplyHired.ie",
+        "url": "https://www.simplyhired.ie/job/VUn5-CVdTljHwiTnO7cibNFFIgRnkMB5ErXc_SreOdkep5BBkFbnZw"
+      }
+    ],
+    "postedAt": "2026-11-24T12:14:05.969Z",
+    "firstSeenAt": "2026-12-06T17:36:05.451Z",
+    "recommendedCv": {
+      "id": "events-temp",
+      "cvCode": "Geral / Eventos",
+      "label": "Eventos e Temporárias",
+      "cvFile": "CV_TODAS_AS_VAGAS_PT.md",
+      "matchedKeywords": [
+        "temporary",
+        "labourer"
+      ]
+    },
+    "secondaryCv": null,
+    "alerts": [
+      {
+        "id": "certificate-hard",
+        "level": "high",
+        "label": "Exige licença/certificado: Empilhadeira (Forklift)",
+        "detail": "Esta vaga pede um documento ou licença específica que precisa ter antes de trabalhar: Empilhadeira (Forklift)."
+      },
+      {
+        "id": "certificate",
+        "level": "medium",
+        "label": "Requisito específico: Regras GMP / Cleanroom",
+        "detail": "A vaga menciona um requisito ou curso específico: Regras GMP / Cleanroom."
+      },
+      {
+        "id": "manual-handling",
+        "level": "info",
+        "label": "Pede Manual Handling (curso rápido)",
+        "detail": "É um curso curto e comum na Irlanda que dá para fazer online em poucas horas."
+      }
+    ],
+    "specificRequirements": [
+      "Empilhadeira (Forklift)",
+      "Regras GMP / Cleanroom"
+    ],
+    "positives": [
+      "Part-time / Flexível",
+      "Temporária / Evento"
+    ],
+    "fitScore": 53,
+    "fitTier": "medium",
+    "fitLabel": "Boa chance",
+    "isNewToday": false
+  },
+  {
+    "id": "ce9c8a5920c1",
+    "title": "Temporary School Meals Cover – 6-Month Fixed-Term - Cork",
+    "company": "The Lunch Bag",
+    "rawLocation": "Cork, County Cork",
+    "locationLabel": "Região de Cork",
+    "town": "cork",
+    "zone": "county",
+    "salary": "€580 a week",
+    "contractType": "Monday to Friday, Holidays",
+    "schedule": "flexible",
+    "description": "We're looking for someone who can commit to the role for the full duration of the contract. Follow and maintain work and cleaning schedules. Tags: Monday to Friday, Holidays, English, Experience working with children, Driving, Cleaning, School, Kitchen health and safety standards, Record-keeping, Access to vehicle required, Food hygiene, Transport setting, Temporary, Catering, Manual Handling Certificate, Food temperature logging, Food safety and hygiene regulations, HACCP, Food delivery, Temperature monitoring, Stocking, Stock replenishment, Fixed term",
+    "url": "https://www.simplyhired.ie/job/bOAObZJmUO1H42_-6yqdv6iXC5JemWLbzxSF9ah7xSq3fFy74wCJ6g",
+    "sources": [
+      {
+        "name": "SimplyHired.ie",
+        "url": "https://www.simplyhired.ie/job/bOAObZJmUO1H42_-6yqdv6iXC5JemWLbzxSF9ah7xSq3fFy74wCJ6g"
+      },
+      {
+        "name": "LinkedIn",
+        "url": "https://ie.linkedin.com/jobs/view/temporary-school-meals-cover-%E2%80%93-6-month-fixed-term-cork-at-the-lunch-bag-4496961895"
+      }
+    ],
+    "postedAt": "2026-12-02T16:58:09.992Z",
+    "firstSeenAt": "2026-12-06T17:36:05.451Z",
+    "recommendedCv": {
+      "id": "events-temp",
+      "cvCode": "Geral / Eventos",
+      "label": "Eventos e Temporárias",
+      "cvFile": "CV_TODAS_AS_VAGAS_PT.md",
+      "matchedKeywords": [
+        "temporary"
+      ]
+    },
+    "secondaryCv": null,
+    "alerts": [
+      {
+        "id": "driving",
+        "level": "high",
+        "label": "Exige carro / CNH",
+        "detail": "A vaga cita carteira de motorista ou carro próprio."
+      },
+      {
+        "id": "certificate",
+        "level": "medium",
+        "label": "Requisito específico: HACCP / Higiene Alimentar",
+        "detail": "A vaga menciona um requisito ou curso específico: HACCP / Higiene Alimentar."
+      },
+      {
+        "id": "manual-handling",
+        "level": "info",
+        "label": "Pede Manual Handling (curso rápido)",
+        "detail": "É um curso curto e comum na Irlanda que dá para fazer online em poucas horas."
+      }
+    ],
+    "specificRequirements": [
+      "HACCP / Higiene Alimentar"
+    ],
+    "positives": [
+      "Part-time / Flexível",
+      "Temporária / Evento"
+    ],
+    "fitScore": 47,
+    "fitTier": "low",
+    "fitLabel": "Ver requisitos",
     "isNewToday": false
   },
   {
@@ -2207,6 +2310,7 @@
         "detail": "A vaga cita carteira de motorista ou carro próprio."
       }
     ],
+    "specificRequirements": [],
     "positives": [],
     "fitScore": 46,
     "fitTier": "low",
@@ -2257,10 +2361,10 @@
         "detail": "Verifique se aceitam estudante ou se o horário bate com o seu."
       },
       {
-        "id": "certificate",
-        "level": "medium",
-        "label": "Pede certificado específico",
-        "detail": "Menciona curso ou documento específico (ex: Safe Pass, empilhadeira ou Garda Vetting)."
+        "id": "certificate-hard",
+        "level": "high",
+        "label": "Exige licença/certificado: Empilhadeira (Forklift)",
+        "detail": "Esta vaga pede um documento ou licença específica que precisa ter antes de trabalhar: Empilhadeira (Forklift)."
       },
       {
         "id": "manual-handling",
@@ -2269,8 +2373,11 @@
         "detail": "É um curso curto e comum na Irlanda que dá para fazer online em poucas horas."
       }
     ],
+    "specificRequirements": [
+      "Empilhadeira (Forklift)"
+    ],
     "positives": [],
-    "fitScore": 44,
+    "fitScore": 38,
     "fitTier": "low",
     "fitLabel": "Ver requisitos",
     "isNewToday": false
@@ -2322,14 +2429,24 @@
         "detail": "Verifique se aceitam estudante ou se o horário bate com o seu."
       },
       {
+        "id": "certificate-hard",
+        "level": "high",
+        "label": "Exige licença/certificado: Empilhadeira (Forklift)",
+        "detail": "Esta vaga pede um documento ou licença específica que precisa ter antes de trabalhar: Empilhadeira (Forklift)."
+      },
+      {
         "id": "certificate",
         "level": "medium",
-        "label": "Pede certificado específico",
-        "detail": "Menciona curso ou documento específico (ex: Safe Pass, empilhadeira ou Garda Vetting)."
+        "label": "Requisito específico: Regras GMP / Cleanroom",
+        "detail": "A vaga menciona um requisito ou curso específico: Regras GMP / Cleanroom."
       }
     ],
+    "specificRequirements": [
+      "Empilhadeira (Forklift)",
+      "Regras GMP / Cleanroom"
+    ],
     "positives": [],
-    "fitScore": 16,
+    "fitScore": 10,
     "fitTier": "low",
     "fitLabel": "Ver requisitos",
     "isNewToday": false
