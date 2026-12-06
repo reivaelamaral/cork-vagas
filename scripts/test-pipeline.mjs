@@ -371,3 +371,44 @@ test("filterCorkNewsItem accepts Cork hiring and opening news and rejects layoff
   assert.equal(layoff, null);
   assert.equal(tech, null);
 });
+
+test("classifyJob accepts Cork junior social media and graphic designer, excludes senior/Dublin", () => {
+  const social = classifyJob({
+    source: "Jobs.ie",
+    title: "Junior Social Media & Content Creator",
+    company: "Cork Studio",
+    location: "Cork City",
+    url: "https://example.com/jobs/18",
+    description: "Mobile video, Reels, TikTok and graphic design for local brands.",
+  });
+  const graphic = classifyJob({
+    source: "SimplyHired.ie",
+    title: "Graphic Designer",
+    company: "Print Cork",
+    location: "Ballincollig, Cork",
+    url: "https://example.com/jobs/19",
+    description: "Part-time graphic design and marketing support.",
+  });
+  const senior = classifyJob({
+    source: "Jobs.ie",
+    title: "Senior Marketing Manager",
+    company: "Corp Cork",
+    location: "Cork City",
+    url: "https://example.com/jobs/20",
+    description: "Lead marketing strategy.",
+  });
+  const dublin = classifyJob({
+    source: "Jobs.ie",
+    title: "Graphic Designer",
+    company: "Dublin Agency",
+    location: "Dublin 2",
+    url: "https://example.com/jobs/21",
+    description: "Graphic design in Dublin.",
+  });
+
+  assert.ok(social && social.recommendedCv.id === "marketing-creative");
+  assert.equal(social.zone, "city");
+  assert.ok(graphic && graphic.recommendedCv.id === "marketing-creative");
+  assert.equal(senior, null);
+  assert.equal(dublin, null);
+});

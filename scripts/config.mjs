@@ -13,6 +13,10 @@ export const SEARCH_QUERIES = [
   "temporary",
   "steward",
   "casual staff",
+  "graphic designer",
+  "social media",
+  "content creator",
+  "marketing assistant",
 ];
 
 export const PART_TIME_PRIORITY_QUERIES = [
@@ -276,7 +280,39 @@ export const CV_PROFILES = [
       "crew member",
     ],
   },
+  {
+    id: "marketing-creative",
+    cvCode: "Portfólio / Criativo",
+    label: "Design / Social / Vídeo",
+    cvFile: "CV + Portfólio (Design / Social Media / Vídeo)",
+    keywords: [
+      "graphic design",
+      "graphic designer",
+      "junior designer",
+      "visual designer",
+      "digital designer",
+      "social media",
+      "content creator",
+      "content creation",
+      "video editor",
+      "videographer",
+      "video producer",
+      "mobile video",
+      "reels",
+      "tiktok",
+      "creative assistant",
+      "marketing assistant",
+      "junior marketing",
+      "digital marketing",
+      "marketing intern",
+      "marketing executive",
+      "brand assistant",
+      "multimedia",
+      "photographer",
+      "videography",
+    ],
+  },
 ];
 
 export const HARD_EXCLUDE_TITLE_REGEX =
-  /\b(software|developer|engineer|architect|analyst|scientist|accountant|solicitor|lawyer|nurse|doctor|gp|dentist|pharmacist|physiotherapist|psychologist|teacher|lecturer|director|head of|vp |vice president|chief |manager|general manager|operations manager|warehouse manager|housekeeping manager|head chef|executive chef|sous chef|chef de partie|sales executive|account executive|account manager|business development|recruiter|hr manager|marketing|graphic designer|hgv|artic|truck driver|bus driver|coach driver|van driver|delivery driver|courier|electrician|plumber|carpenter|mechanic|welder|fitter|quantity surveyor|administrator|coordinator|supervisor|deputy|healthcare assistant|care assistant|barista|detailer|valeter|receptionist|fertility|dental|logistics responsible|bookkeeper|payroll|clerical|office assistant|data entry|customer service|call centre|call center|finance|legal|it support|technician|consultant|microbiologist|specialist|therapist|advisor|team leader|officer|veterinary|vet|surgeon)\b/i;
+  /\b(software|developer|engineer|architect|analyst|scientist|accountant|solicitor|lawyer|nurse|doctor|gp|dentist|pharmacist|physiotherapist|psychologist|teacher|lecturer|director|head of|vp |vice president|chief |manager|general manager|operations manager|warehouse manager|housekeeping manager|head chef|executive chef|sous chef|chef de partie|sales executive|account executive|account manager|business development|recruiter|hr manager|senior|principal|strategist|hgv|artic|truck driver|bus driver|coach driver|van driver|delivery driver|courier|electrician|plumber|carpenter|mechanic|welder|fitter|quantity surveyor|administrator|coordinator|supervisor|deputy|healthcare assistant|care assistant|barista|detailer|valeter|receptionist|fertility|dental|logistics responsible|bookkeeper|payroll|clerical|office assistant|data entry|customer service|call centre|call center|finance|legal|it support|technician|consultant|microbiologist|specialist|therapist|advisor|team leader|officer|veterinary|vet|surgeon)\b/i;
