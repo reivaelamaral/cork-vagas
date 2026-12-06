@@ -136,6 +136,95 @@ body {
   align-items: center;
 }
 
+/* MAIN TABS */
+.view-tabs {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 8px;
+}
+
+.view-tab {
+  height: var(--h-control);
+  padding: 0 16px;
+  border-radius: var(--radius-md);
+  border: 1px solid var(--border-strong);
+  background: var(--surface);
+  color: var(--text-muted);
+  font-family: inherit;
+  font-size: 14px;
+  font-weight: 600;
+  cursor: pointer;
+  display: inline-flex;
+  align-items: center;
+  gap: 8px;
+}
+
+.view-tab:hover {
+  background: var(--surface-subtle);
+  color: var(--text);
+}
+
+.view-tab.is-active {
+  background: var(--accent);
+  border-color: var(--accent);
+  color: #ffffff;
+}
+
+.tab-count {
+  padding: 2px 8px;
+  border-radius: 999px;
+  background: rgba(15, 23, 42, 0.08);
+  font-family: "JetBrains Mono", monospace;
+  font-size: 12px;
+  font-weight: 600;
+}
+
+.view-tab.is-active .tab-count {
+  background: rgba(255, 255, 255, 0.22);
+  color: #ffffff;
+}
+
+#view-jobs {
+  display: flex;
+  flex-direction: column;
+  gap: 20px;
+}
+
+.radar-view {
+  display: flex;
+  flex-direction: column;
+  gap: 16px;
+}
+
+.radar-card {
+  padding: 16px 20px;
+  border-radius: var(--radius-lg);
+  border: 1px solid var(--border);
+  background: var(--surface);
+  display: flex;
+  flex-direction: column;
+  gap: 12px;
+}
+
+.radar-card-header {
+  display: flex;
+  flex-direction: column;
+  gap: 4px;
+}
+
+.section-title {
+  margin: 0;
+  font-size: 16px;
+  font-weight: 700;
+  color: var(--text);
+}
+
+.radar-copy {
+  margin: 0;
+  font-size: 13px;
+  color: var(--text-muted);
+}
+
 /* BUTTONS & INPUTS — Strict uniform 36px height */
 .btn,
 .control-input,

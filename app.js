@@ -18,11 +18,15 @@ const STATUS_OPTIONS = [
 
 const state = {
   jobs: [],
+  news: [],
   meta: null,
   userState: loadUserState(),
   translations: loadTranslations(),
+  newsTranslations: {},
   translatedCardIds: new Set(),
+  translatedNewsIds: new Set(),
   dialogTranslated: false,
+  activeTab: "jobs",
   filters: {
     cv: "all",
     search: "",
@@ -643,6 +647,123 @@ function renderJobsList() {
 function renderAll() {
   renderHeaderAndKpis();
   renderJobsList();
+  renderNewsList();
+  document.getElementById("tab-jobs-count").textContent = String(state.jobs.length);
+  document.getElementById("tab-radar-count").textContent = String(state.news.length);
+}
+
+function renderNewsList() {
+  const container = document.getElementById("news-list");
+  if (!container) return;
+  container.textContent = "";
+
+  if (!Array.isArray(state.news) || state.news.length === 0) {
+    container.appendChild(
+      el(
+        "p",
+        "radar-copy",
+        "Nenhuma notícia nova de contratação encontrada hoje. Use os botões do Google acima para pesquisar direto na semana!"
+      )
+    );
+    return;
+  }
+
+  const fragment = document.createDocumentFragment();
+  for (const item of state.news) {
+    const card = el("article", "job-card");
+    const topRow = el("div", "job-card-top");
+
+    const badgeClass =
+      item.category === "feira"
+        ? "badge-new"
+        : item.category === "contratando"
+          ? "badge-fit-high"
+          : "badge-cv";
+    topRow.appendChild(el("span", `badge ${badgeClass}`, item.badge || "Notícia de Cork"));
+    if (item.source) {
+      topRow.appendChild(el("span", "badge badge-schedule-neutral", item.source));
+    }
+    if (item.publishedAt) {
+      topRow.appendChild(
+        el("span", "badge badge-schedule-neutral", formatRelativeTime(item.publishedAt))
+      );
+    }
+    card.appendChild(topRow);
+
+    const isTranslated =
+      state.translatedNewsIds.has(item.id) && Boolean(state.newsTranslations[item.id]);
+    const titleEl = el(
+      "h3",
+      "job-title",
+      isTranslated ? state.newsTranslations[item.id] : item.headline
+    );
+    card.appendChild(titleEl);
+
+    if (item.tip) {
+      card.appendChild(el("p", "radar-copy", item.tip));
+    }
+
+    const footer = el("div", "job-card-footer");
+    const ctaGroup = el("div", "job-cta-group");
+
+    const validUrl = safeExternalUrl(item.url);
+    if (validUrl) {
+      const link = el("a", "btn btn-primary btn-compact", "Ler notícia ↗");
+      link.href = validUrl;
+      link.target = "_blank";
+      link.rel = "noopener noreferrer";
+      ctaGroup.appendChild(link);
+    }
+
+    const translateBtn = el(
+      "button",
+      "btn btn-secondary btn-compact",
+      isTranslated ? "Ver em inglês" : "Traduzir"
+    );
+    translateBtn.type = "button";
+    translateBtn.addEventListener("click", async () => {
+      if (state.translatedNewsIds.has(item.id)) {
+        state.translatedNewsIds.delete(item.id);
+        titleEl.textContent = item.headline;
+        translateBtn.textContent = "Traduzir";
+        return;
+      }
+      translateBtn.disabled = true;
+      translateBtn.textContent = "Traduzindo...";
+      try {
+        if (!state.newsTranslations[item.id]) {
+          state.newsTranslations[item.id] = await translateSegment(item.headline);
+        }
+        state.translatedNewsIds.add(item.id);
+        titleEl.textContent = state.newsTranslations[item.id];
+        translateBtn.textContent = "Ver em inglês";
+      } catch {
+        translateBtn.textContent = "Traduzir";
+        showBanner("Não deu para traduzir o título agora. Tente novamente em instantes.", true);
+      } finally {
+        translateBtn.disabled = false;
+      }
+    });
+    ctaGroup.appendChild(translateBtn);
+
+    footer.appendChild(ctaGroup);
+    card.appendChild(footer);
+    fragment.appendChild(card);
+  }
+  container.appendChild(fragment);
+}
+
+function switchTab(tabName) {
+  state.activeTab = tabName;
+  const isJobs = tabName === "jobs";
+
+  document.getElementById("tab-jobs").classList.toggle("is-active", isJobs);
+  document.getElementById("tab-jobs").setAttribute("aria-selected", String(isJobs));
+  document.getElementById("tab-radar").classList.toggle("is-active", !isJobs);
+  document.getElementById("tab-radar").setAttribute("aria-selected", String(!isJobs));
+
+  document.getElementById("view-jobs").hidden = !isJobs;
+  document.getElementById("view-radar").hidden = isJobs;
 }
 
 function openJobDialog(jobId) {
@@ -805,13 +926,15 @@ function setupLightDismissFallback(dialog) {
 
 async function loadData() {
   try {
-    const [jobsRes, metaRes] = await Promise.all([
+    const [jobsRes, metaRes, newsRes] = await Promise.all([
       fetch(`data/jobs.json?t=${Date.now()}`),
       fetch(`data/meta.json?t=${Date.now()}`),
+      fetch(`data/news.json?t=${Date.now()}`),
     ]);
     if (!jobsRes.ok) throw new Error("Não foi possível carregar data/jobs.json");
     state.jobs = await jobsRes.json();
     state.meta = metaRes.ok ? await metaRes.json() : null;
+    state.news = newsRes.ok ? await newsRes.json() : [];
     hideBanner();
   } catch (err) {
     showBanner(
@@ -878,8 +1001,11 @@ function wireEvents() {
     refreshBtn.addEventListener("click", refreshNow);
   }
 
+  document.getElementById("tab-jobs").addEventListener("click", () => switchTab("jobs"));
+  document.getElementById("tab-radar").addEventListener("click", () => switchTab("radar"));
+
   document.getElementById("btn-social").addEventListener("click", () => {
-    document.getElementById("social-dialog").showModal();
+    switchTab("radar");
   });
 
   document.getElementById("btn-sources").addEventListener("click", () => {
@@ -1039,7 +1165,6 @@ function wireEvents() {
 
   setupLightDismissFallback(document.getElementById("job-dialog"));
   setupLightDismissFallback(document.getElementById("sources-dialog"));
-  setupLightDismissFallback(document.getElementById("social-dialog"));
 }
 
 wireEvents();

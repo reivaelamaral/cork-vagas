@@ -4,6 +4,7 @@ import { fileURLToPath } from "node:url";
 import { classifyJob } from "./classify.mjs";
 import { dedupeJobs } from "./dedupe.mjs";
 import { enrichJobs } from "./enrich.mjs";
+import { collectCorkNews } from "./news.mjs";
 import { jobsieSource } from "./sources/jobsie.mjs";
 import { simplyhiredSource } from "./sources/simplyhired.mjs";
 import { talentSource } from "./sources/talent.mjs";
@@ -16,6 +17,7 @@ const __dirname = path.dirname(fileURLToPath(import.meta.url));
 const ROOT_DIR = path.resolve(__dirname, "..");
 const DATA_DIR = path.join(ROOT_DIR, "data");
 const JOBS_PATH = path.join(DATA_DIR, "jobs.json");
+const NEWS_PATH = path.join(DATA_DIR, "news.json");
 const META_PATH = path.join(DATA_DIR, "meta.json");
 
 const MAX_AGE_DAYS = 14;
@@ -165,6 +167,7 @@ export async function runCollect() {
     });
 
   const finalJobs = await enrichJobs(recentJobs);
+  const newsItems = await collectCorkNews();
 
   finalJobs.sort((a, b) => {
     if (b.fitScore !== a.fitScore) return b.fitScore - a.fitScore;
@@ -174,6 +177,7 @@ export async function runCollect() {
   const meta = {
     updatedAt: new Date().toISOString(),
     totalJobs: finalJobs.length,
+    newsCount: newsItems.length,
     newToday: finalJobs.filter((j) => j.isNewToday).length,
     partTimeOrFlexible: finalJobs.filter(
       (j) => j.schedule === "part-time" || j.schedule === "flexible"
@@ -184,9 +188,10 @@ export async function runCollect() {
   };
 
   await fs.writeFile(JOBS_PATH, JSON.stringify(finalJobs, null, 2) + "\n", "utf8");
+  await fs.writeFile(NEWS_PATH, JSON.stringify(newsItems, null, 2) + "\n", "utf8");
   await fs.writeFile(META_PATH, JSON.stringify(meta, null, 2) + "\n", "utf8");
 
-  return { jobs: finalJobs, meta };
+  return { jobs: finalJobs, news: newsItems, meta };
 }
 
 // Run when invoked directly via CLI

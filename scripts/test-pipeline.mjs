@@ -3,6 +3,7 @@ import assert from "node:assert/strict";
 import { classifyJob } from "./classify.mjs";
 import { dedupeJobs } from "./dedupe.mjs";
 import { htmlToStructuredText } from "./format-text.mjs";
+import { filterCorkNewsItem } from "./news.mjs";
 
 test("classifyJob recommends CV 01 for part-time cleaner in Cork City with high fit", () => {
   const job = classifyJob({
@@ -341,4 +342,32 @@ test("classifyJob detects alerts from structured qualifications array", () => {
   assert.ok(job.alerts.some((a) => a.id === "driving"));
   assert.ok(job.alerts.some((a) => a.id === "certificate-hard" && a.label.includes("Safe Pass")));
   assert.ok(job.alerts.some((a) => a.id === "certificate" && a.label.includes("HACCP")));
+});
+
+test("filterCorkNewsItem accepts Cork hiring and opening news and rejects layoffs/tech", () => {
+  const hiring = filterCorkNewsItem({
+    title: "Applegreen North Ring Road Is Hiring - RedFM.ie",
+    url: "https://example.com/news/1",
+    pubDate: "Thu, 26 Nov 2026 03:30:00 GMT",
+  });
+  const opening = filterCorkNewsItem({
+    title: "New restaurant for Cork's largest town just in time for Christmas - Cork Beo",
+    url: "https://example.com/news/2",
+    pubDate: "Wed, 02 Dec 2026 19:19:29 GMT",
+  });
+  const layoff = filterCorkNewsItem({
+    title: "Jobs at risk as Hibernia Line ferry service to France ceases operations - echo live",
+    url: "https://example.com/news/3",
+    pubDate: "Fri, 27 Nov 2026 07:01:53 GMT",
+  });
+  const tech = filterCorkNewsItem({
+    title: "7 companies in Cork recruiting for technical architecture roles - Silicon Republic",
+    url: "https://example.com/news/4",
+    pubDate: "Thu, 12 Nov 2026 08:00:00 GMT",
+  });
+
+  assert.ok(hiring && hiring.category === "contratando");
+  assert.ok(opening && opening.category === "inauguracao");
+  assert.equal(layoff, null);
+  assert.equal(tech, null);
 });
