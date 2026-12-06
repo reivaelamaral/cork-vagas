@@ -3,6 +3,7 @@ name: Atualizar vagas de Cork todo dia
 on:
   schedule:
     - cron: "30 7 * * *"
+    - cron: "30 15 * * *"
   workflow_dispatch:
 
 permissions:

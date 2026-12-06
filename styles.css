@@ -674,6 +674,29 @@ body {
   color: var(--text);
 }
 
+.dialog-section-header {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  justify-content: space-between;
+  gap: 8px;
+}
+
+.dialog-section-actions,
+.social-links-grid {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 8px;
+}
+
+.job-translated-badge {
+  display: inline-block;
+  margin-bottom: 4px;
+  font-size: 12px;
+  font-weight: 600;
+  color: var(--accent);
+}
+
 .dialog-text {
   margin: 0;
   font-size: 14px;

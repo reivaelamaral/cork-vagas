@@ -1,4 +1,5 @@
 const USER_STATE_KEY = "cork_vagas_user_state_v1";
+const TRANSLATIONS_KEY = "cork_vagas_translations_v1";
 
 const SCHEDULE_LABELS = {
   "part-time": "Part-time",
@@ -19,6 +20,9 @@ const state = {
   jobs: [],
   meta: null,
   userState: loadUserState(),
+  translations: loadTranslations(),
+  translatedCardIds: new Set(),
+  dialogTranslated: false,
   filters: {
     cv: "all",
     search: "",
@@ -53,6 +57,95 @@ function saveUserState() {
   } catch {
     // Ignore storage quota errors
   }
+}
+
+function loadTranslations() {
+  try {
+    const raw = localStorage.getItem(TRANSLATIONS_KEY);
+    if (!raw) return {};
+    const parsed = JSON.parse(raw);
+    return parsed && typeof parsed === "object" ? parsed : {};
+  } catch {
+    return {};
+  }
+}
+
+function saveTranslations() {
+  try {
+    localStorage.setItem(TRANSLATIONS_KEY, JSON.stringify(state.translations));
+  } catch {
+    // Ignore storage quota errors
+  }
+}
+
+function buildGoogleTranslateUrl(text = "") {
+  const snippet = String(text || "").slice(0, 1800);
+  return `https://translate.google.com/?sl=en&tl=pt&text=${encodeURIComponent(snippet)}&op=translate`;
+}
+
+function splitIntoChunks(text, maxLen = 450, maxChunks = 5) {
+  const clean = String(text || "").replace(/\s+/g, " ").trim();
+  if (!clean) return [];
+  const sentences = clean.match(/[^.!?\n]+[.!?\n]*/g) || [clean];
+  const chunks = [];
+  let current = "";
+
+  for (const s of sentences) {
+    if (s.length > maxLen) {
+      if (current) {
+        chunks.push(current.trim());
+        current = "";
+      }
+      for (let i = 0; i < s.length; i += maxLen) {
+        chunks.push(s.slice(i, i + maxLen).trim());
+        if (chunks.length >= maxChunks) return chunks;
+      }
+      continue;
+    }
+    if ((current + " " + s).trim().length > maxLen) {
+      if (current) chunks.push(current.trim());
+      current = s;
+      if (chunks.length >= maxChunks) return chunks;
+    } else {
+      current = (current + " " + s).trim();
+    }
+  }
+  if (current && chunks.length < maxChunks) {
+    chunks.push(current.trim());
+  }
+  return chunks.slice(0, maxChunks);
+}
+
+async function translateTextToPt(text, jobId) {
+  if (state.translations[jobId]?.descriptionPt) {
+    return state.translations[jobId].descriptionPt;
+  }
+  const chunks = splitIntoChunks(text, 450, 5);
+  if (chunks.length === 0) {
+    throw new Error("Sem texto para traduzir.");
+  }
+
+  const translatedParts = [];
+  for (const chunk of chunks) {
+    const res = await fetch(
+      `https://api.mymemory.translated.net/get?q=${encodeURIComponent(chunk)}&langpair=en|pt-BR`
+    );
+    if (!res.ok) throw new Error("Serviço de tradução indisponível agora.");
+    const data = await res.json();
+    const out = data?.responseData?.translatedText;
+    if (!out || /MYMEMORY WARNING/i.test(out)) {
+      throw new Error("Limite diário de tradução rápida atingido.");
+    }
+    translatedParts.push(out);
+  }
+
+  const fullPt = translatedParts.join(" ").trim();
+  state.translations[jobId] = {
+    ...(state.translations[jobId] || {}),
+    descriptionPt: fullPt,
+  };
+  saveTranslations();
+  return fullPt;
 }
 
 function getJobState(jobId) {
@@ -196,15 +289,16 @@ function getFilteredJobs() {
 
 function renderHeaderAndKpis() {
   const headerMeta = document.getElementById("header-meta");
+  const cloudHint = !isLocalhost ? " · Atualiza sozinho às 07h30 e 15h30" : "";
   if (state.meta?.updatedAt) {
     const updatedText = formatRelativeTime(state.meta.updatedAt);
     const dedupPart =
       state.meta.duplicatesRemoved > 0
         ? ` · ${state.meta.duplicatesRemoved} repetidas juntadas`
         : "";
-    headerMeta.textContent = `Atualizado ${updatedText} · ${state.jobs.length} vagas em Cork${dedupPart}`;
+    headerMeta.textContent = `Atualizado ${updatedText} · ${state.jobs.length} vagas em Cork${dedupPart}${cloudHint}`;
   } else {
-    headerMeta.textContent = `${state.jobs.length} vagas encontradas em Cork`;
+    headerMeta.textContent = `${state.jobs.length} vagas encontradas em Cork${cloudHint}`;
   }
 
   const activeJobs = state.jobs.filter((j) => getJobState(j.id).status !== "discarded");
@@ -314,9 +408,22 @@ function buildJobCard(job) {
   }
   card.appendChild(signalsRow);
 
-  // Description preview
+  // Description preview + inline translation support
+  let snippetEl = null;
+  let translatedBadge = null;
   if (job.description) {
-    card.appendChild(el("p", "job-snippet", job.description));
+    const isTranslated =
+      state.translatedCardIds.has(job.id) && Boolean(state.translations[job.id]?.descriptionPt);
+    translatedBadge = el("span", "job-translated-badge", "Traduzido para português");
+    translatedBadge.hidden = !isTranslated;
+    card.appendChild(translatedBadge);
+
+    snippetEl = el(
+      "p",
+      "job-snippet",
+      isTranslated ? state.translations[job.id].descriptionPt : job.description
+    );
+    card.appendChild(snippetEl);
   }
 
   // Footer actions
@@ -325,7 +432,7 @@ function buildJobCard(job) {
 
   const validUrl = safeExternalUrl(job.url);
   if (validUrl) {
-    const applyLink = el("a", "btn btn-primary btn-compact", "Abrir vaga e candidatar");
+    const applyLink = el("a", "btn btn-primary btn-compact", "Ver anúncio no site ↗");
     applyLink.href = validUrl;
     applyLink.target = "_blank";
     applyLink.rel = "noopener noreferrer";
@@ -336,6 +443,45 @@ function buildJobCard(job) {
   detailsBtn.type = "button";
   detailsBtn.addEventListener("click", () => openJobDialog(job.id));
   ctaGroup.appendChild(detailsBtn);
+
+  if (job.description && snippetEl) {
+    const isTranslated =
+      state.translatedCardIds.has(job.id) && Boolean(state.translations[job.id]?.descriptionPt);
+    const translateBtn = el(
+      "button",
+      "btn btn-secondary btn-compact",
+      isTranslated ? "Ver em inglês" : "Traduzir"
+    );
+    translateBtn.type = "button";
+    translateBtn.addEventListener("click", async () => {
+      if (state.translatedCardIds.has(job.id)) {
+        state.translatedCardIds.delete(job.id);
+        snippetEl.textContent = job.description;
+        translatedBadge.hidden = true;
+        translateBtn.textContent = "Traduzir";
+        return;
+      }
+
+      translateBtn.disabled = true;
+      translateBtn.textContent = "Traduzindo...";
+      try {
+        const pt = await translateTextToPt(job.description, job.id);
+        state.translatedCardIds.add(job.id);
+        snippetEl.textContent = pt;
+        translatedBadge.hidden = false;
+        translateBtn.textContent = "Ver em inglês";
+      } catch {
+        translateBtn.textContent = "Traduzir";
+        showBanner(
+          "A tradução rápida falhou agora. Clique em 'Ver detalhes' e use o botão 'Google Tradutor'.",
+          true
+        );
+      } finally {
+        translateBtn.disabled = false;
+      }
+    });
+    ctaGroup.appendChild(translateBtn);
+  }
 
   footer.appendChild(ctaGroup);
 
@@ -438,9 +584,30 @@ function openJobDialog(jobId) {
   document.getElementById("dialog-cv-reason").textContent =
     `Use o arquivo ${job.recommendedCv?.cvFile || "do seu currículo"}. ${matched}${secondaryText}`;
 
-  document.getElementById("dialog-job-description").textContent =
-    job.description ||
-    "Este site mostrou apenas o título e local. Clique no botão abaixo para ler o anúncio completo e enviar seu currículo.";
+  const descEl = document.getElementById("dialog-job-description");
+  const translateBtn = document.getElementById("dialog-btn-translate");
+  const gTranslateBtn = document.getElementById("dialog-btn-gtranslate");
+
+  const hasDescription = Boolean(job.description);
+  const alreadyTranslated =
+    hasDescription &&
+    state.translatedCardIds.has(job.id) &&
+    Boolean(state.translations[job.id]?.descriptionPt);
+
+  state.dialogTranslated = alreadyTranslated;
+  descEl.textContent = alreadyTranslated
+    ? state.translations[job.id].descriptionPt
+    : job.description ||
+      "Este site mostrou apenas o título e local. Clique no botão abaixo para ler o anúncio completo.";
+
+  translateBtn.hidden = !hasDescription;
+  translateBtn.disabled = false;
+  translateBtn.textContent = alreadyTranslated
+    ? "Ver original em inglês"
+    : "Traduzir para português";
+
+  const textForGoogle = `${job.title}\n\n${job.description || ""}`.trim();
+  gTranslateBtn.href = buildGoogleTranslateUrl(textForGoogle);
 
   const noteInput = document.getElementById("dialog-note-input");
   noteInput.value = userJob.note || "";
@@ -563,17 +730,55 @@ function clearAllFilters() {
 
 function wireEvents() {
   const refreshBtn = document.getElementById("btn-refresh");
-  const autoBadge = document.getElementById("auto-mode-badge");
+  const cloudRefreshBtn = document.getElementById("btn-cloud-refresh");
   if (!isLocalhost) {
     refreshBtn.hidden = true;
-    autoBadge.hidden = false;
+    cloudRefreshBtn.hidden = false;
   } else {
     refreshBtn.addEventListener("click", refreshNow);
   }
 
+  document.getElementById("btn-social").addEventListener("click", () => {
+    document.getElementById("social-dialog").showModal();
+  });
+
   document.getElementById("btn-sources").addEventListener("click", () => {
     renderSourcesDialog();
     document.getElementById("sources-dialog").showModal();
+  });
+
+  document.getElementById("dialog-btn-translate").addEventListener("click", async () => {
+    const job = state.jobs.find((j) => j.id === state.activeDialogJobId);
+    if (!job || !job.description) return;
+    const descEl = document.getElementById("dialog-job-description");
+    const btn = document.getElementById("dialog-btn-translate");
+
+    if (state.dialogTranslated) {
+      state.dialogTranslated = false;
+      state.translatedCardIds.delete(job.id);
+      descEl.textContent = job.description;
+      btn.textContent = "Traduzir para português";
+      renderJobsList();
+      return;
+    }
+
+    btn.disabled = true;
+    btn.textContent = "Traduzindo...";
+    try {
+      const pt = await translateTextToPt(job.description, job.id);
+      state.dialogTranslated = true;
+      state.translatedCardIds.add(job.id);
+      descEl.textContent = pt;
+      btn.textContent = "Ver original em inglês";
+      renderJobsList();
+    } catch {
+      btn.textContent = "Traduzir para português";
+      descEl.textContent =
+        "Não foi possível traduzir automaticamente agora. Use o botão 'Google Tradutor ↗' ao lado.\n\n" +
+        job.description;
+    } finally {
+      btn.disabled = false;
+    }
   });
 
   document.querySelectorAll(".pill").forEach((pill) => {
@@ -692,6 +897,7 @@ function wireEvents() {
 
   setupLightDismissFallback(document.getElementById("job-dialog"));
   setupLightDismissFallback(document.getElementById("sources-dialog"));
+  setupLightDismissFallback(document.getElementById("social-dialog"));
 }
 
 wireEvents();

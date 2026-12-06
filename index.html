@@ -35,11 +35,21 @@
       </div>
 
       <div class="header-actions">
-        <span class="auto-badge" id="auto-mode-badge" hidden>
-          Atualização diária automática
-        </span>
+        <a
+          class="btn btn-primary"
+          id="btn-cloud-refresh"
+          href="https://github.com/reivaelamaral/cork-vagas/actions/workflows/daily-jobs.yml"
+          target="_blank"
+          rel="noopener noreferrer"
+          hidden
+        >
+          Atualizar pelo celular ↗
+        </a>
         <button type="button" class="btn btn-primary" id="btn-refresh">
           Buscar vagas agora
+        </button>
+        <button type="button" class="btn btn-secondary" id="btn-social">
+          Facebook e Instagram
         </button>
         <button type="button" class="btn btn-secondary" id="btn-sources">
           Sites e Backup
@@ -198,7 +208,23 @@
       </div>
 
       <div class="dialog-box">
-        <h3 class="dialog-section-title">Descrição da vaga</h3>
+        <div class="dialog-section-header">
+          <h3 class="dialog-section-title">Descrição da vaga</h3>
+          <div class="dialog-section-actions">
+            <button type="button" class="btn btn-secondary btn-compact" id="dialog-btn-translate">
+              Traduzir para português
+            </button>
+            <a
+              class="btn btn-secondary btn-compact"
+              id="dialog-btn-gtranslate"
+              href="https://translate.google.com/?sl=en&tl=pt"
+              target="_blank"
+              rel="noopener noreferrer"
+            >
+              Google Tradutor ↗
+            </a>
+          </div>
+        </div>
         <p class="dialog-text dialog-description" id="dialog-job-description"></p>
       </div>
 
@@ -270,6 +296,56 @@
             Restaurar backup
             <input type="file" id="input-import-state" accept="application/json" hidden />
           </label>
+        </div>
+      </div>
+    </div>
+  </dialog>
+
+  <!-- MODAL: FACEBOOK E INSTAGRAM -->
+  <dialog id="social-dialog" class="app-dialog" closedby="any" aria-labelledby="social-dialog-title">
+    <div class="dialog-header">
+      <div>
+        <span class="dialog-eyebrow">Redes Sociais em Cork</span>
+        <h2 class="dialog-title" id="social-dialog-title">Buscar no Facebook e Instagram</h2>
+      </div>
+      <form method="dialog">
+        <button type="submit" class="btn btn-secondary btn-compact" aria-label="Fechar janela">
+          Fechar
+        </button>
+      </form>
+    </div>
+
+    <div class="dialog-body">
+      <p class="dialog-text">
+        O Facebook e o Instagram pedem login e bloqueiam buscas automáticas. Por isso deixamos estes atalhos prontos para abrir direto no seu celular já pesquisados para Cork:
+      </p>
+
+      <div class="dialog-box">
+        <h3 class="dialog-section-title">Facebook · Posts recentes em Cork</h3>
+        <div class="social-links-grid">
+          <a class="btn btn-secondary btn-compact" href="https://www.facebook.com/search/posts/?q=cleaner%20cork" target="_blank" rel="noopener noreferrer">Cleaner em Cork ↗</a>
+          <a class="btn btn-secondary btn-compact" href="https://www.facebook.com/search/posts/?q=kitchen%20porter%20cork" target="_blank" rel="noopener noreferrer">Kitchen Porter em Cork ↗</a>
+          <a class="btn btn-secondary btn-compact" href="https://www.facebook.com/search/posts/?q=housekeeper%20cork" target="_blank" rel="noopener noreferrer">Housekeeper em Cork ↗</a>
+          <a class="btn btn-secondary btn-compact" href="https://www.facebook.com/search/posts/?q=warehouse%20cork" target="_blank" rel="noopener noreferrer">Warehouse / Estoque em Cork ↗</a>
+          <a class="btn btn-secondary btn-compact" href="https://www.facebook.com/search/posts/?q=vagas%20cork" target="_blank" rel="noopener noreferrer">Vagas em Cork (em português) ↗</a>
+        </div>
+      </div>
+
+      <div class="dialog-box">
+        <h3 class="dialog-section-title">Facebook · Grupos de vagas e brasileiros</h3>
+        <div class="social-links-grid">
+          <a class="btn btn-secondary btn-compact" href="https://www.facebook.com/search/groups/?q=brasileiros%20em%20cork" target="_blank" rel="noopener noreferrer">Grupos: Brasileiros em Cork ↗</a>
+          <a class="btn btn-secondary btn-compact" href="https://www.facebook.com/search/groups/?q=jobs%20in%20cork" target="_blank" rel="noopener noreferrer">Grupos: Jobs in Cork ↗</a>
+        </div>
+      </div>
+
+      <div class="dialog-box">
+        <h3 class="dialog-section-title">Instagram · Hashtags de vagas em Cork</h3>
+        <div class="social-links-grid">
+          <a class="btn btn-secondary btn-compact" href="https://www.instagram.com/explore/tags/corkjobs/" target="_blank" rel="noopener noreferrer">#corkjobs ↗</a>
+          <a class="btn btn-secondary btn-compact" href="https://www.instagram.com/explore/tags/jobscork/" target="_blank" rel="noopener noreferrer">#jobscork ↗</a>
+          <a class="btn btn-secondary btn-compact" href="https://www.instagram.com/explore/tags/brasileirosemcork/" target="_blank" rel="noopener noreferrer">#brasileirosemcork ↗</a>
+          <a class="btn btn-secondary btn-compact" href="https://www.instagram.com/explore/tags/corkhiring/" target="_blank" rel="noopener noreferrer">#corkhiring ↗</a>
         </div>
       </div>
     </div>
