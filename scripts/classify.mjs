@@ -105,7 +105,9 @@ function scoreCvProfiles(title, description) {
 
 export function detectSchedule(contractType = "", title = "", description = "") {
   const titleLower = String(title).toLowerCase();
-  const hasPartOrFlexInTitle = /\b(part[-\s]?time|flexible|flexi)\b/i.test(titleLower);
+  const hasPartOrFlexInTitle = /\b(part[-\s]?time|flexible|flexi|temporary|casual|seasonal)\b/i.test(
+    titleLower
+  );
   if (/\bfull[-\s]?time\b/i.test(titleLower) && !hasPartOrFlexInTitle) {
     return "full-time";
   }
@@ -117,7 +119,7 @@ export function detectSchedule(contractType = "", title = "", description = "") 
       combined
     );
   const isFlexible =
-    /\b(flexible|flexi|casual|relief|bank|zero hour|part[-\s]?time or full[-\s]?time|full or part[-\s]?time|part[-\s]?time\s*\/\s*full[-\s]?time|student)\b/i.test(
+    /\b(flexible|flexi|casual|relief|bank|zero hour|part[-\s]?time or full[-\s]?time|full or part[-\s]?time|part[-\s]?time\s*\/\s*full[-\s]?time|student|temporary|seasonal|festive|matchday|ad hoc|on-call|event staff)\b/i.test(
       combined
     );
   const isFullTime =
@@ -228,6 +230,13 @@ function detectPositives(title, description, schedule) {
   }
   if (/\b(weekend|weekends|morning|mornings|evening|evenings|shift|shifts)\b/i.test(combined)) {
     positives.push("Fins de semana / Turnos");
+  }
+  if (
+    /\b(temporary|seasonal|christmas temp|festive|event staff|events staff|festival|matchday|casual)\b/i.test(
+      combined
+    )
+  ) {
+    positives.push("Temporária / Evento");
   }
 
   return positives;

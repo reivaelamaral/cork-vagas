@@ -9,6 +9,10 @@ export const SEARCH_QUERIES = [
   "stock assistant",
   "laundry operative",
   "catering assistant",
+  "event staff",
+  "temporary",
+  "steward",
+  "casual staff",
 ];
 
 export const PART_TIME_PRIORITY_QUERIES = [
@@ -16,6 +20,7 @@ export const PART_TIME_PRIORITY_QUERIES = [
   "kitchen porter",
   "housekeeper",
   "warehouse",
+  "event staff",
 ];
 
 export const CORK_CITY_AREAS = [
@@ -222,7 +227,54 @@ export const CV_PROFILES = [
       "washroom",
     ],
   },
+  {
+    id: "events-temp",
+    cvCode: "Geral / Eventos",
+    label: "Eventos e Temporárias",
+    cvFile: "CV_TODAS_AS_VAGAS_PT.md",
+    keywords: [
+      "event staff",
+      "events staff",
+      "event crew",
+      "event assistant",
+      "event helper",
+      "steward",
+      "usher",
+      "festival",
+      "concert",
+      "stadium",
+      "matchday",
+      "match day",
+      "venue staff",
+      "banquet",
+      "banqueting",
+      "cloakroom",
+      "food runner",
+      "runner",
+      "floor staff",
+      "waiting staff",
+      "catering staff",
+      "hospitality staff",
+      "casual staff",
+      "casual worker",
+      "temporary",
+      "seasonal",
+      "christmas temp",
+      "festive",
+      "promo staff",
+      "promotional",
+      "leaflet",
+      "flyer",
+      "ticket",
+      "box office",
+      "helper",
+      "labourer",
+      "laborer",
+      "car wash",
+      "crew member",
+    ],
+  },
 ];
 
 export const HARD_EXCLUDE_TITLE_REGEX =
-  /\b(software|developer|engineer|architect|analyst|scientist|accountant|solicitor|lawyer|nurse|doctor|gp|dentist|pharmacist|physiotherapist|psychologist|teacher|lecturer|director|head of|vp |vice president|chief |manager|general manager|operations manager|warehouse manager|housekeeping manager|head chef|executive chef|sous chef|chef de partie|sales executive|account executive|account manager|business development|recruiter|hr manager|marketing|graphic designer|hgv|artic|truck driver|bus driver|coach driver|van driver|delivery driver|courier|electrician|plumber|carpenter|mechanic|welder|fitter|quantity surveyor|administrator|coordinator|supervisor|deputy|healthcare assistant|care assistant|barista|detailer|valeter|receptionist|fertility|dental|logistics responsible)\b/i;
+  /\b(software|developer|engineer|architect|analyst|scientist|accountant|solicitor|lawyer|nurse|doctor|gp|dentist|pharmacist|physiotherapist|psychologist|teacher|lecturer|director|head of|vp |vice president|chief |manager|general manager|operations manager|warehouse manager|housekeeping manager|head chef|executive chef|sous chef|chef de partie|sales executive|account executive|account manager|business development|recruiter|hr manager|marketing|graphic designer|hgv|artic|truck driver|bus driver|coach driver|van driver|delivery driver|courier|electrician|plumber|carpenter|mechanic|welder|fitter|quantity surveyor|administrator|coordinator|supervisor|deputy|healthcare assistant|care assistant|barista|detailer|valeter|receptionist|fertility|dental|logistics responsible|bookkeeper|payroll|clerical|office assistant|data entry|customer service|call centre|call center|finance|legal|it support|technician)\b/i;

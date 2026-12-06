@@ -201,3 +201,40 @@ test("dedupeJobs keeps only one entry per source name when merging same-site rep
   assert.equal(jobs[0].sources.length, 1);
   assert.equal(jobs[0].sources[0].name, "Talent.com");
 });
+
+test("classifyJob accepts Casual Event Staff / Steward in Cork City as events-temp", () => {
+  const job = classifyJob({
+    source: "Jobs.ie",
+    title: "Casual Event Staff / Steward",
+    company: "Cork Events Co",
+    location: "Cork City",
+    url: "https://example.com/jobs/11",
+    description: "Matchday and festival helpers needed. Full training provided.",
+  });
+  assert.ok(job);
+  assert.equal(job.recommendedCv.id, "events-temp");
+  assert.equal(job.schedule, "flexible");
+  assert.equal(job.fitTier, "high");
+  assert.ok(job.positives.includes("Temporária / Evento"));
+});
+
+test("classifyJob excludes Temporary Accountant and Temporary Customer Service in Cork", () => {
+  const acc = classifyJob({
+    source: "Jobs.ie",
+    title: "Temporary Accountant",
+    company: "Finance Cork",
+    location: "Cork City",
+    url: "https://example.com/jobs/12",
+    description: "Temporary accounting cover.",
+  });
+  const cs = classifyJob({
+    source: "Jobs.ie",
+    title: "Temporary Customer Service Representative",
+    company: "Call Centre Cork",
+    location: "Cork City",
+    url: "https://example.com/jobs/13",
+    description: "Phone and email support.",
+  });
+  assert.equal(acc, null);
+  assert.equal(cs, null);
+});
