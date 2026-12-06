@@ -89,6 +89,92 @@
     "isNewToday": true
   },
   {
+    "id": "312f2baf2335",
+    "title": "Temporary Kitchen Assistant",
+    "company": "The Floury Apron",
+    "rawLocation": "Ballincollig, County Cork",
+    "locationLabel": "Ballincollig · Cork City",
+    "town": "ballincollig",
+    "zone": "city",
+    "salary": "From €15 an hour",
+    "contractType": "Full-time",
+    "schedule": "flexible",
+    "description": "The position will involve *full-time hours over a temporary period, with the duration to be confirmed.*. Has some kitchen/food preparation experience. Tags: Full-time, English, Kitchen, Kitchen experience, In-person customer service, Barista experience, Temporary, Food allowance, Coffee experience, Food preparation, Coffee shop",
+    "url": "https://www.simplyhired.ie/job/YGtPc3BxmlqhdILVQnMjFbRLO97XJjJ1zcZq7x8PxJ_XcTfX0CGbGw",
+    "sources": [
+      {
+        "name": "SimplyHired.ie",
+        "url": "https://www.simplyhired.ie/job/YGtPc3BxmlqhdILVQnMjFbRLO97XJjJ1zcZq7x8PxJ_XcTfX0CGbGw"
+      }
+    ],
+    "postedAt": "2026-12-03T20:02:39.728Z",
+    "firstSeenAt": "2026-12-06T17:21:38.190Z",
+    "recommendedCv": {
+      "id": "kitchen-porter",
+      "cvCode": "CV 02",
+      "label": "Kitchen Porter (Cozinha/Pratos)",
+      "cvFile": "CV_02_Kitchen_Porter_PT.md",
+      "matchedKeywords": [
+        "kitchen assistant"
+      ]
+    },
+    "secondaryCv": {
+      "id": "events-temp",
+      "cvCode": "Geral / Eventos",
+      "label": "Eventos e Temporárias"
+    },
+    "alerts": [],
+    "positives": [
+      "Part-time / Flexível",
+      "Temporária / Evento"
+    ],
+    "fitScore": 97,
+    "fitTier": "high",
+    "fitLabel": "Alta chance",
+    "isNewToday": true
+  },
+  {
+    "id": "5f6cca34b4ab",
+    "title": "Seasonal work in Cork city for outdoor christmas shop",
+    "company": "Cork Farm",
+    "rawLocation": "Cork, County Cork",
+    "locationLabel": "Cork City",
+    "town": "cork city",
+    "zone": "city",
+    "salary": "From €15 an hour",
+    "contractType": "Part-time, Full-time",
+    "schedule": "flexible",
+    "description": "Looking for general labour to help with busy seasonal shop for november and december. Job requires polite and strong workers to assist customers in an putdoor… Tags: Part-time, Full-time, Heavy lifting, Outdoor work, Shop, In-person customer service, Fixed term, On-site parking",
+    "url": "https://www.simplyhired.ie/job/ZKfGtIPPBLe_T7nIecxLTBnpINfkWuDx9S7hTO_iP4MRu92Kt_fdIQ",
+    "sources": [
+      {
+        "name": "SimplyHired.ie",
+        "url": "https://www.simplyhired.ie/job/ZKfGtIPPBLe_T7nIecxLTBnpINfkWuDx9S7hTO_iP4MRu92Kt_fdIQ"
+      }
+    ],
+    "postedAt": "2026-12-01T21:39:09.757Z",
+    "firstSeenAt": "2026-12-06T17:21:38.190Z",
+    "recommendedCv": {
+      "id": "events-temp",
+      "cvCode": "Geral / Eventos",
+      "label": "Eventos e Temporárias",
+      "cvFile": "CV_TODAS_AS_VAGAS_PT.md",
+      "matchedKeywords": [
+        "seasonal"
+      ]
+    },
+    "secondaryCv": null,
+    "alerts": [],
+    "positives": [
+      "Part-time / Flexível",
+      "Temporária / Evento"
+    ],
+    "fitScore": 97,
+    "fitTier": "high",
+    "fitLabel": "Alta chance",
+    "isNewToday": true
+  },
+  {
     "id": "2c03706beabf",
     "title": "Cleaner (part-time)",
     "company": "Spechs Property Services",
@@ -139,7 +225,7 @@
     "town": "glanmire",
     "zone": "city",
     "salary": "€15.40–€17.90 an hour",
-    "contractType": "",
+    "contractType": "flexible",
     "schedule": "flexible",
     "description": "4 weeks paid annual leave plus bank holidays. Family leave including maternity, paternity, neonatal and adoption leave after one year. Tags: Merchandising, Basic maths, Customer communication, Permanent, Discount store, In-person customer service, Processing cash transactions, Receiving shipments, Grocery store, Stocking, Pay raise",
     "url": "https://www.simplyhired.ie/job/3meXNeCscb-MOfti4sujHGKIE4ZWfvsrNpeJRJ6H8OpCgGWCM1eDOQ",
@@ -215,7 +301,7 @@
     "id": "dc6a1aa7d972",
     "title": "Sales Assistant with warehouse duties 24h/week - Blackpool, Cork",
     "company": "JYSK",
-    "rawLocation": "Cork, IE",
+    "rawLocation": "Cork, County Cork",
     "locationLabel": "Blackpool · Cork City",
     "town": "blackpool",
     "zone": "city",
@@ -223,18 +309,18 @@
     "contractType": "Weekend availability, Full-time",
     "schedule": "flexible",
     "description": "Enjoy time off during the week so that you can be ready for our customers during weekends at work. You will assist in receiving, unpacking and putting away the… Tags: Weekend availability, Full-time, Warehouse, Cleaning, Retail sales, Customer communication, In-person customer service, Put-away, Furniture store, Bike to work scheme, Receiving shipments, Company pension, Customer engagement, Stocking",
-    "url": "https://ie.talent.com/view?id=648648607575441651",
+    "url": "https://www.simplyhired.ie/job/1c3FXSQe0Hg_V8b76qS0kIKnsXjviCBm5h4McRu1FPvkiFdmwrA42g",
     "sources": [
-      {
-        "name": "Talent.com",
-        "url": "https://ie.talent.com/view?id=648648607575441651"
-      },
       {
         "name": "SimplyHired.ie",
         "url": "https://www.simplyhired.ie/job/1c3FXSQe0Hg_V8b76qS0kIKnsXjviCBm5h4McRu1FPvkiFdmwrA42g"
+      },
+      {
+        "name": "Talent.com",
+        "url": "https://ie.talent.com/view?id=648648607575441651"
       }
     ],
-    "postedAt": "2026-12-06T17:18:57.864Z",
+    "postedAt": "2026-12-06T17:21:52.454Z",
     "firstSeenAt": "2026-12-06T17:05:12.637Z",
     "recommendedCv": {
       "id": "warehouse",
@@ -275,7 +361,7 @@
         "url": "https://ie.talent.com/view?id=639810749825614118"
       }
     ],
-    "postedAt": "2026-12-06T17:18:57.861Z",
+    "postedAt": "2026-12-06T17:21:52.450Z",
     "firstSeenAt": "2026-12-06T17:05:22.012Z",
     "recommendedCv": {
       "id": "housekeeper",
@@ -349,7 +435,7 @@
     "id": "a313411031a4",
     "title": "Warehouse Operative Blarney Business Park €15 per hour",
     "company": "Adecco",
-    "rawLocation": "Cork, Munster, Republic of Ireland",
+    "rawLocation": "Cork, County Cork",
     "locationLabel": "Blarney · Região de Cork",
     "town": "blarney",
     "zone": "county",
@@ -357,18 +443,18 @@
     "contractType": "TEMPORARY",
     "schedule": "part-time",
     "description": "Warehouse Operative - Temporary Position Are you ready to join a busy and supportive team? We are currently seeking enthusiastic Warehouse Operatives to join our growing operation. This is a fantastic opportunity to work in a fast-paced environment with consistent hours and competitive pay. Working Hours: Monday to Friday 8:30am to 5:00pm Pay Rate: €15.13 per hour Key Responsibilities - Accurately pick, pack, and organise products. - Maintain a clean, safe, and efficient warehouse environment. - Work closely with team members to achieve daily targets. - Assist with inventory management and stock control. - Follow company procedures and quality standards at all times. What We're Looking For Positive Attitude: A willingness to learn and contribute to the team. Attention to Detail: Accuracy and reliability are essential. Team Player: Ability to work effectively with colleagues in a fast-paced environment. Physical Stamina: Comfortable lifting and moving products as required. What's on Offer? Competitive pay rate of €15.13 per hour. Monday to Friday schedule with no weekend work. Opportunities for training and skill development. Friendly and supportive team environment. If you're looking for a new opportunity and enjoy working in a warehouse setting, we'd love to hear from you. Apply today! Adecco Ireland is acting as an Employment Business in relation to this vacancy.Skills:Warehouse operative picking packingBenefits:Plenty of hours ongoing position",
-    "url": "https://ie.talent.com/view?id=627936608527527176",
+    "url": "https://www.jobs.ie/job/warehouse-operative-blarney-business-park-15-per-hour/adecco-job108311950",
     "sources": [
-      {
-        "name": "Talent.com",
-        "url": "https://ie.talent.com/view?id=627936608527527176"
-      },
       {
         "name": "Jobs.ie",
         "url": "https://www.jobs.ie/job/warehouse-operative-blarney-business-park-15-per-hour/adecco-job108311950"
+      },
+      {
+        "name": "Talent.com",
+        "url": "https://ie.talent.com/view?id=627936608527527176"
       }
     ],
-    "postedAt": "2026-12-06T17:18:57.863Z",
+    "postedAt": "2026-12-06T17:21:52.453Z",
     "firstSeenAt": "2026-12-06T17:04:55.710Z",
     "recommendedCv": {
       "id": "warehouse",
@@ -385,7 +471,8 @@
     "alerts": [],
     "positives": [
       "Part-time / Flexível",
-      "Fins de semana / Turnos"
+      "Fins de semana / Turnos",
+      "Temporária / Evento"
     ],
     "fitScore": 89,
     "fitTier": "high",
@@ -485,7 +572,7 @@
     "salary": "€14.80 an hour",
     "contractType": "Part-time, Monday to Friday",
     "schedule": "part-time",
-    "description": "Specific tasks and objectives will be agreed with the post holder following the appraisal process and on an as and when required basis throughout the post… Tags: Part-time, Monday to Friday, Tax Saver Scheme, Equipment cleaning, Sanitising surfaces, Permanent, Mops, Cleaning kitchen areas, Proper waste disposal, Vacuum cleaners, Bathroom cleaning",
+    "description": "Long service awards (Ranging from €50- €300). Specific tasks and objectives will be agreed with the post holder following the appraisal process and on an as and… Tags: Part-time, Monday to Friday, Tax Saver Scheme, Equipment cleaning, Sanitising surfaces, Permanent, Mops, Cleaning kitchen areas, Proper waste disposal, Vacuum cleaners, Bathroom cleaning",
     "url": "https://www.simplyhired.ie/job/uR_w_AG8RJaY8dmpfXYzvtxf_6SWwEeKmIrjw9Ow_OHWFBgXBRZ4-g",
     "sources": [
       {
@@ -552,6 +639,92 @@
         "housekeeping",
         "accommodation assistant",
         "accommodation"
+      ]
+    },
+    "secondaryCv": null,
+    "alerts": [],
+    "positives": [
+      "Part-time / Flexível"
+    ],
+    "fitScore": 89,
+    "fitTier": "high",
+    "fitLabel": "Alta chance",
+    "isNewToday": true
+  },
+  {
+    "id": "d16d772fe4f6",
+    "title": "Part Time Cleaning Operative, Passage West , Cork",
+    "company": "Derrycourt Cleaning Specialists",
+    "rawLocation": "Cork, County Cork",
+    "locationLabel": "Passage West · Região de Cork",
+    "town": "passage west",
+    "zone": "county",
+    "salary": "From €14.80 an hour",
+    "contractType": "Part-time, Monday to Friday",
+    "schedule": "part-time",
+    "description": "All applications for the above advertised job for Cleaning Operative/ Cleaner will be treated with the strictest of confidence. Tags: Part-time, Monday to Friday, English, No degree, Floor polishers, Machine operation, Uniform provided, Vacuum cleaners, Waste removal, Bathroom cleaning",
+    "url": "https://www.simplyhired.ie/job/NdE4JWGvAYBfQ9AIiUhtUqWta8v1XBE8KhQy3D2XN1CsU2QJlXrAAA",
+    "sources": [
+      {
+        "name": "SimplyHired.ie",
+        "url": "https://www.simplyhired.ie/job/NdE4JWGvAYBfQ9AIiUhtUqWta8v1XBE8KhQy3D2XN1CsU2QJlXrAAA"
+      }
+    ],
+    "postedAt": "2026-12-02T12:47:08.369Z",
+    "firstSeenAt": "2026-12-06T17:21:38.180Z",
+    "recommendedCv": {
+      "id": "cleaner",
+      "cvCode": "CV 01",
+      "label": "Cleaner (Limpeza)",
+      "cvFile": "CV_01_Cleaner_General_Cleaner_PT.md",
+      "matchedKeywords": [
+        "cleaner",
+        "cleaning"
+      ]
+    },
+    "secondaryCv": null,
+    "alerts": [],
+    "positives": [
+      "Part-time / Flexível"
+    ],
+    "fitScore": 89,
+    "fitTier": "high",
+    "fitLabel": "Alta chance",
+    "isNewToday": true
+  },
+  {
+    "id": "b063c4481b85",
+    "title": "Cleaner",
+    "company": "OCS Group",
+    "rawLocation": "Cork, County Cork",
+    "locationLabel": "Região de Cork",
+    "town": "cork",
+    "zone": "county",
+    "salary": "€14.80 an hour",
+    "contractType": "Part-time",
+    "schedule": "part-time",
+    "description": "The ideal candidate should meet the following criteria: Retail Perks With our Hapi app, you can gain access to exclusive discounts, rewards and wellbeing… Tags: Communication skills, Sanitising surfaces, Permanent, Mops, Cleaning kitchen areas, Window cleaning, Proper waste disposal, Stocking, Vacuum cleaners, Bathroom cleaning",
+    "url": "https://www.simplyhired.ie/job/1QGEpUuT9QMZWLMqO-7njhqqMigq6fksIZfuD8Y-NlY5-E-_o_Mh1g",
+    "sources": [
+      {
+        "name": "SimplyHired.ie",
+        "url": "https://www.simplyhired.ie/job/1QGEpUuT9QMZWLMqO-7njhqqMigq6fksIZfuD8Y-NlY5-E-_o_Mh1g"
+      },
+      {
+        "name": "LinkedIn",
+        "url": "https://ie.linkedin.com/jobs/view/cleaner-at-ocs-4496343492"
+      }
+    ],
+    "postedAt": "2026-12-02T00:00:00.000Z",
+    "firstSeenAt": "2026-12-06T17:05:12.633Z",
+    "recommendedCv": {
+      "id": "cleaner",
+      "cvCode": "CV 01",
+      "label": "Cleaner (Limpeza)",
+      "cvFile": "CV_01_Cleaner_General_Cleaner_PT.md",
+      "matchedKeywords": [
+        "cleaner",
+        "cleaning"
       ]
     },
     "secondaryCv": null,
@@ -664,7 +837,7 @@
         "url": "https://ie.talent.com/view?id=534433793199376358"
       }
     ],
-    "postedAt": "2026-12-06T17:18:57.865Z",
+    "postedAt": "2026-12-06T17:21:52.455Z",
     "firstSeenAt": "2026-12-06T17:05:22.014Z",
     "recommendedCv": {
       "id": "housekeeper",
@@ -693,26 +866,26 @@
     "id": "5e66bc35607e",
     "title": "Deli Assistant",
     "company": "Applegreen Stores",
-    "rawLocation": "Hollyhill, County Cork, IE",
+    "rawLocation": "County Cork",
     "locationLabel": "Região de Cork",
     "town": "cork",
     "zone": "county",
     "salary": "",
     "contractType": "Part-time",
-    "schedule": "part-time",
-    "description": "In addition, our Employee Assistance Programme is a free confidential counselling service which offers support on personal, family, work, and money matters. Tags: Part-time, Inventory control, Cleaning, Communication skills, Food production, Customer communication, Permanent, Customer relationship building, Goods and services provider, Floor cleaning, Food hygiene, In-person customer service, Bike to work scheme, Petrol station, Company pension, Customer engagement, Deli, Food and drink venue",
-    "url": "https://ie.talent.com/view?id=648560620437515137",
+    "schedule": "flexible",
+    "description": "Maintain cleanliness and organization of the deli area, including food preparation and serving stations. Prepare and serve a variety of fresh and delicious deli… Tags: Full-time, Serving, Inventory control, Cleaning, Food production, Customer communication, Convenience store, Goods and services provider, Food hygiene, In-person customer service, Food safety and hygiene regulations, Meal preparation, Customer engagement, Grocery store, Sandwich assembly, Stock replenishment, Salad preparation, Deli, Food and drink venue",
+    "url": "https://www.simplyhired.ie/job/5_KfGbxEdI4gt1OeURXTJKWnWrgaIwHmgJFbXER3uY498-5cIzmLiA",
     "sources": [
-      {
-        "name": "Talent.com",
-        "url": "https://ie.talent.com/view?id=648560620437515137"
-      },
       {
         "name": "SimplyHired.ie",
         "url": "https://www.simplyhired.ie/job/5_KfGbxEdI4gt1OeURXTJKWnWrgaIwHmgJFbXER3uY498-5cIzmLiA"
+      },
+      {
+        "name": "Talent.com",
+        "url": "https://ie.talent.com/view?id=648560620437515137"
       }
     ],
-    "postedAt": "2026-12-06T17:18:57.865Z",
+    "postedAt": "2026-12-06T17:21:52.451Z",
     "firstSeenAt": "2026-12-06T17:05:12.638Z",
     "recommendedCv": {
       "id": "kitchen-porter",
@@ -752,7 +925,7 @@
         "url": "https://ie.talent.com/view?id=562785596951899034"
       }
     ],
-    "postedAt": "2026-12-06T17:18:57.856Z",
+    "postedAt": "2026-12-06T17:21:52.439Z",
     "firstSeenAt": "2026-12-06T17:05:22.005Z",
     "recommendedCv": {
       "id": "cleaner",
@@ -866,6 +1039,100 @@
     "isNewToday": true
   },
   {
+    "id": "5ebd4e9c7695",
+    "title": "General Operative Nights",
+    "company": "BWG Foods",
+    "rawLocation": "Cork, County Cork",
+    "locationLabel": "Região de Cork",
+    "town": "cork",
+    "zone": "county",
+    "salary": "",
+    "contractType": "Night shift",
+    "schedule": "flexible",
+    "description": "Co-operation and participation in all food safety, health & safety and security requirements. Applications are invited for the position of General Operative… Tags: Night shift, Merchandising, Cleaning, Warehouse stock replenishment, Food hygiene, Temporary, Distribution centre, Stocking, Stock replenishment, Cash and carry, Load & unload",
+    "url": "https://www.simplyhired.ie/job/EyyvpghZVYrpYbX0G_wyZ45-y9mDs93ZBamNOOrer9DzpaUcBWv2LQ",
+    "sources": [
+      {
+        "name": "SimplyHired.ie",
+        "url": "https://www.simplyhired.ie/job/EyyvpghZVYrpYbX0G_wyZ45-y9mDs93ZBamNOOrer9DzpaUcBWv2LQ"
+      }
+    ],
+    "postedAt": "2026-12-02T17:06:42.783Z",
+    "firstSeenAt": "2026-12-06T17:21:38.190Z",
+    "recommendedCv": {
+      "id": "warehouse",
+      "cvCode": "CV 04",
+      "label": "Warehouse / Estoque",
+      "cvFile": "CV_04_Warehouse_Estoque_PT.md",
+      "matchedKeywords": [
+        "warehouse",
+        "stock",
+        "general operative",
+        "replenishment",
+        "merchandising"
+      ]
+    },
+    "secondaryCv": null,
+    "alerts": [],
+    "positives": [
+      "Part-time / Flexível",
+      "Fins de semana / Turnos",
+      "Temporária / Evento"
+    ],
+    "fitScore": 85,
+    "fitTier": "high",
+    "fitLabel": "Alta chance",
+    "isNewToday": true
+  },
+  {
+    "id": "ce9c8a5920c1",
+    "title": "Temporary School Meals Cover – 6-Month Fixed-Term - Cork",
+    "company": "The Lunch Bag",
+    "rawLocation": "Cork, County Cork",
+    "locationLabel": "Região de Cork",
+    "town": "cork",
+    "zone": "county",
+    "salary": "€580 a week",
+    "contractType": "Monday to Friday, Holidays",
+    "schedule": "flexible",
+    "description": "We're looking for someone who can commit to the role for the full duration of the contract. Follow and maintain work and cleaning schedules. Tags: Monday to Friday, Holidays, English, Experience working with children, Driving, Cleaning, School, Kitchen health and safety standards, Record-keeping, Access to vehicle required, Food hygiene, Transport setting, Temporary, Catering, Manual Handling Certificate, Food temperature logging, Food safety and hygiene regulations, HACCP, Food delivery, Temperature monitoring, Stocking, Stock replenishment, Fixed term",
+    "url": "https://www.simplyhired.ie/job/bOAObZJmUO1H42_-6yqdv6iXC5JemWLbzxSF9ah7xSq3fFy74wCJ6g",
+    "sources": [
+      {
+        "name": "SimplyHired.ie",
+        "url": "https://www.simplyhired.ie/job/bOAObZJmUO1H42_-6yqdv6iXC5JemWLbzxSF9ah7xSq3fFy74wCJ6g"
+      }
+    ],
+    "postedAt": "2026-12-02T16:58:09.992Z",
+    "firstSeenAt": "2026-12-06T17:21:38.191Z",
+    "recommendedCv": {
+      "id": "events-temp",
+      "cvCode": "Geral / Eventos",
+      "label": "Eventos e Temporárias",
+      "cvFile": "CV_TODAS_AS_VAGAS_PT.md",
+      "matchedKeywords": [
+        "temporary"
+      ]
+    },
+    "secondaryCv": null,
+    "alerts": [
+      {
+        "id": "manual-handling",
+        "level": "info",
+        "label": "Pede Manual Handling (curso rápido)",
+        "detail": "É um curso curto e comum na Irlanda que dá para fazer online em poucas horas."
+      }
+    ],
+    "positives": [
+      "Part-time / Flexível",
+      "Temporária / Evento"
+    ],
+    "fitScore": 85,
+    "fitTier": "high",
+    "fitLabel": "Alta chance",
+    "isNewToday": true
+  },
+  {
     "id": "c0794e04cd07",
     "title": "Warehouse Operative - Agri",
     "company": "FRS Recruitment",
@@ -968,7 +1235,7 @@
         "url": "https://ie.talent.com/view?id=632351450472520720"
       }
     ],
-    "postedAt": "2026-12-06T17:18:57.865Z",
+    "postedAt": "2026-12-06T17:21:52.456Z",
     "firstSeenAt": "2026-12-06T17:05:22.015Z",
     "recommendedCv": {
       "id": "warehouse",
@@ -982,6 +1249,46 @@
     "secondaryCv": null,
     "alerts": [],
     "positives": [],
+    "fitScore": 78,
+    "fitTier": "high",
+    "fitLabel": "Alta chance",
+    "isNewToday": true
+  },
+  {
+    "id": "aa67bc8c26ab",
+    "title": "General Operative",
+    "company": "FRS Recruitment",
+    "rawLocation": "Cork, Munster, Republic of Ireland",
+    "locationLabel": "Cork",
+    "town": "cork",
+    "zone": "city",
+    "salary": "",
+    "contractType": "",
+    "schedule": "unknown",
+    "description": "General Operatives Watergrasshill, Cork €15 per hour | Day Shift | Clean & Modern Environment | Permanent contracts We're hiring General Operatives to join our busy manufacturing team in Watergrass...",
+    "url": "https://ie.talent.com/view?id=534433803347494886",
+    "sources": [
+      {
+        "name": "Talent.com",
+        "url": "https://ie.talent.com/view?id=534433803347494886"
+      }
+    ],
+    "postedAt": "2026-12-06T17:21:52.453Z",
+    "firstSeenAt": "2026-12-06T17:05:22.008Z",
+    "recommendedCv": {
+      "id": "warehouse",
+      "cvCode": "CV 04",
+      "label": "Warehouse / Estoque",
+      "cvFile": "CV_04_Warehouse_Estoque_PT.md",
+      "matchedKeywords": [
+        "general operative"
+      ]
+    },
+    "secondaryCv": null,
+    "alerts": [],
+    "positives": [
+      "Fins de semana / Turnos"
+    ],
     "fitScore": 78,
     "fitTier": "high",
     "fitLabel": "Alta chance",
@@ -1006,7 +1313,7 @@
         "url": "https://ie.talent.com/view?id=534433803371546598"
       }
     ],
-    "postedAt": "2026-12-06T17:18:57.863Z",
+    "postedAt": "2026-12-06T17:21:52.453Z",
     "firstSeenAt": "2026-12-06T17:05:22.013Z",
     "recommendedCv": {
       "id": "warehouse",
@@ -1046,7 +1353,7 @@
         "url": "https://ie.talent.com/view?id=648677096319028301"
       }
     ],
-    "postedAt": "2026-12-06T17:18:57.862Z",
+    "postedAt": "2026-12-06T17:21:52.451Z",
     "firstSeenAt": "2026-12-06T17:05:22.012Z",
     "recommendedCv": {
       "id": "housekeeper",
@@ -1060,69 +1367,6 @@
     "secondaryCv": null,
     "alerts": [],
     "positives": [],
-    "fitScore": 78,
-    "fitTier": "high",
-    "fitLabel": "Alta chance",
-    "isNewToday": true
-  },
-  {
-    "id": "7c329f07c949",
-    "title": "Warehouse operative",
-    "company": "Noel Group",
-    "rawLocation": "Cork, Munster, Republic of Ireland",
-    "locationLabel": "Cork",
-    "town": "cork",
-    "zone": "city",
-    "salary": "€30,763 - €32,843 per annum",
-    "contractType": "Monday to Friday",
-    "schedule": "unknown",
-    "description": "Noel Group are looking for an experienced warehouse operative for an afternoon shift in Blarney, Cork.The successful candidate will be responsible for ensuring the efficient receipt, storage, and dispatch of goods while maintaining high standards of accuracy, safety, and productivity.Key ResponsibilitiesReceiving, unloading, and checking incoming deliveriesPicking, packing, and preparing orders for dispatchLoading and unloading vehicles safely and efficientlyConducting stock checks and inventory controlMaintaining accurate records using warehouse management systemsEnsuring the warehouse is kept clean, organised, and safeFollowing health and safety procedures at all timesReporting damages, shortages, or quality issuesRequirementsPrevious warehouse experienceGood understanding of warehouse operations and proceduresAbility to lift heavy items and perform manual handling tasksStrong attention to detail and accuracyGood communication and teamwork skillsAbility to work under pressure and meet deadlinesBasic IT skills for stock systemsDesirable SkillsExperience with RF scannersKnowledge of health and safety regulationsExperience in fast-paced distribution environments Shift Afternoon shift 11am to 8pmSkills:Time management organisation order picking",
-    "url": "https://ie.talent.com/view?id=624433749542904718",
-    "sources": [
-      {
-        "name": "Talent.com",
-        "url": "https://ie.talent.com/view?id=624433749542904718"
-      },
-      {
-        "name": "Jobs.ie",
-        "url": "https://www.jobs.ie/job/warehouse-operative/noel-group-job108296622"
-      },
-      {
-        "name": "LinkedIn",
-        "url": "https://ie.linkedin.com/jobs/view/warehouse-operative-at-ashgrove-renewables-4496918868"
-      },
-      {
-        "name": "SimplyHired.ie",
-        "url": "https://www.simplyhired.ie/job/vb1RrXveaLS6-IjXK-BEUCtD9NWU1X8wsfK-Jafxx0m8WrLKT5EZ5A"
-      }
-    ],
-    "postedAt": "2026-12-06T17:18:57.862Z",
-    "firstSeenAt": "2026-12-06T17:04:55.710Z",
-    "recommendedCv": {
-      "id": "warehouse",
-      "cvCode": "CV 04",
-      "label": "Warehouse / Estoque",
-      "cvFile": "CV_04_Warehouse_Estoque_PT.md",
-      "matchedKeywords": [
-        "warehouse",
-        "stock",
-        "picking",
-        "packing",
-        "dispatch"
-      ]
-    },
-    "secondaryCv": null,
-    "alerts": [
-      {
-        "id": "manual-handling",
-        "level": "info",
-        "label": "Pede Manual Handling (curso rápido)",
-        "detail": "É um curso curto e comum na Irlanda que dá para fazer online em poucas horas."
-      }
-    ],
-    "positives": [
-      "Fins de semana / Turnos"
-    ],
     "fitScore": 78,
     "fitTier": "high",
     "fitLabel": "Alta chance",
@@ -1147,7 +1391,7 @@
         "url": "https://ie.talent.com/view?id=641706068376355755"
       }
     ],
-    "postedAt": "2026-12-06T17:18:57.861Z",
+    "postedAt": "2026-12-06T17:21:52.450Z",
     "firstSeenAt": "2026-12-06T17:05:22.012Z",
     "recommendedCv": {
       "id": "housekeeper",
@@ -1189,7 +1433,7 @@
         "url": "https://ie.linkedin.com/jobs/view/hotel-night-porter-at-the-montenotte-4493747599"
       }
     ],
-    "postedAt": "2026-12-06T17:18:57.860Z",
+    "postedAt": "2026-12-06T17:21:52.447Z",
     "firstSeenAt": "2026-12-06T17:05:22.011Z",
     "recommendedCv": {
       "id": "housekeeper",
@@ -1202,6 +1446,48 @@
       ]
     },
     "secondaryCv": null,
+    "alerts": [],
+    "positives": [],
+    "fitScore": 78,
+    "fitTier": "high",
+    "fitLabel": "Alta chance",
+    "isNewToday": true
+  },
+  {
+    "id": "f5f44476ee19",
+    "title": "Kitchen Porter",
+    "company": "JobsDoneDeal",
+    "rawLocation": "Ballincollig, Cork, Ireland",
+    "locationLabel": "Ballincollig · Cork City",
+    "town": "ballincollig",
+    "zone": "city",
+    "salary": "",
+    "contractType": "",
+    "schedule": "unknown",
+    "description": "To maintain a high level of operational hygiene in all kitchen areas in compliance with Hotel and hygiene regulations Role Specific Duties To arrive for work on time and in proper uniform.To ensu...",
+    "url": "https://ie.talent.com/view?id=633017488873752265",
+    "sources": [
+      {
+        "name": "Talent.com",
+        "url": "https://ie.talent.com/view?id=633017488873752265"
+      }
+    ],
+    "postedAt": "2026-12-06T17:21:52.445Z",
+    "firstSeenAt": "2026-12-06T17:05:22.010Z",
+    "recommendedCv": {
+      "id": "kitchen-porter",
+      "cvCode": "CV 02",
+      "label": "Kitchen Porter (Cozinha/Pratos)",
+      "cvFile": "CV_02_Kitchen_Porter_PT.md",
+      "matchedKeywords": [
+        "kitchen porter"
+      ]
+    },
+    "secondaryCv": {
+      "id": "housekeeper",
+      "cvCode": "CV 03",
+      "label": "Housekeeper (Hotel/Arrumação)"
+    },
     "alerts": [],
     "positives": [],
     "fitScore": 78,
@@ -1228,7 +1514,7 @@
         "url": "https://ie.talent.com/view?id=587004712038510560"
       }
     ],
-    "postedAt": "2026-12-06T17:18:57.856Z",
+    "postedAt": "2026-12-06T17:21:52.439Z",
     "firstSeenAt": "2026-12-06T17:05:22.005Z",
     "recommendedCv": {
       "id": "cleaner",
@@ -1267,7 +1553,7 @@
         "url": "https://ie.talent.com/view?id=640659295268045739"
       }
     ],
-    "postedAt": "2026-12-06T17:18:57.854Z",
+    "postedAt": "2026-12-06T17:21:52.437Z",
     "firstSeenAt": "2026-12-06T17:05:22.003Z",
     "recommendedCv": {
       "id": "cleaner",
@@ -1305,7 +1591,7 @@
         "url": "https://ie.talent.com/view?id=612346312905269040"
       }
     ],
-    "postedAt": "2026-12-06T17:18:57.860Z",
+    "postedAt": "2026-12-06T17:21:52.446Z",
     "firstSeenAt": "2026-12-06T17:05:22.011Z",
     "recommendedCv": {
       "id": "kitchen-porter",
@@ -1349,7 +1635,7 @@
         "url": "https://ie.talent.com/view?id=645583327593701384"
       }
     ],
-    "postedAt": "2026-12-06T17:18:57.864Z",
+    "postedAt": "2026-12-06T17:21:52.454Z",
     "firstSeenAt": "2026-12-06T17:05:22.014Z",
     "recommendedCv": {
       "id": "warehouse",
@@ -1420,30 +1706,26 @@
     "isNewToday": true
   },
   {
-    "id": "b063c4481b85",
-    "title": "Cleaner",
-    "company": "OCS Group",
+    "id": "8461bd91dd7c",
+    "title": "Factory cleaner",
+    "company": "FRS Recruitment",
     "rawLocation": "Cork, County Cork",
     "locationLabel": "Região de Cork",
     "town": "cork",
     "zone": "county",
-    "salary": "€14.80 an hour",
-    "contractType": "",
+    "salary": "Up to €15 an hour",
+    "contractType": "Monday to Friday",
     "schedule": "unknown",
-    "description": "Perform general cleaning duties, including sweeping, vacuuming, mopping, dusting, touch point sanitation, toilet cleaning, descaling, and window cleaning. Tags: Communication skills, Sanitising surfaces, Permanent, Mops, Cleaning kitchen areas, Window cleaning, Proper waste disposal, Stocking, Vacuum cleaners, Bathroom cleaning",
-    "url": "https://www.simplyhired.ie/job/1QGEpUuT9QMZWLMqO-7njhqqMigq6fksIZfuD8Y-NlY5-E-_o_Mh1g",
+    "description": "Ensuring all cleaning tasks are completed to the required standard. Carrying out deep cleaning duties as required. Tags: Monday to Friday, Workplace hazard reporting, Permanent, Industrial cleaning, Floor cleaning, Industrial facility cleaning experience, Factory, Deep cleaning tasks, Waste removal",
+    "url": "https://www.simplyhired.ie/job/qCno8qNqVsfbCWCY_azPvKYpRgp-FZg1Lb0fGbngUdTCYjVFB8A4qw",
     "sources": [
       {
         "name": "SimplyHired.ie",
-        "url": "https://www.simplyhired.ie/job/1QGEpUuT9QMZWLMqO-7njhqqMigq6fksIZfuD8Y-NlY5-E-_o_Mh1g"
-      },
-      {
-        "name": "LinkedIn",
-        "url": "https://ie.linkedin.com/jobs/view/cleaner-at-ocs-4496343492"
+        "url": "https://www.simplyhired.ie/job/qCno8qNqVsfbCWCY_azPvKYpRgp-FZg1Lb0fGbngUdTCYjVFB8A4qw"
       }
     ],
-    "postedAt": "2026-12-02T00:00:00.000Z",
-    "firstSeenAt": "2026-12-06T17:05:12.633Z",
+    "postedAt": "2026-12-01T18:07:47.606Z",
+    "firstSeenAt": "2026-12-06T17:21:38.178Z",
     "recommendedCv": {
       "id": "cleaner",
       "cvCode": "CV 01",
@@ -1463,29 +1745,29 @@
     "isNewToday": true
   },
   {
-    "id": "3aacd4839fe8",
+    "id": "fe88ac204b3e",
     "title": "Catering Assistant",
-    "company": "The Q Cafe Company Limited",
-    "rawLocation": "Cork, County Cork, IE",
+    "company": "Aramark",
+    "rawLocation": "Cork, County Cork",
     "locationLabel": "Região de Cork",
     "town": "cork",
     "zone": "county",
     "salary": "",
-    "contractType": "part-time",
+    "contractType": "Weekend availability, Evening shift",
     "schedule": "part-time",
     "description": "Maintain personal hygiene standards and adhere to dress code requirements • Assist with food preparation tasks under supervision, following recipes and… Tags: Weekend availability, Evening shift, Serving, Hospitality, Continuous improvement, No degree, Communication skills, Kitchen, Time management, Kitchen health and safety standards, Food production, Recipe adherence, Customer communication, Permanent, Equipment sterilisation, Tool disinfection, In-person customer service, Put-away, Catering, Cleaning cooking equipment, Food safety and hygiene regulations, Food safety sanitising procedures, Task prioritisation, Proper food storage, Receiving shipments, Kitchen waste management, Stock rotation, HACCP Level 2 Certificate",
-    "url": "https://ie.talent.com/view?id=561185430582733089",
+    "url": "https://www.simplyhired.ie/job/JrYc2SZZwCFp3zSBc1xuGhawKWHjnmk0rQpWz9wV2GPYaREV76Ly1g",
     "sources": [
-      {
-        "name": "Talent.com",
-        "url": "https://ie.talent.com/view?id=561185430582733089"
-      },
       {
         "name": "SimplyHired.ie",
         "url": "https://www.simplyhired.ie/job/JrYc2SZZwCFp3zSBc1xuGhawKWHjnmk0rQpWz9wV2GPYaREV76Ly1g"
+      },
+      {
+        "name": "Talent.com",
+        "url": "https://ie.talent.com/view?id=561185430582733089"
       }
     ],
-    "postedAt": "2026-12-06T17:18:57.862Z",
+    "postedAt": "2026-12-06T17:21:52.452Z",
     "firstSeenAt": "2026-12-06T17:05:12.639Z",
     "recommendedCv": {
       "id": "kitchen-porter",
@@ -1690,38 +1972,63 @@
     "isNewToday": true
   },
   {
-    "id": "1f71ecb24f0d",
-    "title": "General Operative",
-    "company": "Fota Island Resort",
-    "rawLocation": "Fota Island Resort, County Cork, IE",
+    "id": "7c329f07c949",
+    "title": "Warehouse operative",
+    "company": "Noel Group",
+    "rawLocation": "Cork, County Cork",
     "locationLabel": "Região de Cork",
     "town": "cork",
     "zone": "county",
-    "salary": "",
-    "contractType": "",
+    "salary": "€30,763 - €32,843 per annum",
+    "contractType": "Monday to Friday",
     "schedule": "unknown",
-    "description": "Whether in our kitchens, dining rooms, event venues or offices, our singular purpose is to captivate guests with our unparalleled quality, service, and food and wine knowledge.We achieve this only ...",
-    "url": "https://ie.talent.com/view?id=560771565352987940",
+    "description": "Noel Group are looking for an experienced warehouse operative for an afternoon shift in Blarney, Cork.The successful candidate will be responsible for ensuring the efficient receipt, storage, and dispatch of goods while maintaining high standards of accuracy, safety, and productivity.Key ResponsibilitiesReceiving, unloading, and checking incoming deliveriesPicking, packing, and preparing orders for dispatchLoading and unloading vehicles safely and efficientlyConducting stock checks and inventory controlMaintaining accurate records using warehouse management systemsEnsuring the warehouse is kept clean, organised, and safeFollowing health and safety procedures at all timesReporting damages, shortages, or quality issuesRequirementsPrevious warehouse experienceGood understanding of warehouse operations and proceduresAbility to lift heavy items and perform manual handling tasksStrong attention to detail and accuracyGood communication and teamwork skillsAbility to work under pressure and meet deadlinesBasic IT skills for stock systemsDesirable SkillsExperience with RF scannersKnowledge of health and safety regulationsExperience in fast-paced distribution environments Shift Afternoon shift 11am to 8pmSkills:Time management organisation order picking",
+    "url": "https://www.jobs.ie/job/warehouse-operative/noel-group-job108296622",
     "sources": [
       {
+        "name": "Jobs.ie",
+        "url": "https://www.jobs.ie/job/warehouse-operative/noel-group-job108296622"
+      },
+      {
         "name": "Talent.com",
-        "url": "https://ie.talent.com/view?id=560771565352987940"
+        "url": "https://ie.talent.com/view?id=624433749542904718"
+      },
+      {
+        "name": "LinkedIn",
+        "url": "https://ie.linkedin.com/jobs/view/warehouse-operative-at-ashgrove-renewables-4496918868"
+      },
+      {
+        "name": "SimplyHired.ie",
+        "url": "https://www.simplyhired.ie/job/vb1RrXveaLS6-IjXK-BEUCtD9NWU1X8wsfK-Jafxx0m8WrLKT5EZ5A"
       }
     ],
-    "postedAt": "2026-12-06T17:18:57.863Z",
-    "firstSeenAt": "2026-12-06T17:05:22.008Z",
+    "postedAt": "2026-12-06T17:21:52.452Z",
+    "firstSeenAt": "2026-12-06T17:04:55.710Z",
     "recommendedCv": {
       "id": "warehouse",
       "cvCode": "CV 04",
       "label": "Warehouse / Estoque",
       "cvFile": "CV_04_Warehouse_Estoque_PT.md",
       "matchedKeywords": [
-        "general operative"
+        "warehouse",
+        "stock",
+        "picking",
+        "packing",
+        "dispatch"
       ]
     },
     "secondaryCv": null,
-    "alerts": [],
-    "positives": [],
+    "alerts": [
+      {
+        "id": "manual-handling",
+        "level": "info",
+        "label": "Pede Manual Handling (curso rápido)",
+        "detail": "É um curso curto e comum na Irlanda que dá para fazer online em poucas horas."
+      }
+    ],
+    "positives": [
+      "Fins de semana / Turnos"
+    ],
     "fitScore": 70,
     "fitTier": "medium",
     "fitLabel": "Boa chance",
@@ -1746,7 +2053,7 @@
         "url": "https://ie.talent.com/view?id=646777047013918068"
       }
     ],
-    "postedAt": "2026-12-06T17:18:57.861Z",
+    "postedAt": "2026-12-06T17:21:52.450Z",
     "firstSeenAt": "2026-12-06T17:05:22.012Z",
     "recommendedCv": {
       "id": "cleaner",
@@ -1755,6 +2062,82 @@
       "cvFile": "CV_01_Cleaner_General_Cleaner_PT.md",
       "matchedKeywords": [
         "domestic"
+      ]
+    },
+    "secondaryCv": null,
+    "alerts": [],
+    "positives": [],
+    "fitScore": 70,
+    "fitTier": "medium",
+    "fitLabel": "Boa chance",
+    "isNewToday": true
+  },
+  {
+    "id": "4b381fb66fd7",
+    "title": "Accommodation Associates",
+    "company": "Fota Island Resort",
+    "rawLocation": "Fota, County Cork, IE",
+    "locationLabel": "Região de Cork",
+    "town": "cork",
+    "zone": "county",
+    "salary": "",
+    "contractType": "",
+    "schedule": "unknown",
+    "description": "Whether in our kitchens, dining rooms, event venues, accommodation or offices, our singular purpose is to exceed our guest's expectations with our unparalleled quality, service, and food and wine k...",
+    "url": "https://ie.talent.com/view?id=623147676856886158",
+    "sources": [
+      {
+        "name": "Talent.com",
+        "url": "https://ie.talent.com/view?id=623147676856886158"
+      }
+    ],
+    "postedAt": "2026-12-06T17:21:52.450Z",
+    "firstSeenAt": "2026-12-06T17:21:52.450Z",
+    "recommendedCv": {
+      "id": "housekeeper",
+      "cvCode": "CV 03",
+      "label": "Housekeeper (Hotel/Arrumação)",
+      "cvFile": "CV_03_Housekeeper_PT.md",
+      "matchedKeywords": [
+        "accommodation"
+      ]
+    },
+    "secondaryCv": null,
+    "alerts": [],
+    "positives": [],
+    "fitScore": 70,
+    "fitTier": "medium",
+    "fitLabel": "Boa chance",
+    "isNewToday": true
+  },
+  {
+    "id": "ecb1a9b17ec2",
+    "title": "Catering Assistant",
+    "company": "Curam Care Homes",
+    "rawLocation": "Carrigaline, County Cork, IE",
+    "locationLabel": "Carrigaline · Região de Cork",
+    "town": "carrigaline",
+    "zone": "county",
+    "salary": "",
+    "contractType": "",
+    "schedule": "unknown",
+    "description": "We are Hiring: Catering Assistants (Full- Time & Part- Time).We are Hiring: Catering Assistants (Full- Time & Part- Time).As a Catering Assistant, you will play an important role in supporting our ...",
+    "url": "https://ie.talent.com/view?id=534433793581909990",
+    "sources": [
+      {
+        "name": "Talent.com",
+        "url": "https://ie.talent.com/view?id=534433793581909990"
+      }
+    ],
+    "postedAt": "2026-12-06T17:21:52.448Z",
+    "firstSeenAt": "2026-12-06T17:05:22.011Z",
+    "recommendedCv": {
+      "id": "kitchen-porter",
+      "cvCode": "CV 02",
+      "label": "Kitchen Porter (Cozinha/Pratos)",
+      "cvFile": "CV_02_Kitchen_Porter_PT.md",
+      "matchedKeywords": [
+        "catering assistant"
       ]
     },
     "secondaryCv": null,
@@ -1784,7 +2167,7 @@
         "url": "https://ie.talent.com/view?id=552644585588917795"
       }
     ],
-    "postedAt": "2026-12-06T17:18:57.860Z",
+    "postedAt": "2026-12-06T17:21:52.447Z",
     "firstSeenAt": "2026-12-06T17:05:22.011Z",
     "recommendedCv": {
       "id": "housekeeper",
@@ -1802,44 +2185,6 @@
       "cvCode": "CV 05",
       "label": "Laundry (Lavanderia)"
     },
-    "alerts": [],
-    "positives": [],
-    "fitScore": 70,
-    "fitTier": "medium",
-    "fitLabel": "Boa chance",
-    "isNewToday": true
-  },
-  {
-    "id": "ecb1a9b17ec2",
-    "title": "Catering Assistant",
-    "company": "Curam Care Homes",
-    "rawLocation": "Carrigaline, County Cork, IE",
-    "locationLabel": "Carrigaline · Região de Cork",
-    "town": "carrigaline",
-    "zone": "county",
-    "salary": "",
-    "contractType": "",
-    "schedule": "unknown",
-    "description": "We are Hiring: Catering Assistants (Full- Time & Part- Time).We are Hiring: Catering Assistants (Full- Time & Part- Time).As a Catering Assistant, you will play an important role in supporting our ...",
-    "url": "https://ie.talent.com/view?id=534433793581909990",
-    "sources": [
-      {
-        "name": "Talent.com",
-        "url": "https://ie.talent.com/view?id=534433793581909990"
-      }
-    ],
-    "postedAt": "2026-12-06T17:18:57.860Z",
-    "firstSeenAt": "2026-12-06T17:05:22.011Z",
-    "recommendedCv": {
-      "id": "kitchen-porter",
-      "cvCode": "CV 02",
-      "label": "Kitchen Porter (Cozinha/Pratos)",
-      "cvFile": "CV_02_Kitchen_Porter_PT.md",
-      "matchedKeywords": [
-        "catering assistant"
-      ]
-    },
-    "secondaryCv": null,
     "alerts": [],
     "positives": [],
     "fitScore": 70,
@@ -2078,66 +2423,6 @@
     "isNewToday": true
   },
   {
-    "id": "f5f44476ee19",
-    "title": "kitchen porter",
-    "company": "JobsDoneDeal",
-    "rawLocation": "Cork, Ireland",
-    "locationLabel": "Cork",
-    "town": "cork",
-    "zone": "city",
-    "salary": "€15.10 an hour",
-    "contractType": "Full-time, Day shift",
-    "schedule": "full-time",
-    "description": "Compliance with Health and safety – maintain cleanliness and organisation of the kitchen ensuring equipment is in good working order. Tags: Full-time, Day shift, Communication skills, Kitchen, Kitchen health and safety standards, Permanent, Food hygiene, Put-away, Bike to work scheme, Food safety sanitising procedures, Proper waste disposal, Organising storage areas, Receiving shipments, Sanitising food preparation surfaces, Food preparation, Knife skills, Dishwasher",
-    "url": "https://ie.talent.com/view?id=636468215956970192",
-    "sources": [
-      {
-        "name": "Talent.com",
-        "url": "https://ie.talent.com/view?id=636468215956970192"
-      },
-      {
-        "name": "SimplyHired.ie",
-        "url": "https://www.simplyhired.ie/job/PsWj6WT3rcubV0R4_5yMa0XqRt1YuQ-Qn9tkL75JzWAsikH6BMfgzQ"
-      },
-      {
-        "name": "LinkedIn",
-        "url": "https://ie.linkedin.com/jobs/view/kitchen-porter-at-baxterstorey-ireland-4495332538"
-      }
-    ],
-    "postedAt": "2026-12-06T17:18:57.860Z",
-    "firstSeenAt": "2026-12-06T17:05:22.010Z",
-    "recommendedCv": {
-      "id": "kitchen-porter",
-      "cvCode": "CV 02",
-      "label": "Kitchen Porter (Cozinha/Pratos)",
-      "cvFile": "CV_02_Kitchen_Porter_PT.md",
-      "matchedKeywords": [
-        "kitchen porter",
-        "dishwasher"
-      ]
-    },
-    "secondaryCv": {
-      "id": "housekeeper",
-      "cvCode": "CV 03",
-      "label": "Housekeeper (Hotel/Arrumação)"
-    },
-    "alerts": [
-      {
-        "id": "full-time-only",
-        "level": "medium",
-        "label": "Aparece como Full-time",
-        "detail": "Verifique se aceitam estudante ou se o horário bate com o seu."
-      }
-    ],
-    "positives": [
-      "Fins de semana / Turnos"
-    ],
-    "fitScore": 68,
-    "fitTier": "medium",
-    "fitLabel": "Boa chance",
-    "isNewToday": true
-  },
-  {
     "id": "4b61ebbf3899",
     "title": "Kitchen Porter",
     "company": "Parlour Coffee",
@@ -2299,7 +2584,7 @@
         "url": "https://ie.talent.com/view?id=636491714403509943"
       }
     ],
-    "postedAt": "2026-12-06T17:18:57.861Z",
+    "postedAt": "2026-12-06T17:21:52.450Z",
     "firstSeenAt": "2026-12-06T17:05:22.012Z",
     "recommendedCv": {
       "id": "housekeeper",
@@ -2309,6 +2594,52 @@
       "matchedKeywords": [
         "housekeeping",
         "accommodation"
+      ]
+    },
+    "secondaryCv": null,
+    "alerts": [
+      {
+        "id": "full-time-only",
+        "level": "medium",
+        "label": "Aparece como Full-time",
+        "detail": "Verifique se aceitam estudante ou se o horário bate com o seu."
+      }
+    ],
+    "positives": [],
+    "fitScore": 64,
+    "fitTier": "medium",
+    "fitLabel": "Boa chance",
+    "isNewToday": true
+  },
+  {
+    "id": "a0c447ab2844",
+    "title": "Catering Assistant (2026-24811)",
+    "company": "Mowlam Healthcare Group",
+    "rawLocation": "Cork, Munster, Republic of Ireland",
+    "locationLabel": "Cork",
+    "town": "cork",
+    "zone": "city",
+    "salary": "",
+    "contractType": "",
+    "schedule": "full-time",
+    "description": "We are now looking for a catering/kitchen assistant to join the existing catering team in Ballincollig Community Nursing Unit.This is a permanent full time role.Applicants must be available to work...",
+    "url": "https://ie.talent.com/view?id=648258192320108133",
+    "sources": [
+      {
+        "name": "Talent.com",
+        "url": "https://ie.talent.com/view?id=648258192320108133"
+      }
+    ],
+    "postedAt": "2026-12-06T17:21:52.448Z",
+    "firstSeenAt": "2026-12-06T17:05:22.011Z",
+    "recommendedCv": {
+      "id": "kitchen-porter",
+      "cvCode": "CV 02",
+      "label": "Kitchen Porter (Cozinha/Pratos)",
+      "cvFile": "CV_02_Kitchen_Porter_PT.md",
+      "matchedKeywords": [
+        "kitchen assistant",
+        "catering assistant"
       ]
     },
     "secondaryCv": null,
@@ -2345,7 +2676,7 @@
         "url": "https://ie.talent.com/view?id=626900486790128307"
       }
     ],
-    "postedAt": "2026-12-06T17:18:57.860Z",
+    "postedAt": "2026-12-06T17:21:52.446Z",
     "firstSeenAt": "2026-12-06T17:05:22.011Z",
     "recommendedCv": {
       "id": "kitchen-porter",
@@ -2376,47 +2707,50 @@
     "isNewToday": true
   },
   {
-    "id": "a0c447ab2844",
-    "title": "Catering Assistant (2026-24811)",
-    "company": "Mowlam Healthcare Group",
-    "rawLocation": "Cork, Munster, Republic of Ireland",
-    "locationLabel": "Cork",
+    "id": "6b85fc1bf901",
+    "title": "Warehouse Operative - Builders Providers",
+    "company": "Elite Talent Hub",
+    "rawLocation": "County Cork",
+    "locationLabel": "Região de Cork",
     "town": "cork",
-    "zone": "city",
-    "salary": "",
-    "contractType": "",
-    "schedule": "full-time",
-    "description": "We are now looking for a catering/kitchen assistant to join the existing catering team in Ballincollig Community Nursing Unit.This is a permanent full time role.Applicants must be available to work...",
-    "url": "https://ie.talent.com/view?id=648258192320108133",
+    "zone": "county",
+    "salary": "€28,000–€32,000 a year",
+    "contractType": "Overtime",
+    "schedule": "unknown",
+    "description": "Salary up to EUR 32,000 per year, depending on experience (DOE). Load and unload vehicles and move and store products in the correct areas. Tags: Overtime, Customer service, Forklift, Quality control, Warehouse, Communication skills, Customer communication, Permanent, Packing, Stock auditing, Forklift Licence, Put-away, Client communication, Organising storage areas, Packaging, Receiving shipments, Customer engagement, Quality inspection, Incoming goods inspection, Document review, Materials handling, Picking & packing, Documentation review, Order picker, Load & unload, On-site parking",
+    "url": "https://www.simplyhired.ie/job/86oMEAaQLeACf3sm8KvaAiLaz5rc5EgkDk1I3Elb4ct7oV8wOTsgEQ",
     "sources": [
       {
-        "name": "Talent.com",
-        "url": "https://ie.talent.com/view?id=648258192320108133"
+        "name": "SimplyHired.ie",
+        "url": "https://www.simplyhired.ie/job/86oMEAaQLeACf3sm8KvaAiLaz5rc5EgkDk1I3Elb4ct7oV8wOTsgEQ"
       }
     ],
-    "postedAt": "2026-12-06T17:18:57.860Z",
-    "firstSeenAt": "2026-12-06T17:05:22.011Z",
+    "postedAt": "2026-12-01T12:01:31.792Z",
+    "firstSeenAt": "2026-12-06T17:21:38.186Z",
     "recommendedCv": {
-      "id": "kitchen-porter",
-      "cvCode": "CV 02",
-      "label": "Kitchen Porter (Cozinha/Pratos)",
-      "cvFile": "CV_02_Kitchen_Porter_PT.md",
+      "id": "warehouse",
+      "cvCode": "CV 04",
+      "label": "Warehouse / Estoque",
+      "cvFile": "CV_04_Warehouse_Estoque_PT.md",
       "matchedKeywords": [
-        "kitchen assistant",
-        "catering assistant"
+        "warehouse",
+        "stock",
+        "picker",
+        "picking",
+        "packing"
       ]
     },
     "secondaryCv": null,
     "alerts": [
       {
-        "id": "full-time-only",
+        "id": "certificate",
         "level": "medium",
-        "label": "Aparece como Full-time",
-        "detail": "Verifique se aceitam estudante ou se o horário bate com o seu."
+        "label": "Pede certificado específico",
+        "detail": "Menciona curso ou documento específico (ex: Safe Pass, empilhadeira ou Garda Vetting)."
       }
     ],
     "positives": [],
-    "fitScore": 64,
+    "fitScore": 62,
     "fitTier": "medium",
     "fitLabel": "Boa chance",
     "isNewToday": true
@@ -2425,7 +2759,7 @@
     "id": "65760a92b355",
     "title": "Facilities Assistant",
     "company": "Apleona Ireland",
-    "rawLocation": "Cork, County Cork, IE",
+    "rawLocation": "Cork, County Cork",
     "locationLabel": "Região de Cork",
     "town": "cork",
     "zone": "county",
@@ -2433,18 +2767,18 @@
     "contractType": "Overtime, Full-time, Monday to Friday",
     "schedule": "full-time",
     "description": "Supervise and manage the daily work of the cleaning team, ensure all employees understand their tasks and cleaning requirements. Tags: Overtime, Full-time, Monday to Friday, Carpentry, Inventory control, Computer literacy, Cleaning, Computer skills, Communication skills, Customer follow-ups, Plumbing system maintenance and repair, Employee onboarding, Record-keeping, Chemical handling safety procedures, Customer communication, Occupational safety regulation compliance, Workplace hazard reporting, Permanent, Operations management, Stock ordering, Staff scheduling, Client enquiry handling, Safety toolbox talks, Care home, Team scheduling, Personal protective equipment (PPE) adherence, PPE compliance monitoring, Corrective maintenance, Client services, Issue tracking, Staff training, Electrical maintenance, Absence management, Stock replenishment, Accident reporting, Team motivation (leadership skill), Facilities maintenance, Rota coordination",
-    "url": "https://ie.talent.com/view?id=648935532878758131",
+    "url": "https://www.simplyhired.ie/job/Ng1j2HzZUr1sJdP3Z_YbqIHRD-X6tZnehLFqxgbVqEiokbSpjxDH6w",
     "sources": [
-      {
-        "name": "Talent.com",
-        "url": "https://ie.talent.com/view?id=648935532878758131"
-      },
       {
         "name": "SimplyHired.ie",
         "url": "https://www.simplyhired.ie/job/Ng1j2HzZUr1sJdP3Z_YbqIHRD-X6tZnehLFqxgbVqEiokbSpjxDH6w"
+      },
+      {
+        "name": "Talent.com",
+        "url": "https://ie.talent.com/view?id=648935532878758131"
       }
     ],
-    "postedAt": "2026-12-06T17:18:57.862Z",
+    "postedAt": "2026-12-06T17:21:52.451Z",
     "firstSeenAt": "2026-12-06T17:05:12.640Z",
     "recommendedCv": {
       "id": "cleaner",
@@ -2472,6 +2806,66 @@
     "isNewToday": true
   },
   {
+    "id": "ca4798856b7e",
+    "title": "Kitchen Porter",
+    "company": "BaxterStorey IRL",
+    "rawLocation": "Cork, County Cork",
+    "locationLabel": "Região de Cork",
+    "town": "cork",
+    "zone": "county",
+    "salary": "€14.50 an hour",
+    "contractType": "Full-time, Day shift",
+    "schedule": "full-time",
+    "description": "Compliance with Health and safety – maintain cleanliness and organisation of the kitchen ensuring equipment is in good working order. Tags: Full-time, Day shift, Communication skills, Kitchen, Kitchen health and safety standards, Permanent, Food hygiene, Put-away, Bike to work scheme, Food safety sanitising procedures, Proper waste disposal, Organising storage areas, Receiving shipments, Sanitising food preparation surfaces, Food preparation, Knife skills, Dishwasher",
+    "url": "https://www.simplyhired.ie/job/ZEPY-T9tIYr30MEUIx0PPqOFAQwp8NiUTNr8TUx3m7WYQ7keQjKRcQ",
+    "sources": [
+      {
+        "name": "SimplyHired.ie",
+        "url": "https://www.simplyhired.ie/job/ZEPY-T9tIYr30MEUIx0PPqOFAQwp8NiUTNr8TUx3m7WYQ7keQjKRcQ"
+      },
+      {
+        "name": "Talent.com",
+        "url": "https://ie.talent.com/view?id=535316365398380253"
+      },
+      {
+        "name": "LinkedIn",
+        "url": "https://ie.linkedin.com/jobs/view/kitchen-porter-at-baxterstorey-ireland-4495332538"
+      }
+    ],
+    "postedAt": "2026-12-06T17:21:52.446Z",
+    "firstSeenAt": "2026-12-06T17:05:22.010Z",
+    "recommendedCv": {
+      "id": "kitchen-porter",
+      "cvCode": "CV 02",
+      "label": "Kitchen Porter (Cozinha/Pratos)",
+      "cvFile": "CV_02_Kitchen_Porter_PT.md",
+      "matchedKeywords": [
+        "kitchen porter",
+        "dishwasher"
+      ]
+    },
+    "secondaryCv": {
+      "id": "housekeeper",
+      "cvCode": "CV 03",
+      "label": "Housekeeper (Hotel/Arrumação)"
+    },
+    "alerts": [
+      {
+        "id": "full-time-only",
+        "level": "medium",
+        "label": "Aparece como Full-time",
+        "detail": "Verifique se aceitam estudante ou se o horário bate com o seu."
+      }
+    ],
+    "positives": [
+      "Fins de semana / Turnos"
+    ],
+    "fitScore": 60,
+    "fitTier": "medium",
+    "fitLabel": "Boa chance",
+    "isNewToday": true
+  },
+  {
     "id": "a05dbbeea686",
     "title": "General Cleaner",
     "company": "Sodexo",
@@ -2482,7 +2876,7 @@
     "salary": "€15.10 an hour",
     "contractType": "Full-time, Monday to Friday",
     "schedule": "full-time",
-    "description": "An extensive Employee Assistance Programme to help with everyday issues or life's larger problems, including legal and financial advice, support with work or… Tags: Full-time, Monday to Friday, Office, In-person, Communication skills, Industrial setting, Bike to work scheme, Commercial cleaning",
+    "description": "We run a Disability Confident interview scheme for candidates with disabilities who meet the minimum selection criteria for the job. A little more about Sodexo: Tags: Full-time, Monday to Friday, Office, In-person, Communication skills, Industrial setting, Bike to work scheme, Commercial cleaning",
     "url": "https://www.simplyhired.ie/job/QyQl9M6pCMxeHkxe3BRCClONoIZPt7GafHL6D7hmyoKeVmIFN-l3kg",
     "sources": [
       {
@@ -2518,10 +2912,65 @@
     "isNewToday": true
   },
   {
+    "id": "91bbcfc3af20",
+    "title": "Warehouse Operative",
+    "company": "Osborne Recruitment",
+    "rawLocation": "Cork, County Cork",
+    "locationLabel": "Região de Cork",
+    "town": "cork",
+    "zone": "county",
+    "salary": "€35,000–€40,000 a year",
+    "contractType": "Monday to Friday",
+    "schedule": "unknown",
+    "description": "Basic computer skills (stock systems, handheld scanners, email). Experience with stock management systems (Zoho Inventory or similar). Tags: Monday to Friday, Computer literacy, Forklift, Warehouse, Cleaning, Warehouse experience, Computer skills, Construction experience, Communication skills, Reach truck, Record-keeping, Counterbalance forklift operation, Packing, Forklift Licence, Cycle-counting stock management, Reach Forklift Licence, Inbound logistics, Stock management software, Manual handling protocols, Bike to work scheme, Organising storage areas, Company pension, Incoming goods inspection, Materials handling, Pallet jack, Cross-functional collaboration, Order picker, Load & unload, On-site parking",
+    "url": "https://www.simplyhired.ie/job/UkzyC7FHwc29mE9BX4DfjeI3eLqKp5JjRnHl8yBpcMCr3L89IZdttw",
+    "sources": [
+      {
+        "name": "SimplyHired.ie",
+        "url": "https://www.simplyhired.ie/job/UkzyC7FHwc29mE9BX4DfjeI3eLqKp5JjRnHl8yBpcMCr3L89IZdttw"
+      }
+    ],
+    "postedAt": "2026-12-03T12:08:06.843Z",
+    "firstSeenAt": "2026-12-06T17:21:38.186Z",
+    "recommendedCv": {
+      "id": "warehouse",
+      "cvCode": "CV 04",
+      "label": "Warehouse / Estoque",
+      "cvFile": "CV_04_Warehouse_Estoque_PT.md",
+      "matchedKeywords": [
+        "warehouse",
+        "stock",
+        "picker",
+        "packing",
+        "order picker"
+      ]
+    },
+    "secondaryCv": null,
+    "alerts": [
+      {
+        "id": "certificate",
+        "level": "medium",
+        "label": "Pede certificado específico",
+        "detail": "Menciona curso ou documento específico (ex: Safe Pass, empilhadeira ou Garda Vetting)."
+      },
+      {
+        "id": "manual-handling",
+        "level": "info",
+        "label": "Pede Manual Handling (curso rápido)",
+        "detail": "É um curso curto e comum na Irlanda que dá para fazer online em poucas horas."
+      }
+    ],
+    "positives": [],
+    "fitScore": 58,
+    "fitTier": "medium",
+    "fitLabel": "Boa chance",
+    "isNewToday": true
+  },
+  {
     "id": "7bb2219e08bd",
     "title": "Housekeeping/Accommodation Associate",
     "company": "The Kingsley",
-    "rawLocation": "Cork, County Cork, IE",
+    "rawLocation": "Cork, County Cork",
     "locationLabel": "Região de Cork",
     "town": "cork",
     "zone": "county",
@@ -2529,22 +2978,22 @@
     "contractType": "Full-time, Day shift",
     "schedule": "full-time",
     "description": "Up to 50% off dining. You're fully available for 8-hour shifts on a rotating 7-day roster, as hours vary with occupancy. Spa discounts and health club access. Tags: Full-time, Day shift, English, Hotel, Hotel linen replacement, Hotel public area cleaning, Hotel bed making, Stocking",
-    "url": "https://ie.talent.com/view?id=648819838505651277",
+    "url": "https://www.simplyhired.ie/job/YMFlLWgs6TcE2lvgJEWMLseo_Xn75-HFzxtOvcGekvnhzVeLVZua-A",
     "sources": [
-      {
-        "name": "Talent.com",
-        "url": "https://ie.talent.com/view?id=648819838505651277"
-      },
       {
         "name": "SimplyHired.ie",
         "url": "https://www.simplyhired.ie/job/YMFlLWgs6TcE2lvgJEWMLseo_Xn75-HFzxtOvcGekvnhzVeLVZua-A"
+      },
+      {
+        "name": "Talent.com",
+        "url": "https://ie.talent.com/view?id=648819838505651277"
       },
       {
         "name": "LinkedIn",
         "url": "https://ie.linkedin.com/jobs/view/housekeeping-accommodation-associate-at-the-kingsley-4496969643"
       }
     ],
-    "postedAt": "2026-12-06T17:18:57.861Z",
+    "postedAt": "2026-12-06T17:21:52.450Z",
     "firstSeenAt": "2026-12-06T17:05:12.634Z",
     "recommendedCv": {
       "id": "housekeeper",
@@ -2730,29 +3179,29 @@
     "isNewToday": true
   },
   {
-    "id": "d1c3eef67114",
+    "id": "9d2f252beeb1",
     "title": "Cleaning Operative",
-    "company": "JobsDoneDeal",
-    "rawLocation": "Hollyhill, Cork, Ireland",
-    "locationLabel": "Cork",
+    "company": "MITIE Facilities Management",
+    "rawLocation": "Cork, County Cork",
+    "locationLabel": "Região de Cork",
     "town": "cork",
-    "zone": "city",
+    "zone": "county",
     "salary": "€ Not Disclosed",
     "contractType": "PART_TIME",
     "schedule": "unknown",
     "description": "CleanerLocation: Kinsale CorkShift pattern: Mon to Fri - 9.15am to 11.15am - 2hrs a day 10hrs a week.Payrate: €14.80About Mitie:Mitie Ireland is a leading facilities management, consultancy and professional services company. We offer a range of specialist services including technical services, security, cleaning, industrial cleaning, energy and sustainability, and professional consultancy. Our breadth and depth of services and expertise means that we can help to increase efficiencies, reduce costs, increase sustainability, and improve performance for our clients.We work with a wide range of private and public clients to create great work environments. At the 2025 Facilities Management Awards, our outstanding work was recognised with awards for 'Client and Service Provider', 'Best People Development' and 'Excellence in Health & Safety'. Mitie Ireland also won Facilities Management Company of the Year at the recent Chambers Ireland in Business Awards 2024.Mitie have been awarded the IBEC Keep Well Mark in and 2025 for our commitment to employee wellbeing and we have also been named in the Top 100 Employers for Wellbeing in Ireland. Mitie were the first FM company to achieve the KeepWell mark for employee wellbeing. We are proud of our diverse workforce and recognise our people through a number of reward and recognition schemes, as well as through our learning and tailored personal developmentWe are Mitie, the future of high-performing places. Key ResponsibilitiesMop and vacuum floorsCarry out touchpoint cleaningClean desks, chairs, and surrounding work areasDust desks, chair legs, and surfaces up to hand heightClean kitchen and workplace appliancesEmpty bins and dispose of rubbish safelyClean and sanitise toilets and bathroomsEnsure all areas are kept clean, tidy, and hygienicFollow health and safety procedures at all timesAbout You:• Good attention to detail • Ability to work independently and as part of a team • Reliable and punctual approach to work • Previous cleaning experience is beneficial but not essentialCompany Benefits:• Free Virtual GP Service• Mi Recognition (Thanking employees for a job well done ranging from €25 €250)• Talent Referral Scheme (Earn €100 €3000 for referring a friend to Mitie)• Mi Deals (Fantastic savings at high street stores)• Long service awards (Ranging from €50- €300)• A non-contributory life assurance scheme• Personal Retirement Savings Account (PRSA) scheme• Employee Assistance Programme (EAP)• Save as you Earn Scheme (a riskfree savings plan that allows you to buy Mitie shares at a special discount)• Bike2Work Scheme• Tax Saver Scheme• Learning & development (access to 200 courses on our L&D platform) Ahead of being contacted by our Talent Team in relation to your application, we would like to inform you that you will need to provide the following documents if you successfully obtain a position with us:Proof of right to workPhoto ID A passport or driving licence is required as proof of ID.Proof of address dated in last 3 monthsBank Statement dated in last 3 monthsProof of PPSReference details This job description is intended to give the post holder an appreciation of the role envisaged for this position and the range of duties undertaken. It does not attempt to detail every activity, and should be utilised as a general guide, detailing the minimum requirements and responsibilities of the position. Specific tasks and objectives will be agreed with the post holder following the appraisal process and on an as and when required basis throughout the post holder's period of employment.Mitie is an equal opportunity employerTo be considered for this role you will be redirected to and must complete the application process on our careers page. To start the process, click the Apply button below to Login/Register.",
-    "url": "https://ie.talent.com/view?id=633000165323906824",
+    "url": "https://www.jobs.ie/job/cleaning-operative/mitie-facilities-management-job108430449",
     "sources": [
-      {
-        "name": "Talent.com",
-        "url": "https://ie.talent.com/view?id=633000165323906824"
-      },
       {
         "name": "Jobs.ie",
         "url": "https://www.jobs.ie/job/cleaning-operative/mitie-facilities-management-job108430449"
+      },
+      {
+        "name": "Talent.com",
+        "url": "https://ie.talent.com/view?id=633000165323906824"
       }
     ],
-    "postedAt": "2026-12-06T17:18:57.863Z",
+    "postedAt": "2026-12-06T17:21:52.453Z",
     "firstSeenAt": "2026-12-06T17:04:55.703Z",
     "recommendedCv": {
       "id": "cleaner",
@@ -2774,9 +3223,9 @@
       }
     ],
     "positives": [],
-    "fitScore": 54,
-    "fitTier": "medium",
-    "fitLabel": "Boa chance",
+    "fitScore": 46,
+    "fitTier": "low",
+    "fitLabel": "Ver requisitos",
     "isNewToday": true
   },
   {
