@@ -139,15 +139,23 @@ export async function runCollect() {
 
   const nowMs = Date.now();
   const cutoffMs = nowMs - MAX_AGE_DAYS * ONE_DAY_MS;
+  const freshPostedWindowMs = 36 * 60 * 60 * 1000;
   const finalJobs = deduped
     .filter((job) => {
-      const t = Date.parse(job.postedAt || job.firstSeenAt || "");
-      return Number.isNaN(t) || t >= cutoffMs;
+      const postedMs = Date.parse(job.postedAt || "");
+      if (!Number.isNaN(postedMs)) {
+        return postedMs >= cutoffMs;
+      }
+      const seenMs = Date.parse(job.firstSeenAt || "");
+      return Number.isNaN(seenMs) || seenMs >= cutoffMs;
     })
     .map((job) => {
       const originalFirstSeen = previousFirstSeenById.get(job.id) || job.firstSeenAt;
-      const firstSeenMs = Date.parse(originalFirstSeen);
-      const isNewToday = !Number.isNaN(firstSeenMs) && nowMs - firstSeenMs <= ONE_DAY_MS;
+      const postedMs = Date.parse(job.postedAt || "");
+      const isNewToday =
+        !Number.isNaN(postedMs) &&
+        nowMs - postedMs <= freshPostedWindowMs &&
+        nowMs - postedMs >= -6 * 60 * 60 * 1000;
       return {
         ...job,
         firstSeenAt: originalFirstSeen,

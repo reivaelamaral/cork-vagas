@@ -328,9 +328,10 @@ export function classifyJob(rawJob) {
   });
 
   const nowIso = new Date().toISOString();
-  const postedAt = rawJob.postedAt && !Number.isNaN(Date.parse(rawJob.postedAt))
-    ? new Date(rawJob.postedAt).toISOString()
-    : nowIso;
+  const postedAt =
+    rawJob.postedAt && !Number.isNaN(Date.parse(rawJob.postedAt))
+      ? new Date(rawJob.postedAt).toISOString()
+      : "";
 
   const sources = Array.isArray(rawJob.sources) && rawJob.sources.length > 0
     ? rawJob.sources

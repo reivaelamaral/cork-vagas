@@ -238,3 +238,30 @@ test("classifyJob excludes Temporary Accountant and Temporary Customer Service i
   assert.equal(acc, null);
   assert.equal(cs, null);
 });
+
+test("classifyJob leaves postedAt empty when source has no date, and dedupeJobs preserves real date over empty", () => {
+  const undated = classifyJob({
+    source: "Talent.com",
+    title: "Cleaner",
+    company: "Aramark",
+    location: "Cork",
+    url: "https://ie.talent.com/view?id=999",
+    postedAt: "",
+    description: "General cleaning.",
+  });
+  assert.ok(undated);
+  assert.equal(undated.postedAt, "");
+
+  const dated = classifyJob({
+    source: "SimplyHired.ie",
+    title: "Cleaner",
+    company: "Aramark",
+    location: "Cork City",
+    url: "https://www.simplyhired.ie/job/999",
+    postedAt: "2026-11-24T13:23:27Z",
+    description: "General cleaning in Cork.",
+  });
+  const { jobs } = dedupeJobs([undated, dated]);
+  assert.equal(jobs.length, 1);
+  assert.equal(jobs[0].postedAt, "2026-11-24T13:23:27.000Z");
+});

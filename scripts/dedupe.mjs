@@ -169,10 +169,16 @@ function mergeTwoJobs(existing, incoming) {
       ? existing.firstSeenAt
       : incoming.firstSeenAt;
 
-  const latestPosted =
-    Date.parse(existing.postedAt) >= Date.parse(incoming.postedAt)
-      ? existing.postedAt
-      : incoming.postedAt;
+  const tExisting = Date.parse(existing.postedAt || "");
+  const tIncoming = Date.parse(incoming.postedAt || "");
+  let latestPosted = "";
+  if (!Number.isNaN(tExisting) && !Number.isNaN(tIncoming)) {
+    latestPosted = tExisting >= tIncoming ? existing.postedAt : incoming.postedAt;
+  } else if (!Number.isNaN(tExisting)) {
+    latestPosted = existing.postedAt;
+  } else if (!Number.isNaN(tIncoming)) {
+    latestPosted = incoming.postedAt;
+  }
 
   const mergedSources = mergeSources(existing.sources, incoming.sources);
   const primaryUrl = mergedSources[0]?.url || existing.url || incoming.url;

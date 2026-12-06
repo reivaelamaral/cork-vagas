@@ -4,6 +4,35 @@ import { SEARCH_QUERIES } from "../config.mjs";
 const USER_AGENT =
   "Mozilla/5.0 (Macintosh; Intel Mac OS X 10_15_7) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/131.0.0.0 Safari/537.36";
 
+function parseRelativeDate(text = "") {
+  const lower = String(text).toLowerCase();
+  const now = Date.now();
+  if (!lower) return "";
+  if (/\b(just posted|today|hours? ago|minutes? ago)\b/.test(lower)) {
+    const hMatch = lower.match(/(\d+)\s*hours?\s*ago/);
+    const hours = hMatch ? Number(hMatch[1]) : 1;
+    return new Date(now - hours * 3600000).toISOString();
+  }
+  if (/\byesterday\b/.test(lower)) {
+    return new Date(now - 24 * 3600000).toISOString();
+  }
+  const daysPlus = lower.match(/(\d+)\+\s*days?\s*ago/);
+  if (daysPlus) {
+    return new Date(now - (Number(daysPlus[1]) + 5) * 86400000).toISOString();
+  }
+  const daysMatch = lower.match(/(\d+)\s*days?\s*ago/);
+  if (daysMatch) {
+    return new Date(now - Number(daysMatch[1]) * 86400000).toISOString();
+  }
+  if (/\blast week\b/.test(lower)) {
+    return new Date(now - 7 * 86400000).toISOString();
+  }
+  if (/\blast month\b/.test(lower)) {
+    return new Date(now - 31 * 86400000).toISOString();
+  }
+  return "";
+}
+
 export const talentSource = {
   id: "talent",
   name: "Talent.com Ireland",
@@ -58,6 +87,11 @@ export const talentSource = {
           snippetEl.find("a").remove();
           const description = snippetEl.text().replace(/\s+/g, " ").trim();
 
+          const timeEl = card.find("time").first();
+          const rawDatetime = timeEl.attr("datetime") || "";
+          const timeText = timeEl.text().trim() || card.find("footer").text().trim();
+          const postedAt = rawDatetime || parseRelativeDate(timeText);
+
           const fullUrl = href.startsWith("http")
             ? href
             : `https://ie.talent.com${href.startsWith("/") ? "" : "/"}${href}`;
@@ -70,7 +104,7 @@ export const talentSource = {
             company,
             location: location || "Cork",
             url: fullUrl,
-            postedAt: "",
+            postedAt,
             salary: "",
             contractType: "",
             description,

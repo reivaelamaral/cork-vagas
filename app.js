@@ -375,7 +375,10 @@ function buildJobCard(job) {
   metaRow.appendChild(el("span", "meta-sep", "•"));
   metaRow.appendChild(el("span", "", job.locationLabel || "Cork"));
   metaRow.appendChild(el("span", "meta-sep", "•"));
-  metaRow.appendChild(el("span", "", `Publicada ${formatRelativeTime(job.postedAt)}`));
+  const postedLabel = job.postedAt
+    ? `Publicada ${formatRelativeTime(job.postedAt)}`
+    : "Data não informada pelo site";
+  metaRow.appendChild(el("span", "", postedLabel));
 
   if (job.salary) {
     metaRow.appendChild(el("span", "meta-sep", "•"));
@@ -559,9 +562,10 @@ function openJobDialog(jobId) {
       SCHEDULE_LABELS[job.schedule] || "Horário a confirmar"
     )
   );
-  badgesWrap.appendChild(
-    el("span", "badge badge-schedule-neutral", `Publicada ${formatRelativeTime(job.postedAt)}`)
-  );
+  const modalPostedLabel = job.postedAt
+    ? `Publicada ${formatRelativeTime(job.postedAt)}`
+    : "Data não informada";
+  badgesWrap.appendChild(el("span", "badge badge-schedule-neutral", modalPostedLabel));
 
   const alertsBox = document.getElementById("dialog-alerts-box");
   const alertsList = document.getElementById("dialog-alerts-list");
