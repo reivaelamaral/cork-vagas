@@ -138,24 +138,6 @@ export const jobsieSource = {
       await new Promise((r) => setTimeout(r, 250));
     }
 
-    // Enrich Cork jobs (up to 25) with full description + employmentType from JSON-LD
-    let enriched = 0;
-    for (const job of results) {
-      if (enriched >= 25) break;
-      if (!/cork/i.test(`${job.location} ${job.title}`)) continue;
-      const detail = await fetchJobDetail(job.url);
-      if (detail) {
-        if (detail.description && detail.description.length > job.description.length) {
-          job.description = detail.description;
-        }
-        if (detail.employmentType && !job.contractType) {
-          job.contractType = detail.employmentType;
-        }
-      }
-      enriched++;
-      await new Promise((r) => setTimeout(r, 200));
-    }
-
     return results;
   },
 };

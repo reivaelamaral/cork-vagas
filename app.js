@@ -1,5 +1,5 @@
 const USER_STATE_KEY = "cork_vagas_user_state_v1";
-const TRANSLATIONS_KEY = "cork_vagas_translations_v1";
+const TRANSLATIONS_KEY = "cork_vagas_translations_v2";
 
 const SCHEDULE_LABELS = {
   "part-time": "Part-time",
@@ -83,69 +83,177 @@ function buildGoogleTranslateUrl(text = "") {
   return `https://translate.google.com/?sl=en&tl=pt&text=${encodeURIComponent(snippet)}&op=translate`;
 }
 
-function splitIntoChunks(text, maxLen = 450, maxChunks = 5) {
-  const clean = String(text || "").replace(/\s+/g, " ").trim();
+function splitParagraphIntoChunks(paragraph, maxLen = 420) {
+  const clean = String(paragraph || "").trim();
   if (!clean) return [];
-  const sentences = clean.match(/[^.!?\n]+[.!?\n]*/g) || [clean];
+  if (clean.length <= maxLen) return [clean];
+
+  const lines = clean.split("\n");
   const chunks = [];
   let current = "";
 
-  for (const s of sentences) {
-    if (s.length > maxLen) {
+  for (const line of lines) {
+    if (line.length > maxLen) {
       if (current) {
         chunks.push(current.trim());
         current = "";
       }
-      for (let i = 0; i < s.length; i += maxLen) {
-        chunks.push(s.slice(i, i + maxLen).trim());
-        if (chunks.length >= maxChunks) return chunks;
+      const sentences = line.match(/[^.!?]+[.!?]*/g) || [line];
+      let sub = "";
+      for (const s of sentences) {
+        if ((sub + " " + s).trim().length > maxLen) {
+          if (sub) chunks.push(sub.trim());
+          sub = s.slice(0, maxLen);
+        } else {
+          sub = (sub + " " + s).trim();
+        }
       }
+      if (sub) chunks.push(sub.trim());
       continue;
     }
-    if ((current + " " + s).trim().length > maxLen) {
+    const candidate = current ? `${current}\n${line}` : line;
+    if (candidate.length > maxLen) {
       if (current) chunks.push(current.trim());
-      current = s;
-      if (chunks.length >= maxChunks) return chunks;
+      current = line;
     } else {
-      current = (current + " " + s).trim();
+      current = candidate;
     }
   }
-  if (current && chunks.length < maxChunks) {
-    chunks.push(current.trim());
+  if (current) chunks.push(current.trim());
+  return chunks;
+}
+
+async function translateSegment(segment) {
+  const hasBullet = /^\s*•\s+/.test(segment);
+  const body = hasBullet ? segment.replace(/^\s*•\s+/, "") : segment;
+  const res = await fetch(
+    `https://api.mymemory.translated.net/get?q=${encodeURIComponent(body)}&langpair=en|pt-BR`
+  );
+  if (!res.ok) throw new Error("Serviço de tradução indisponível agora.");
+  const data = await res.json();
+  const out = data?.responseData?.translatedText;
+  if (!out || /MYMEMORY WARNING/i.test(out)) {
+    throw new Error("Limite diário de tradução rápida atingido.");
   }
-  return chunks.slice(0, maxChunks);
+  return hasBullet ? `• ${out.trim()}` : out.trim();
 }
 
 async function translateTextToPt(text, jobId) {
   if (state.translations[jobId]?.descriptionPt) {
     return state.translations[jobId].descriptionPt;
   }
-  const chunks = splitIntoChunks(text, 450, 5);
-  if (chunks.length === 0) {
+
+  const paragraphs = String(text || "")
+    .split(/\n{2,}/)
+    .map((p) => p.trim())
+    .filter(Boolean);
+
+  if (paragraphs.length === 0) {
     throw new Error("Sem texto para traduzir.");
   }
 
-  const translatedParts = [];
-  for (const chunk of chunks) {
-    const res = await fetch(
-      `https://api.mymemory.translated.net/get?q=${encodeURIComponent(chunk)}&langpair=en|pt-BR`
-    );
-    if (!res.ok) throw new Error("Serviço de tradução indisponível agora.");
-    const data = await res.json();
-    const out = data?.responseData?.translatedText;
-    if (!out || /MYMEMORY WARNING/i.test(out)) {
-      throw new Error("Limite diário de tradução rápida atingido.");
+  const translatedParagraphs = [];
+  let chunkCount = 0;
+  const maxChunks = 10;
+
+  for (const para of paragraphs) {
+    if (chunkCount >= maxChunks) break;
+
+    const lines = para.split("\n").map((l) => l.trim()).filter(Boolean);
+    const hasBullets = lines.some((l) => /^•\s+/.test(l));
+
+    if (hasBullets) {
+      const translatedLines = [];
+      for (const line of lines) {
+        if (chunkCount >= maxChunks) break;
+        const parts = splitParagraphIntoChunks(line, 420);
+        const ptParts = [];
+        for (const p of parts) {
+          if (chunkCount >= maxChunks) break;
+          ptParts.push(await translateSegment(p));
+          chunkCount++;
+        }
+        translatedLines.push(ptParts.join(" "));
+      }
+      translatedParagraphs.push(translatedLines.join("\n"));
+    } else {
+      const parts = splitParagraphIntoChunks(para, 420);
+      const ptParts = [];
+      for (const p of parts) {
+        if (chunkCount >= maxChunks) break;
+        ptParts.push(await translateSegment(p));
+        chunkCount++;
+      }
+      translatedParagraphs.push(ptParts.join(" "));
     }
-    translatedParts.push(out);
   }
 
-  const fullPt = translatedParts.join(" ").trim();
+  const fullPt = translatedParagraphs.join("\n\n").trim();
   state.translations[jobId] = {
     ...(state.translations[jobId] || {}),
     descriptionPt: fullPt,
   };
   saveTranslations();
   return fullPt;
+}
+
+function renderFormattedDescription(container, text) {
+  container.textContent = "";
+  const clean = String(text || "").trim();
+  if (!clean) return;
+
+  const blocks = clean
+    .split(/\n{2,}/)
+    .map((b) => b.trim())
+    .filter(Boolean);
+
+  for (const block of blocks) {
+    const lines = block.split("\n").map((l) => l.trim()).filter(Boolean);
+    let proseBuffer = [];
+    let bulletBuffer = [];
+
+    const flushProse = () => {
+      if (proseBuffer.length === 0) return;
+      if (
+        proseBuffer.length === 1 &&
+        proseBuffer[0].length <= 64 &&
+        proseBuffer[0].endsWith(":")
+      ) {
+        container.appendChild(el("h4", "desc-heading", proseBuffer[0]));
+      } else {
+        container.appendChild(el("p", "desc-paragraph", proseBuffer.join("\n")));
+      }
+      proseBuffer = [];
+    };
+
+    const flushBullets = () => {
+      if (bulletBuffer.length === 0) return;
+      const ul = el("ul", "desc-list");
+      for (const item of bulletBuffer) {
+        ul.appendChild(el("li", "", item));
+      }
+      container.appendChild(ul);
+      bulletBuffer = [];
+    };
+
+    for (const line of lines) {
+      if (/^[•\-]\s+/.test(line)) {
+        flushProse();
+        bulletBuffer.push(line.replace(/^[•\-]\s+/, "").trim());
+      } else {
+        flushBullets();
+        if (line.length <= 64 && line.endsWith(":")) {
+          flushProse();
+          container.appendChild(el("h4", "desc-heading", line));
+        } else {
+          proseBuffer.push(line);
+        }
+      }
+    }
+
+    flushBullets();
+    flushProse();
+  }
 }
 
 function getJobState(jobId) {
@@ -412,6 +520,7 @@ function buildJobCard(job) {
   card.appendChild(signalsRow);
 
   // Description preview + inline translation support
+  const compactSnippet = (raw) => String(raw || "").replace(/\s+/g, " ").trim();
   let snippetEl = null;
   let translatedBadge = null;
   if (job.description) {
@@ -424,7 +533,7 @@ function buildJobCard(job) {
     snippetEl = el(
       "p",
       "job-snippet",
-      isTranslated ? state.translations[job.id].descriptionPt : job.description
+      compactSnippet(isTranslated ? state.translations[job.id].descriptionPt : job.description)
     );
     card.appendChild(snippetEl);
   }
@@ -459,7 +568,7 @@ function buildJobCard(job) {
     translateBtn.addEventListener("click", async () => {
       if (state.translatedCardIds.has(job.id)) {
         state.translatedCardIds.delete(job.id);
-        snippetEl.textContent = job.description;
+        snippetEl.textContent = compactSnippet(job.description);
         translatedBadge.hidden = true;
         translateBtn.textContent = "Traduzir";
         return;
@@ -470,7 +579,7 @@ function buildJobCard(job) {
       try {
         const pt = await translateTextToPt(job.description, job.id);
         state.translatedCardIds.add(job.id);
-        snippetEl.textContent = pt;
+        snippetEl.textContent = compactSnippet(pt);
         translatedBadge.hidden = false;
         translateBtn.textContent = "Ver em inglês";
       } catch {
@@ -588,6 +697,30 @@ function openJobDialog(jobId) {
   document.getElementById("dialog-cv-reason").textContent =
     `Use o arquivo ${job.recommendedCv?.cvFile || "do seu currículo"}. ${matched}${secondaryText}`;
 
+  const benefitsBox = document.getElementById("dialog-benefits-box");
+  const benefitsList = document.getElementById("dialog-benefits-list");
+  benefitsList.textContent = "";
+  if (Array.isArray(job.benefits) && job.benefits.length > 0) {
+    benefitsBox.hidden = false;
+    for (const b of job.benefits) {
+      benefitsList.appendChild(el("span", "signal-chip signal-good", b));
+    }
+  } else {
+    benefitsBox.hidden = true;
+  }
+
+  const qualsBox = document.getElementById("dialog-quals-box");
+  const qualsList = document.getElementById("dialog-quals-list");
+  qualsList.textContent = "";
+  if (Array.isArray(job.qualifications) && job.qualifications.length > 0) {
+    qualsBox.hidden = false;
+    for (const q of job.qualifications.slice(0, 12)) {
+      qualsList.appendChild(el("span", "signal-chip signal-info", q));
+    }
+  } else {
+    qualsBox.hidden = true;
+  }
+
   const descEl = document.getElementById("dialog-job-description");
   const translateBtn = document.getElementById("dialog-btn-translate");
   const gTranslateBtn = document.getElementById("dialog-btn-gtranslate");
@@ -599,10 +732,13 @@ function openJobDialog(jobId) {
     Boolean(state.translations[job.id]?.descriptionPt);
 
   state.dialogTranslated = alreadyTranslated;
-  descEl.textContent = alreadyTranslated
-    ? state.translations[job.id].descriptionPt
-    : job.description ||
-      "Este site mostrou apenas o título e local. Clique no botão abaixo para ler o anúncio completo.";
+  renderFormattedDescription(
+    descEl,
+    alreadyTranslated
+      ? state.translations[job.id].descriptionPt
+      : job.description ||
+          "Este site mostrou apenas o título e local. Clique no botão abaixo para ler o anúncio completo."
+  );
 
   translateBtn.hidden = !hasDescription;
   translateBtn.disabled = false;
@@ -760,7 +896,7 @@ function wireEvents() {
     if (state.dialogTranslated) {
       state.dialogTranslated = false;
       state.translatedCardIds.delete(job.id);
-      descEl.textContent = job.description;
+      renderFormattedDescription(descEl, job.description);
       btn.textContent = "Traduzir para português";
       renderJobsList();
       return;
@@ -772,14 +908,16 @@ function wireEvents() {
       const pt = await translateTextToPt(job.description, job.id);
       state.dialogTranslated = true;
       state.translatedCardIds.add(job.id);
-      descEl.textContent = pt;
+      renderFormattedDescription(descEl, pt);
       btn.textContent = "Ver original em inglês";
       renderJobsList();
     } catch {
       btn.textContent = "Traduzir para português";
-      descEl.textContent =
+      renderFormattedDescription(
+        descEl,
         "Não foi possível traduzir automaticamente agora. Use o botão 'Google Tradutor ↗' ao lado.\n\n" +
-        job.description;
+          job.description
+      );
     } finally {
       btn.disabled = false;
     }

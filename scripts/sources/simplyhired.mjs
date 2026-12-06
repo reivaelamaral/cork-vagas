@@ -60,16 +60,12 @@ export const simplyhiredSource = {
             ? `https://www.simplyhired.ie${item.botUrl}`
             : `https://www.simplyhired.ie/job/${encodeURIComponent(key)}`;
 
-          const tags = [
-            ...(Array.isArray(item.jobTypes) ? item.jobTypes : []),
+          const qualifications = [
             ...(Array.isArray(item.requirements) ? item.requirements : []),
             ...(Array.isArray(item.uncategorized) ? item.uncategorized : []),
           ].filter(Boolean);
 
-          const descriptionParts = [item.snippet || ""];
-          if (tags.length > 0) {
-            descriptionParts.push(`Tags: ${tags.join(", ")}`);
-          }
+          const benefits = Array.isArray(item.benefits) ? item.benefits.filter(Boolean) : [];
 
           const postedAt = item.dateOnIndeed
             ? new Date(Number(item.dateOnIndeed)).toISOString()
@@ -91,7 +87,9 @@ export const simplyhiredSource = {
             postedAt,
             salary: item.salaryInfo || "",
             contractType,
-            description: descriptionParts.join(" ").replace(/\s+/g, " ").trim(),
+            description: (item.snippet || "").replace(/\s+/g, " ").trim(),
+            qualifications,
+            benefits,
           });
         }
       } catch {

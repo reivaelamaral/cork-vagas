@@ -5,6 +5,7 @@ import {
   HARD_EXCLUDE_TITLE_REGEX,
   NON_CORK_LOCATIONS,
 } from "./config.mjs";
+import { cleanPlainText } from "./format-text.mjs";
 
 function escapeRegExp(str) {
   return str.replace(/[.*+?^${}()|[\]\\]/g, "\\$&");
@@ -353,7 +354,13 @@ export function classifyJob(rawJob) {
   const title = String(rawJob.title).trim();
   const company = String(rawJob.company || "").trim() || "Empresa não informada";
   const rawLocation = String(rawJob.location || "").trim();
-  const description = String(rawJob.description || "").trim();
+  const description = cleanPlainText(rawJob.description || "");
+  const qualifications = Array.isArray(rawJob.qualifications)
+    ? rawJob.qualifications.map((q) => String(q).trim()).filter(Boolean)
+    : [];
+  const benefits = Array.isArray(rawJob.benefits)
+    ? rawJob.benefits.map((b) => String(b).trim()).filter(Boolean)
+    : [];
   const salary = String(rawJob.salary || "").trim();
   const contractType = String(rawJob.contractType || "").trim();
   const url = sanitizeHttpUrl(rawJob.url);
@@ -370,15 +377,16 @@ export function classifyJob(rawJob) {
   if (!geo) return null;
 
   // Must match at least one of the 5 target CV profiles
-  const cvMatches = scoreCvProfiles(title, description);
+  const combinedTextForScan = [description, qualifications.join(", ")].filter(Boolean).join("\n");
+  const cvMatches = scoreCvProfiles(title, combinedTextForScan);
   if (cvMatches.length === 0) return null;
 
   const primary = cvMatches[0];
   const secondary = cvMatches.length > 1 && cvMatches[1].score >= 2 ? cvMatches[1] : null;
 
-  const schedule = detectSchedule(contractType, title, description);
-  const { alerts, specificRequirements } = detectAlerts(title, description, schedule);
-  const positives = detectPositives(title, description, schedule);
+  const schedule = detectSchedule(contractType, title, combinedTextForScan);
+  const { alerts, specificRequirements } = detectAlerts(title, combinedTextForScan, schedule);
+  const positives = detectPositives(title, combinedTextForScan, schedule);
   const { fitScore, fitTier, fitLabel } = computeFitScore({
     schedule,
     zone: geo.zone,
@@ -409,6 +417,9 @@ export function classifyJob(rawJob) {
     contractType,
     schedule,
     description,
+    qualifications,
+    benefits,
+    isEnriched: Boolean(rawJob.isEnriched),
     url,
     sources,
     postedAt,

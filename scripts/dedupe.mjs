@@ -183,6 +183,13 @@ function mergeTwoJobs(existing, incoming) {
   const mergedSources = mergeSources(existing.sources, incoming.sources);
   const primaryUrl = mergedSources[0]?.url || existing.url || incoming.url;
 
+  const mergedQualifications = [
+    ...new Set([...(existing.qualifications || []), ...(incoming.qualifications || [])]),
+  ];
+  const mergedBenefits = [
+    ...new Set([...(existing.benefits || []), ...(incoming.benefits || [])]),
+  ];
+
   const mergedRaw = {
     source: mergedSources[0]?.name || "Fonte aberta",
     sources: mergedSources,
@@ -201,6 +208,9 @@ function mergeTwoJobs(existing, incoming) {
     salary: bestSalary,
     contractType: bestContract,
     description: bestDescription,
+    qualifications: mergedQualifications,
+    benefits: mergedBenefits,
+    isEnriched: Boolean(existing.isEnriched || incoming.isEnriched),
   };
 
   const reclassified = classifyJob(mergedRaw);

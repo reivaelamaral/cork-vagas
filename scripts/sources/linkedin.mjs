@@ -121,23 +121,6 @@ export const linkedinSource = {
       await new Promise((r) => setTimeout(r, 400));
     }
 
-    if (!rateLimited) {
-      let enriched = 0;
-      for (const job of results) {
-        if (enriched >= 20) break;
-        const detail = await fetchLinkedInDetail(job._jobId);
-        if (detail?.rateLimited) break;
-        if (detail) {
-          job.description = detail.description || "";
-          if (detail.employmentType && !job.contractType) {
-            job.contractType = detail.employmentType;
-          }
-        }
-        enriched++;
-        await new Promise((r) => setTimeout(r, 500));
-      }
-    }
-
     return results;
   },
 };

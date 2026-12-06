@@ -704,8 +704,32 @@ body {
 }
 
 .dialog-description {
-  white-space: pre-line;
+  display: flex;
+  flex-direction: column;
+  gap: 12px;
+  font-size: 14px;
   line-height: 1.6;
+  color: var(--text-muted);
+}
+
+.desc-heading {
+  margin: 4px 0 0;
+  font-size: 14px;
+  font-weight: 700;
+  color: var(--text);
+}
+
+.desc-paragraph {
+  margin: 0;
+  white-space: pre-line;
+}
+
+.desc-list {
+  margin: 0;
+  padding-left: 20px;
+  display: flex;
+  flex-direction: column;
+  gap: 4px;
 }
 
 .dialog-list,

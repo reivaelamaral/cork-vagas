@@ -3,6 +3,7 @@ import path from "node:path";
 import { fileURLToPath } from "node:url";
 import { classifyJob } from "./classify.mjs";
 import { dedupeJobs } from "./dedupe.mjs";
+import { enrichJobs } from "./enrich.mjs";
 import { jobsieSource } from "./sources/jobsie.mjs";
 import { simplyhiredSource } from "./sources/simplyhired.mjs";
 import { talentSource } from "./sources/talent.mjs";
@@ -140,7 +141,7 @@ export async function runCollect() {
   const nowMs = Date.now();
   const cutoffMs = nowMs - MAX_AGE_DAYS * ONE_DAY_MS;
   const freshPostedWindowMs = 36 * 60 * 60 * 1000;
-  const finalJobs = deduped
+  const recentJobs = deduped
     .filter((job) => {
       const postedMs = Date.parse(job.postedAt || "");
       if (!Number.isNaN(postedMs)) {
@@ -162,6 +163,8 @@ export async function runCollect() {
         isNewToday,
       };
     });
+
+  const finalJobs = await enrichJobs(recentJobs);
 
   finalJobs.sort((a, b) => {
     if (b.fitScore !== a.fitScore) return b.fitScore - a.fitScore;

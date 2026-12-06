@@ -2,6 +2,7 @@ import test from "node:test";
 import assert from "node:assert/strict";
 import { classifyJob } from "./classify.mjs";
 import { dedupeJobs } from "./dedupe.mjs";
+import { htmlToStructuredText } from "./format-text.mjs";
 
 test("classifyJob recommends CV 01 for part-time cleaner in Cork City with high fit", () => {
   const job = classifyJob({
@@ -307,4 +308,37 @@ test("classifyJob avoids false positives for Great Place to Work certified emplo
   });
   assert.ok(job);
   assert.ok(!job.alerts.some((a) => a.id === "certificate" || a.id === "certificate-hard"));
+});
+
+test("htmlToStructuredText preserves paragraphs and bullet lists while stripping scripts", () => {
+  const html = `
+    <div>Job description</div>
+    <script>alert('xss')</script>
+    <p><b>Part-Time Kitchen Porter</b></p>
+    <p>Key Responsibilities:</p>
+    <ul>
+      <li>Washing pots and pans</li>
+      <li>Maintaining kitchen hygiene</li>
+    </ul>
+  `;
+  const formatted = htmlToStructuredText(html);
+  assert.ok(!formatted.includes("alert("));
+  assert.ok(!formatted.startsWith("Job description"));
+  assert.ok(formatted.includes("Key Responsibilities:\n\n• Washing pots and pans\n• Maintaining kitchen hygiene"));
+});
+
+test("classifyJob detects alerts from structured qualifications array", () => {
+  const job = classifyJob({
+    source: "SimplyHired.ie",
+    title: "Construction Site Cleaner",
+    company: "MCR",
+    location: "Cork City",
+    url: "https://example.com/jobs/17",
+    description: "Morning cleaning schedule.",
+    qualifications: ["Safepass Card", "Access to vehicle required", "HACCP"],
+  });
+  assert.ok(job);
+  assert.ok(job.alerts.some((a) => a.id === "driving"));
+  assert.ok(job.alerts.some((a) => a.id === "certificate-hard" && a.label.includes("Safe Pass")));
+  assert.ok(job.alerts.some((a) => a.id === "certificate" && a.label.includes("HACCP")));
 });
