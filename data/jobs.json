@@ -886,44 +886,6 @@
     "isNewToday": false
   },
   {
-    "id": "9701db2b3a66",
-    "title": "Equine and SA Veterinary Surgeon + Rent-Free Accommodation + Car",
-    "company": "Veterinary Staff",
-    "rawLocation": "Cork, Ireland",
-    "locationLabel": "Cork",
-    "town": "cork",
-    "zone": "city",
-    "salary": "",
-    "contractType": "",
-    "schedule": "unknown",
-    "description": "Experienced Mixed Veterinary Surgeon – 50% Equine / 50% Small Animal.Cork, Ireland | €55,000–€75,000 + Rent-Free Accommodation + Car.Looking for a genuine mixed role where you can continue working ...",
-    "url": "https://ie.talent.com/view?id=648677096319028301",
-    "sources": [
-      {
-        "name": "Talent.com",
-        "url": "https://ie.talent.com/view?id=648677096319028301"
-      }
-    ],
-    "postedAt": "2026-12-02T12:28:13.000Z",
-    "firstSeenAt": "2026-12-06T17:36:17.213Z",
-    "recommendedCv": {
-      "id": "housekeeper",
-      "cvCode": "CV 03",
-      "label": "Housekeeper (Hotel/Arrumação)",
-      "cvFile": "CV_03_Housekeeper_PT.md",
-      "matchedKeywords": [
-        "accommodation"
-      ]
-    },
-    "secondaryCv": null,
-    "alerts": [],
-    "positives": [],
-    "fitScore": 78,
-    "fitTier": "high",
-    "fitLabel": "Alta chance",
-    "isNewToday": false
-  },
-  {
     "id": "f33edd532b1d",
     "title": "Cleaner",
     "company": "Aramark",
