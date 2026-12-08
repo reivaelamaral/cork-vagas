@@ -1,11 +1,11 @@
 {
-  "updatedAt": "2026-12-07T21:02:14.476Z",
-  "totalJobs": 55,
+  "updatedAt": "2026-12-08T04:35:33.363Z",
+  "totalJobs": 59,
   "newsCount": 13,
-  "newToday": 0,
-  "partTimeOrFlexible": 44,
-  "highChanceCount": 32,
-  "duplicatesRemoved": 11,
+  "newToday": 4,
+  "partTimeOrFlexible": 46,
+  "highChanceCount": 33,
+  "duplicatesRemoved": 20,
   "sources": [
     {
       "id": "jobsie",
@@ -31,17 +31,17 @@
       "requiresKey": false,
       "status": "ok",
       "rawCount": 159,
-      "acceptedCount": 32,
-      "message": "32 vagas de Cork aproveitadas (de 159 lidas)"
+      "acceptedCount": 37,
+      "message": "37 vagas de Cork aproveitadas (de 159 lidas)"
     },
     {
       "id": "linkedin",
       "name": "LinkedIn Jobs (Público)",
       "requiresKey": false,
-      "status": "empty",
-      "rawCount": 0,
-      "acceptedCount": 0,
-      "message": "Nenhuma vaga retornada agora (site pode estar limitando acessos)"
+      "status": "ok",
+      "rawCount": 10,
+      "acceptedCount": 9,
+      "message": "9 vagas de Cork aproveitadas (de 10 lidas)"
     },
     {
       "id": "adzuna",

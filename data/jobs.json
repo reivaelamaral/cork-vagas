@@ -29,16 +29,16 @@
         "url": "https://ie.talent.com/view?id=579726852329834202"
       },
       {
+        "name": "LinkedIn",
+        "url": "https://ie.linkedin.com/jobs/view/accommodation-assistant-at-dalata-hotel-group-4495410343"
+      },
+      {
         "name": "Jobs.ie",
         "url": "https://www.jobs.ie/job/accommodation-assistant/clayton-hotel-silver-springs-job108410522"
       },
       {
         "name": "SimplyHired.ie",
         "url": "https://www.simplyhired.ie/job/Lq9roFd4zC5nEfMZlGZWyVyIVK9ECCc0YtbE3fZ_wXub1OxvkaxQYQ"
-      },
-      {
-        "name": "LinkedIn",
-        "url": "https://ie.linkedin.com/jobs/view/accommodation-assistant-at-dalata-hotel-group-4495410343"
       }
     ],
     "postedAt": "2026-12-02T19:19:34.000Z",
@@ -348,9 +348,9 @@
     "isNewToday": false
   },
   {
-    "id": "ca4798856b7e",
-    "title": "Kitchen Porter",
-    "company": "BaxterStorey IRL",
+    "id": "f5f44476ee19",
+    "title": "kitchen porter",
+    "company": "JobsDoneDeal",
     "rawLocation": "Cork, Ireland",
     "locationLabel": "Cork",
     "town": "cork",
@@ -390,11 +390,11 @@
       "Bike to work scheme"
     ],
     "isEnriched": true,
-    "url": "https://ie.talent.com/view?id=535316365398380253",
+    "url": "https://ie.talent.com/view?id=636468215956970192",
     "sources": [
       {
         "name": "Talent.com",
-        "url": "https://ie.talent.com/view?id=535316365398380253"
+        "url": "https://ie.talent.com/view?id=636468215956970192"
       },
       {
         "name": "SimplyHired.ie",
@@ -443,6 +443,53 @@
     "fitTier": "high",
     "fitLabel": "Alta chance",
     "isNewToday": false
+  },
+  {
+    "id": "e947b1f920ee",
+    "title": "Accommodation Assistant",
+    "company": "Radisson Blu Hotel Cork",
+    "rawLocation": "Little Island, County Cork, Ireland",
+    "locationLabel": "Little Island · Cork City",
+    "town": "little island",
+    "zone": "city",
+    "salary": "",
+    "contractType": "Full-time",
+    "schedule": "flexible",
+    "description": "We are currently looking for a dedicated and detail-oriented individual to work on a full time basis to join our team as an Accommodation Assistant.\n\nFlexible working schedules available.\n\nIn this role, you will play a crucial part in maintaining the cleanliness, organisation, and overall presentation of our hotel rooms and public areas.\n\nThe ideal candidate will have a passion for hospitality and a strong commitment to delivering high standards of cleanliness and service excellence. Please note that you must be available to work weekends.\n\nResponsibilities:\n\n• Clean and tidy guest rooms and public areas in accordance with hotel standards and procedures.\n• Change bed linens, replenish amenities, and ensure all guest supplies are well-stocked.\n• Vacuum carpets, mop floors, and dust surfaces to maintain a pristine environment.\n• Report any maintenance issues or damages to the relevant department for prompt resolution.\n• Adhere to health and safety regulations to ensure a safe and hygienic environment for guests and colleagues.\n• Assist guests with any inquiries or requests in a courteous and professional manner.\n• Collaborate effectively with other team members to ensure efficient workflow and guest satisfaction.\n• Uphold the hotel's reputation for excellence by consistently delivering exceptional service.\n\nRequirements:\n\n• Previous experience in housekeeping or a similar role within the hospitality industry is preferred but not essential.\n• Excellent attention to detail and the ability to work efficiently in a fast-paced environment.\n• Strong communication skills and a friendly, customer-focused attitude.\n• Ability to work independently as well as part of a team.\n• Flexibility to work various shifts, including weekends and holidays.\n• A positive attitude and willingness to go above and beyond to meet guest expectations.\n\nBenefits:\n\n• Competitive salary.\n• Training and development opportunities.\n• Team members discounts on hotel amenities.\n• Flexible working schedules available.\n• Pleasant working environment with a supportive team.\n• Opportunities for career advancement within the company.\n\nIf you are passionate about hospitality and take pride in delivering impeccable service, we invite you to join our team.\n\nApply now to become a valued member of our dedicated iNUA Collection team!",
+    "qualifications": [],
+    "benefits": [],
+    "isEnriched": true,
+    "url": "https://ie.linkedin.com/jobs/view/accommodation-assistant-at-radisson-blu-hotel-cork-4496442867",
+    "sources": [
+      {
+        "name": "LinkedIn",
+        "url": "https://ie.linkedin.com/jobs/view/accommodation-assistant-at-radisson-blu-hotel-cork-4496442867"
+      }
+    ],
+    "postedAt": "2026-12-07T00:00:00.000Z",
+    "firstSeenAt": "2026-12-08T04:35:26.020Z",
+    "recommendedCv": {
+      "id": "housekeeper",
+      "cvCode": "CV 03",
+      "label": "Housekeeper (Hotel/Arrumação)",
+      "cvFile": "CV_03_Housekeeper_PT.md",
+      "matchedKeywords": [
+        "housekeeping",
+        "accommodation assistant",
+        "accommodation assistant"
+      ]
+    },
+    "secondaryCv": null,
+    "alerts": [],
+    "specificRequirements": [],
+    "positives": [
+      "Part-time / Flexível",
+      "Fins de semana / Turnos"
+    ],
+    "fitScore": 93,
+    "fitTier": "high",
+    "fitLabel": "Alta chance",
+    "isNewToday": true
   },
   {
     "id": "c18f267c7832",
@@ -567,12 +614,12 @@
         "url": "https://ie.talent.com/view?id=648819838505651277"
       },
       {
-        "name": "SimplyHired.ie",
-        "url": "https://www.simplyhired.ie/job/YMFlLWgs6TcE2lvgJEWMLseo_Xn75-HFzxtOvcGekvnhzVeLVZua-A"
-      },
-      {
         "name": "LinkedIn",
         "url": "https://ie.linkedin.com/jobs/view/housekeeping-accommodation-associate-at-the-kingsley-4496969643"
+      },
+      {
+        "name": "SimplyHired.ie",
+        "url": "https://www.simplyhired.ie/job/YMFlLWgs6TcE2lvgJEWMLseo_Xn75-HFzxtOvcGekvnhzVeLVZua-A"
       }
     ],
     "postedAt": "2026-12-03T18:39:08.000Z",
@@ -806,7 +853,7 @@
     "id": "860b213461f0",
     "title": "Cleaner",
     "company": "SBFM",
-    "rawLocation": "Cork, County Cork",
+    "rawLocation": "Cork, County Cork, Ireland",
     "locationLabel": "Região de Cork",
     "town": "cork",
     "zone": "county",
@@ -828,8 +875,12 @@
       "Annual leave"
     ],
     "isEnriched": true,
-    "url": "https://www.simplyhired.ie/job/AnkmfxxdPPWzRoEuavLuXyFvcvLpGK73XJ73OafoZm-FUegUPgbiDw",
+    "url": "https://ie.linkedin.com/jobs/view/cleaner-at-sbfm-4495720611",
     "sources": [
+      {
+        "name": "LinkedIn",
+        "url": "https://ie.linkedin.com/jobs/view/cleaner-at-sbfm-4495720611"
+      },
       {
         "name": "SimplyHired.ie",
         "url": "https://www.simplyhired.ie/job/AnkmfxxdPPWzRoEuavLuXyFvcvLpGK73XJ73OafoZm-FUegUPgbiDw"
@@ -1036,6 +1087,53 @@
     "fitTier": "high",
     "fitLabel": "Alta chance",
     "isNewToday": false
+  },
+  {
+    "id": "7ac06df55e2b",
+    "title": "Warehouse Assistant",
+    "company": "Kilkenny Design",
+    "rawLocation": "Cork, County Cork, IE",
+    "locationLabel": "Região de Cork",
+    "town": "cork",
+    "zone": "county",
+    "salary": "",
+    "contractType": "",
+    "schedule": "part-time",
+    "description": "Role: Warehouse Assistants\n\nLocation: Churchfield, Cork City\n\nContract:\n\nTemporary Contract\n\nHours rostered Monday to Friday but will include weekend work during peak periods.\n\nBenefits:\n\nCompetitive Hourly rate\n\n20% Retail discount (a further 10% on sale items)\n\nFull induction and training.\n\nKilkenny Design are currently looking for seasonal warehouse assistants to join the warehouse team in Cork City.\n\nOur warehouse assistants help to ensure that orders are processed efficiently and accurately, they live and breathe our core values and they strive to make sure that every order leaving the warehouse is packed to the highest standard giving each customer the Kilkenny experience. In return we will support you during your time with us.\n\nAbout You\n\nYou will have great attention to detail as you will be checking key details of luxury orders on a day-to-day basis. You will be hard working, quick thinking and have the ability to take initiative. You will be a valuable team player who thrives on getting the job done to a high Kilkenny standard. You will have great timekeeping ability with flexibility to support your colleagues with the end goal in mind. You'll be responsible for:\n\nWebsite\n\nPrinting of online orders.\n\nFulfillment of online orders.\n\nDetails of requests to stores/special orders to be given to customer service.\n\nMaintain the website floor and the allocation of space for stock.\n\nUnpack orders and stock shelves as required.\n\nConsistently deliver customer service in accordance with Kilkenny's Customer service standards.\n\nHousekeeping:\n\nEnsuring that the warehouse is kept clear and accessible at all times.\n\nEnsuring that health and safety regulations are adhered to.\n\nManaging the warehouse space effectively.\n\nAbout Us\n\nKilkenny Design is proud to promote Ireland's unique heritage, culture, and creative talent by offer a carefully curated collection of designers across fashion, homeware, jewellery, kids, beauty, and wellness. Giving our customers the chance to find the perfect gift or something special for themselves and their families along with exceptional customer service is what we do best.\n\nThis role is open to everyone who believes they can support their colleagues and exceed expectations. At Kilkenny our values and behaviours inform what we do and shape our decision making. We hire great people to ensure that the best possible experience is created for our customers and colleagues each day.\n\nPlease note due to the large number of applicants for this role we will only be able to contact the successful candidates. Thank you.\n\nKilkenny is a progressive employer with a Values based culture and a strong emphasis on people development.",
+    "qualifications": [],
+    "benefits": [],
+    "isEnriched": true,
+    "url": "https://ie.talent.com/view?id=540564272506873534",
+    "sources": [
+      {
+        "name": "Talent.com",
+        "url": "https://ie.talent.com/view?id=540564272506873534"
+      }
+    ],
+    "postedAt": "2026-12-07T19:05:44.000Z",
+    "firstSeenAt": "2026-12-08T04:35:25.090Z",
+    "recommendedCv": {
+      "id": "warehouse",
+      "cvCode": "CV 04",
+      "label": "Warehouse / Estoque",
+      "cvFile": "CV_04_Warehouse_Estoque_PT.md",
+      "matchedKeywords": [
+        "warehouse",
+        "stock"
+      ]
+    },
+    "secondaryCv": null,
+    "alerts": [],
+    "specificRequirements": [],
+    "positives": [
+      "Part-time / Flexível",
+      "Fins de semana / Turnos",
+      "Temporária / Evento"
+    ],
+    "fitScore": 85,
+    "fitTier": "high",
+    "fitLabel": "Alta chance",
+    "isNewToday": true
   },
   {
     "id": "75643b25191e",
@@ -1641,73 +1739,6 @@
     "isNewToday": false
   },
   {
-    "id": "04983d8f3f72",
-    "title": "Cleaning operative",
-    "company": "Grosvenor",
-    "rawLocation": "Ballincollig, County Cork",
-    "locationLabel": "Ballincollig · Cork City",
-    "town": "ballincollig",
-    "zone": "city",
-    "salary": "€14.80 an hour",
-    "contractType": "Part-time",
-    "schedule": "part-time",
-    "description": "Location: Ballincollig,Co.Cork\n\nJob Type: Part - time cover position until 10/01/27\n\nHourly Rate: € 14.80 per hour\n\nStart Date: Immediately\n\nDays Required: Monday to Saturday\n\nHours : 1.5 hour /day\n\nGrosvenor Services\n\nIn line with section 8 of the asylum and immigration act 1996, no individual will be employed by Grosvenor Services unless they can provide original documents that prove their nationality and eligibility to work in the UK this applies to all job applicants.\n\nPlease note all successful applicants will have access to their employee portal to view and print their payslips as we follow a \"paperless\" policy within our company.\n\nGrosvenor Services is an Equal Opportunities Employer\n\nGrosvenor Security\n\nIn line with section 8 of the asylum and immigration act 1996, no individual will be employed by Grosvenor Security unless they can provide original documents that prove their nationality and eligibility to work in the UK this applies to all job applicants.\n\nPlease note all successful applicants will have access to their employee portal to view and print their payslips as we follow a \"paperless\" policy within our company.\n\nGrosvenor Security is an Equal Opportunities Employer.\n\nAbout the Role\n\nWe are seeking a reliable Cleaning Operator to join our team in Ballincollig. This is a permanent part time position which is ideal for individuals who take pride in maintaining a clean environment and enjoy working professionally. The role will be available starting immediately.\n\nKey Responsibilities\n\nMaintain cleanliness and hygiene in designated areas of the facility.\n\nPerform cleaning tasks such as dusting, mopping, vacuuming, and sanitizing surfaces.\n\nEnsure all cleaning supplies are stocked and report any shortages to the supervisor.\n\nWork independently while adhering to health and safety standards.\n\nMaintain a professional demeanour while interacting with staff and visitors.\n\nRequirements\n\nPrevious cleaning experience is preferred but not essential.\n\nStrong attention to detail and a commitment to maintaining a clean environment.\n\nAbility to work independently and manage time effectively.\n\nGood communication skills and a proactive approach to teamwork.\n\nWhy Join Us?\n\nCompetitive Pay: Earn €14.80 per hour.\n\nSupportive Team Environment: Join a friendly team that values your contributions and promotes a positive atmosphere.\n\nOpportunity for Growth: Gain experience and develop skills in a role that offers potential for advancement.\n\nIf you're ready to contribute to a clean and welcoming environment , apply now! Join our team and be a part of a workplace that values cleanliness and professionalism. We look forward to welcoming you",
-    "qualifications": [
-      "Communication skills",
-      "Sanitising surfaces",
-      "Mops",
-      "Stocking",
-      "Vacuum cleaners",
-      "Permanent"
-    ],
-    "benefits": [],
-    "isEnriched": true,
-    "url": "https://www.simplyhired.ie/job/C_w0n1ptFrboIJK6fIRp_HoL5GiqTaDfKC50uBTq4CEkpcXH8V3kgQ",
-    "sources": [
-      {
-        "name": "SimplyHired.ie",
-        "url": "https://www.simplyhired.ie/job/C_w0n1ptFrboIJK6fIRp_HoL5GiqTaDfKC50uBTq4CEkpcXH8V3kgQ"
-      },
-      {
-        "name": "LinkedIn",
-        "url": "https://ie.linkedin.com/jobs/view/cleaning-operative-at-grosvenor-services-4497313185"
-      },
-      {
-        "name": "Talent.com",
-        "url": "https://ie.talent.com/view?id=648819828181306445"
-      }
-    ],
-    "postedAt": "2026-12-04T14:21:29.609Z",
-    "firstSeenAt": "2026-12-06T18:10:10.823Z",
-    "recommendedCv": {
-      "id": "cleaner",
-      "cvCode": "CV 01",
-      "label": "Cleaner (Limpeza)",
-      "cvFile": "CV_01_Cleaner_General_Cleaner_PT.md",
-      "matchedKeywords": [
-        "cleaning",
-        "hygiene"
-      ]
-    },
-    "secondaryCv": null,
-    "alerts": [
-      {
-        "id": "experience",
-        "level": "medium",
-        "label": "Pede muita experiência",
-        "detail": "Pede vários anos de experiência ou função de liderança."
-      }
-    ],
-    "specificRequirements": [],
-    "positives": [
-      "Part-time / Flexível"
-    ],
-    "fitScore": 79,
-    "fitTier": "high",
-    "fitLabel": "Alta chance",
-    "isNewToday": false
-  },
-  {
     "id": "312f2baf2335",
     "title": "Temporary Kitchen Assistant",
     "company": "The Floury Apron",
@@ -2105,10 +2136,77 @@
     "isNewToday": false
   },
   {
+    "id": "04983d8f3f72",
+    "title": "Cleaning operative",
+    "company": "Grosvenor Services",
+    "rawLocation": "Midleton, County Cork, Ireland",
+    "locationLabel": "Midleton · Região de Cork",
+    "town": "midleton",
+    "zone": "county",
+    "salary": "€14.80 an hour",
+    "contractType": "Part-time",
+    "schedule": "part-time",
+    "description": "Location: Ballincollig,Co.Cork\n\nJob Type: Part - time cover position until 10/01/27\n\nHourly Rate: € 14.80 per hour\n\nStart Date: Immediately\n\nDays Required: Monday to Saturday\n\nHours : 1.5 hour /day\n\nGrosvenor Services\n\nIn line with section 8 of the asylum and immigration act 1996, no individual will be employed by Grosvenor Services unless they can provide original documents that prove their nationality and eligibility to work in the UK this applies to all job applicants.\n\nPlease note all successful applicants will have access to their employee portal to view and print their payslips as we follow a \"paperless\" policy within our company.\n\nGrosvenor Services is an Equal Opportunities Employer\n\nGrosvenor Security\n\nIn line with section 8 of the asylum and immigration act 1996, no individual will be employed by Grosvenor Security unless they can provide original documents that prove their nationality and eligibility to work in the UK this applies to all job applicants.\n\nPlease note all successful applicants will have access to their employee portal to view and print their payslips as we follow a \"paperless\" policy within our company.\n\nGrosvenor Security is an Equal Opportunities Employer.\n\nAbout the Role\n\nWe are seeking a reliable Cleaning Operator to join our team in Ballincollig. This is a permanent part time position which is ideal for individuals who take pride in maintaining a clean environment and enjoy working professionally. The role will be available starting immediately.\n\nKey Responsibilities\n\nMaintain cleanliness and hygiene in designated areas of the facility.\n\nPerform cleaning tasks such as dusting, mopping, vacuuming, and sanitizing surfaces.\n\nEnsure all cleaning supplies are stocked and report any shortages to the supervisor.\n\nWork independently while adhering to health and safety standards.\n\nMaintain a professional demeanour while interacting with staff and visitors.\n\nRequirements\n\nPrevious cleaning experience is preferred but not essential.\n\nStrong attention to detail and a commitment to maintaining a clean environment.\n\nAbility to work independently and manage time effectively.\n\nGood communication skills and a proactive approach to teamwork.\n\nWhy Join Us?\n\nCompetitive Pay: Earn €14.80 per hour.\n\nSupportive Team Environment: Join a friendly team that values your contributions and promotes a positive atmosphere.\n\nOpportunity for Growth: Gain experience and develop skills in a role that offers potential for advancement.\n\nIf you're ready to contribute to a clean and welcoming environment , apply now! Join our team and be a part of a workplace that values cleanliness and professionalism. We look forward to welcoming you",
+    "qualifications": [
+      "Communication skills",
+      "Sanitising surfaces",
+      "Mops",
+      "Stocking",
+      "Vacuum cleaners",
+      "Permanent"
+    ],
+    "benefits": [],
+    "isEnriched": true,
+    "url": "https://ie.linkedin.com/jobs/view/cleaning-operative-at-grosvenor-services-4497547088",
+    "sources": [
+      {
+        "name": "LinkedIn",
+        "url": "https://ie.linkedin.com/jobs/view/cleaning-operative-at-grosvenor-services-4497547088"
+      },
+      {
+        "name": "SimplyHired.ie",
+        "url": "https://www.simplyhired.ie/job/C_w0n1ptFrboIJK6fIRp_HoL5GiqTaDfKC50uBTq4CEkpcXH8V3kgQ"
+      },
+      {
+        "name": "Talent.com",
+        "url": "https://ie.talent.com/view?id=648819828181306445"
+      }
+    ],
+    "postedAt": "2026-12-04T14:21:29.609Z",
+    "firstSeenAt": "2026-12-06T18:10:10.823Z",
+    "recommendedCv": {
+      "id": "cleaner",
+      "cvCode": "CV 01",
+      "label": "Cleaner (Limpeza)",
+      "cvFile": "CV_01_Cleaner_General_Cleaner_PT.md",
+      "matchedKeywords": [
+        "cleaning",
+        "hygiene"
+      ]
+    },
+    "secondaryCv": null,
+    "alerts": [
+      {
+        "id": "experience",
+        "level": "medium",
+        "label": "Pede muita experiência",
+        "detail": "Pede vários anos de experiência ou função de liderança."
+      }
+    ],
+    "specificRequirements": [],
+    "positives": [
+      "Part-time / Flexível"
+    ],
+    "fitScore": 71,
+    "fitTier": "medium",
+    "fitLabel": "Boa chance",
+    "isNewToday": false
+  },
+  {
     "id": "b063c4481b85",
     "title": "Cleaner",
-    "company": "OCS Group",
-    "rawLocation": "Cork, County Cork",
+    "company": "OCS",
+    "rawLocation": "Cork, County Cork, Ireland",
     "locationLabel": "Região de Cork",
     "town": "cork",
     "zone": "county",
@@ -2130,15 +2228,15 @@
     ],
     "benefits": [],
     "isEnriched": true,
-    "url": "https://www.simplyhired.ie/job/1QGEpUuT9QMZWLMqO-7njhqqMigq6fksIZfuD8Y-NlY5-E-_o_Mh1g",
+    "url": "https://ie.linkedin.com/jobs/view/cleaner-at-ocs-4493637636",
     "sources": [
+      {
+        "name": "LinkedIn",
+        "url": "https://ie.linkedin.com/jobs/view/cleaner-at-ocs-4493637636"
+      },
       {
         "name": "SimplyHired.ie",
         "url": "https://www.simplyhired.ie/job/1QGEpUuT9QMZWLMqO-7njhqqMigq6fksIZfuD8Y-NlY5-E-_o_Mh1g"
-      },
-      {
-        "name": "LinkedIn",
-        "url": "https://ie.linkedin.com/jobs/view/cleaner-at-ocs-4491777685"
       }
     ],
     "postedAt": "2026-12-02T00:00:00.000Z",
@@ -2172,6 +2270,99 @@
     "fitTier": "medium",
     "fitLabel": "Boa chance",
     "isNewToday": false
+  },
+  {
+    "id": "4c1429dd61f4",
+    "title": "Catering Assistant",
+    "company": "BaxterStorey IRL",
+    "rawLocation": "Carrigtohill, Co Cork, Ireland",
+    "locationLabel": "Região de Cork",
+    "town": "cork",
+    "zone": "county",
+    "salary": "",
+    "contractType": "",
+    "schedule": "unknown",
+    "description": "• Service – serve food and beverages to guests in a friendly and professional manner. Ensure that guests’ needs and requests are efficiently and effectively addressed\n• Customer Service - provide excellent service by being attentive to guests’ needs at every point on their customer journey. Answering questions and addressing any concerns or issues in a friendly manner\n• Teamwork - collaborate with all colleagues to ensure the smooth flow of operations and support and contribute to creating an inclusive and safe working environment\n• Adherence to Regulations - comply with health and safety regulations, as well as any specific food service or catering guidelines established on location\n• Cleanliness - maintain cleanliness and hygiene standards in the kitchen and dining areas\n\nQualifications\n\n• Have a contagious passion for food and/or customer service\n• You draw satisfaction from working within a collaborative and inclusive team environment\n• Ability to adapt to challenges and opportunities with a solution-oriented perspective\n• Previous experience in a similar role, especially in the food service industry, is often a plus\n• Some knowledge of food safety and sanitation practices\n• Works according to the BaxterStorey core values\n\nAdditional Information\n\nFor almost 20 years, for every client, in every location (whether that’s an office, stadium, cathedral or university), we have created beautiful spaces, exciting menus and friendly teams, so that each and every customer can have the hospitality experience they deserve.\n\nWe need the brightest and the best to join us to make this all possible. We will support you to create your hospitality legacy and build a career that you are proud of.\n\nOur drive and belief in our people, means that we always strive to supercharge our team’s careers. ‘Better’ is a daily habit that sits deep within our DNA, meaning learning will be front and centre of your experience working with us.\n\nJoin us, and be part of the food revolution!\n\nBaxterStorey Values:\n\nALWAYS VISIONARY\n\nWe strive for better, we never settle, never compromise, never follow. We lead the way, blazing our own trail.\n\nWHOLEHEARTEDLY POSITIVE\n\nWe are up-beat, motivating and inspiring. Our love for what we do radiates through our food, and is amplified by our people.\n\nCREATIVELY COLLABORATIVE\n\nWe embrace our differences to push creativity and we work together to be better.\n\nFOREVER CONSCIOUS\n\nWe work together as a team to lead by example, protecting the planet and supporting local communities.\n\nInterested? Even if you don’t meet all requirements, we’d like to hear from you. If you are motivated and hungry to learn, we can work together to develop your potential.\n\nWe are proud to be an inclusive employer and welcome applications from candidates of all backgrounds. We celebrate individuality and are committed to creating an inclusive environment for all employees. We encourage applications from people of all ages, abilities, gender identities, sexual orientations, races, religions, and socio-economic backgrounds.\n\nBaxterStorey is committed to encouraging equity, diversity, and inclusion (ED&I) among our workforce and aim for our workforce to be truly representative of all sections of society, and for each employee to feel respected and able to give their best. To support our commitment to this we have set ourselves an ambition to ‘set the standard and to be recognised for having the most inclusive culture in hospitality’.\n\nJoin us and bring your unique perspective to our team.",
+    "qualifications": [],
+    "benefits": [],
+    "isEnriched": true,
+    "url": "https://ie.talent.com/view?id=592539852818424182",
+    "sources": [
+      {
+        "name": "Talent.com",
+        "url": "https://ie.talent.com/view?id=592539852818424182"
+      }
+    ],
+    "postedAt": "2026-12-08T02:58:07.000Z",
+    "firstSeenAt": "2026-12-08T04:35:25.092Z",
+    "recommendedCv": {
+      "id": "kitchen-porter",
+      "cvCode": "CV 02",
+      "label": "Kitchen Porter (Cozinha/Pratos)",
+      "cvFile": "CV_02_Kitchen_Porter_PT.md",
+      "matchedKeywords": [
+        "catering assistant"
+      ]
+    },
+    "secondaryCv": null,
+    "alerts": [],
+    "specificRequirements": [],
+    "positives": [],
+    "fitScore": 70,
+    "fitTier": "medium",
+    "fitLabel": "Boa chance",
+    "isNewToday": true
+  },
+  {
+    "id": "630b56303a2f",
+    "title": "Kitchen Porter",
+    "company": "Carrigaline Court Hotel",
+    "rawLocation": "Carrigaline, County Cork, IE",
+    "locationLabel": "Carrigaline · Região de Cork",
+    "town": "carrigaline",
+    "zone": "county",
+    "salary": "",
+    "contractType": "",
+    "schedule": "unknown",
+    "description": "Monday to Friday, from 8.00-4.00pm\n\nTo operate the dishwasher & surrounding areas\n\nTo ensure the coldrooms are clean & sanitised including shelves, door handles, rubber seals, floors & walls\n\nTo ensure all fridges & freezers are cleaned and sanitised including grill around fans\n\nTo ensure ovens are sprayed & cleaned and that the grills are washed through the dishwasher\n\nTo clean vents weekly\n\nTo ensure the floor in the kitchen are thoroughly cleaned to avoid any slip and to use hazard signs\n\nTo clean insectocutors weekly\n\nTo pull out all free standing units and clean underneath weekly",
+    "qualifications": [],
+    "benefits": [],
+    "isEnriched": true,
+    "url": "https://ie.talent.com/view?id=538910629331742284",
+    "sources": [
+      {
+        "name": "Talent.com",
+        "url": "https://ie.talent.com/view?id=538910629331742284"
+      },
+      {
+        "name": "LinkedIn",
+        "url": "https://ie.linkedin.com/jobs/view/kitchen-porter-at-carrigaline-court-hotel-leisure-centre-4498652340"
+      }
+    ],
+    "postedAt": "2026-12-07T19:05:44.000Z",
+    "firstSeenAt": "2026-12-08T04:35:25.085Z",
+    "recommendedCv": {
+      "id": "kitchen-porter",
+      "cvCode": "CV 02",
+      "label": "Kitchen Porter (Cozinha/Pratos)",
+      "cvFile": "CV_02_Kitchen_Porter_PT.md",
+      "matchedKeywords": [
+        "kitchen porter",
+        "dishwasher"
+      ]
+    },
+    "secondaryCv": {
+      "id": "housekeeper",
+      "cvCode": "CV 03",
+      "label": "Housekeeper (Hotel/Arrumação)"
+    },
+    "alerts": [],
+    "specificRequirements": [],
+    "positives": [],
+    "fitScore": 70,
+    "fitTier": "medium",
+    "fitLabel": "Boa chance",
+    "isNewToday": true
   },
   {
     "id": "8158fc98809b",
@@ -2428,53 +2619,54 @@
     "isNewToday": false
   },
   {
-    "id": "85a8805c48a2",
-    "title": "Cleaner",
-    "company": "St. Joseph's Foundation",
-    "rawLocation": "Mallow, County Cork, Ireland",
-    "locationLabel": "Mallow · Região de Cork",
-    "town": "mallow",
-    "zone": "county",
+    "id": "e94e80fd51df",
+    "title": "Temporary Reception Cover - December Opportunities",
+    "company": "Morgan McKinley",
+    "rawLocation": "Cork, Munster, Republic of Ireland",
+    "locationLabel": "Cork",
+    "town": "cork",
+    "zone": "city",
     "salary": "",
-    "contractType": "Part-time",
-    "schedule": "part-time",
-    "description": "St. Joseph's Foundation is a voluntary organisation providing comprehensive services for people with intellectual disabilities. Founded in 1968 the Foundation has grown through continuously responding to the needs of people with intellectual disabilities and their families. The Foundation presently provides early intervention, pre-school, school, adult day services, residential, respite care, elder care and home support in the North Cork and South West Limerick region. We have day services in Charleville and Liskennett with residential services in Co Limerick: Ballylanders, Croom, Ballyagran, Bruree, Kilmallock, Dromcollogher and in Co Cork: Charleville, Dromina, Newtownshandrum, Buttevant and Newmarket.\n\nPart-time- 10 hours per week\n\n2 x 5 hour days - Tuesday & Thursday (subject to change)\n\nBased in Blackwater House Mallow\n\nThe ideal candidate will have:\n\n• Previous experience of 2 or more years in a similar role is desirable\n\nDuties and Responsibilities:\n\nGeneral cleaning duties - cleaning and sanitising bathrooms, corridors, and all touch points\n\nEnsuring all areas are kept clean when needed\n\nEnsure equipment is kept clean and in good working order\n\nHave strong attention to detail\n\nCollect and remove rubbish and waste material to authorised disposal points\n\nTake responsibility for the safe use of all cleaning materials and equipment used in the course of your duties\n\nReport defects, deficiencies or health and safety related issues to the supervisor with minimum delay\n\nUndertake job related training as and when required\n\nBe able to work as part of a cleaning team\n\nShow commitment to excellence, assume responsibility,\n\nAct responsibly to the natural environment and society,\n\nPromote Health and Safety\n\nUnderstand safe working practices and health and safety legislation\n\nThe above Job Specification is not intended to be a comprehensive list of all duties involved and consequently, the post holder may be required to perform other duties as appropriate to the post which may be assigned to him/her from time to time and to contribute to the development of the post while in office.",
+    "contractType": "",
+    "schedule": "flexible",
+    "description": "Temporary Reception Cover - December Opportunities Pay: €15 per hour + Flexible / Ad-hoc Shifts | Short-Notice Opportunities We are currently looking for reliable, professional and flexible individuals to support our clients with temporary day-to-day reception cover throughout December. These opportunities are ideal for candidates who are immediately available, have no notice period to work, and are happy to take on ad-hoc shifts, sometimes at short notice. Key Responsibilities: Providing front-of-house reception and general administrative support. Welcoming and greeting visitors in a professional and friendly manner. Answering and directing incoming calls and enquiries. Managing meeting room bookings and visitor arrivals. Handling incoming post, deliveries and general office administration. Supporting the smooth day-to-day running of the reception and office. Maintaining a professional and welcoming reception environment. What We're Looking For: Previous experience working in a corporate office environment, ideally within reception, front-of-house or administration. Excellent communication and customer service skills. A professional, approachable and confident manner. Reliable, organised and able to adapt quickly to different working environments. Flexible availability and the ability to accept shifts at short notice. Must be immediately available with no existing notice period. Own transport would be highly advantageous, particularly for opportunities requiring travel to different client locations. If you have previous corporate reception or administration experience, are immediately available and enjoy working in a professional office environment, we'd love to hear from you! Apply now to register your interest in our December temporary reception opportunities.\n\nTLNT1_IJ",
     "qualifications": [],
     "benefits": [],
     "isEnriched": true,
-    "url": "https://ie.linkedin.com/jobs/view/cleaner-at-st-joseph-s-foundation-4494390467",
+    "url": "https://ie.talent.com/view?id=648699346513368763",
     "sources": [
       {
-        "name": "LinkedIn",
-        "url": "https://ie.linkedin.com/jobs/view/cleaner-at-st-joseph-s-foundation-4494390467"
+        "name": "Talent.com",
+        "url": "https://ie.talent.com/view?id=648699346513368763"
       }
     ],
-    "postedAt": "2026-11-24T00:00:00.000Z",
-    "firstSeenAt": "2026-12-06T18:10:39.274Z",
+    "postedAt": "2026-12-02T19:19:34.000Z",
+    "firstSeenAt": "2026-12-08T04:35:25.098Z",
     "recommendedCv": {
-      "id": "cleaner",
-      "cvCode": "CV 01",
-      "label": "Cleaner (Limpeza)",
-      "cvFile": "CV_01_Cleaner_General_Cleaner_PT.md",
+      "id": "events-temp",
+      "cvCode": "Geral / Eventos",
+      "label": "Eventos e Temporárias",
+      "cvFile": "CV_TODAS_AS_VAGAS_PT.md",
       "matchedKeywords": [
-        "cleaner",
-        "cleaning"
+        "temporary"
       ]
     },
     "secondaryCv": null,
     "alerts": [
       {
-        "id": "experience",
-        "level": "medium",
-        "label": "Pede muita experiência",
-        "detail": "Pede vários anos de experiência ou função de liderança."
+        "id": "driving",
+        "level": "high",
+        "label": "Exige carro / CNH",
+        "detail": "A vaga cita carteira de motorista ou carro próprio."
       }
     ],
     "specificRequirements": [],
     "positives": [
-      "Part-time / Flexível"
+      "Part-time / Flexível",
+      "Fins de semana / Turnos",
+      "Temporária / Evento"
     ],
-    "fitScore": 67,
+    "fitScore": 65,
     "fitTier": "medium",
     "fitLabel": "Boa chance",
     "isNewToday": false
@@ -2652,7 +2844,7 @@
     "id": "b9644a224aa5",
     "title": "Cleaning Operative",
     "company": "Mitie",
-    "rawLocation": "Kinsale, County Cork",
+    "rawLocation": "Kinsale, Ireland",
     "locationLabel": "Kinsale · Região de Cork",
     "town": "kinsale",
     "zone": "county",
@@ -2676,8 +2868,12 @@
       "Tax Saver Scheme"
     ],
     "isEnriched": true,
-    "url": "https://www.simplyhired.ie/job/uR_w_AG8RJaY8dmpfXYzvtxf_6SWwEeKmIrjw9Ow_OHWFBgXBRZ4-g",
+    "url": "https://ie.linkedin.com/jobs/view/cleaning-operative-at-mitie-4497529923",
     "sources": [
+      {
+        "name": "LinkedIn",
+        "url": "https://ie.linkedin.com/jobs/view/cleaning-operative-at-mitie-4497529923"
+      },
       {
         "name": "SimplyHired.ie",
         "url": "https://www.simplyhired.ie/job/uR_w_AG8RJaY8dmpfXYzvtxf_6SWwEeKmIrjw9Ow_OHWFBgXBRZ4-g"
