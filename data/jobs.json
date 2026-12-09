@@ -1763,7 +1763,7 @@
     "id": "dc6a1aa7d972",
     "title": "Sales Assistant with warehouse duties 24h/week - Blackpool, Cork",
     "company": "JYSK",
-    "rawLocation": "Cork, Ireland",
+    "rawLocation": "Cork, IE",
     "locationLabel": "Blackpool · Cork City",
     "town": "blackpool",
     "zone": "city",
@@ -1791,11 +1791,11 @@
       "Company pension"
     ],
     "isEnriched": true,
-    "url": "https://ie.talent.com/view?id=648751043580333133",
+    "url": "https://ie.talent.com/view?id=648648607575441651",
     "sources": [
       {
         "name": "Talent.com",
-        "url": "https://ie.talent.com/view?id=648751043580333133"
+        "url": "https://ie.talent.com/view?id=648648607575441651"
       },
       {
         "name": "SimplyHired.ie",
@@ -2222,6 +2222,50 @@
     "fitTier": "medium",
     "fitLabel": "Boa chance",
     "isNewToday": false
+  },
+  {
+    "id": "839cbb056dab",
+    "title": "Night Cleaner",
+    "company": "Carrigaline Court Hotel",
+    "rawLocation": "Carrigaline, County Cork, IE",
+    "locationLabel": "Carrigaline · Região de Cork",
+    "town": "carrigaline",
+    "zone": "county",
+    "salary": "",
+    "contractType": "",
+    "schedule": "unknown",
+    "description": "Hours of work are 11.00pm - 7.30am\n\n5 nights per week\n\nHoliday cover might also be required on additional nights\n\nResponsible for cleaning of bar & public areas\n\nHovering / dusting / mopping / polishing\n\nStrong attention to detail required\n\nAbility to work independently\n\nUse own initiative\n\nHotel experience an advantage",
+    "qualifications": [],
+    "benefits": [],
+    "isEnriched": true,
+    "url": "https://ie.talent.com/view?id=537300462115171995",
+    "sources": [
+      {
+        "name": "Talent.com",
+        "url": "https://ie.talent.com/view?id=537300462115171995"
+      }
+    ],
+    "postedAt": "2026-12-08T19:11:58.000Z",
+    "firstSeenAt": "2026-12-09T01:22:28.791Z",
+    "recommendedCv": {
+      "id": "cleaner",
+      "cvCode": "CV 01",
+      "label": "Cleaner (Limpeza)",
+      "cvFile": "CV_01_Cleaner_General_Cleaner_PT.md",
+      "matchedKeywords": [
+        "cleaner",
+        "cleaning",
+        "night cleaner"
+      ]
+    },
+    "secondaryCv": null,
+    "alerts": [],
+    "specificRequirements": [],
+    "positives": [],
+    "fitScore": 70,
+    "fitTier": "medium",
+    "fitLabel": "Boa chance",
+    "isNewToday": true
   },
   {
     "id": "4c1429dd61f4",
