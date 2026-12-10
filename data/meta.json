@@ -1,11 +1,11 @@
 {
-  "updatedAt": "2026-12-09T22:42:04.580Z",
+  "updatedAt": "2026-12-10T05:51:21.805Z",
   "totalJobs": 55,
-  "newsCount": 13,
-  "newToday": 5,
+  "newsCount": 12,
+  "newToday": 4,
   "partTimeOrFlexible": 42,
-  "highChanceCount": 30,
-  "duplicatesRemoved": 32,
+  "highChanceCount": 31,
+  "duplicatesRemoved": 24,
   "sources": [
     {
       "id": "jobsie",
@@ -30,18 +30,18 @@
       "name": "Talent.com Ireland",
       "requiresKey": false,
       "status": "ok",
-      "rawCount": 162,
-      "acceptedCount": 38,
-      "message": "38 vagas de Cork aproveitadas (de 162 lidas)"
+      "rawCount": 183,
+      "acceptedCount": 34,
+      "message": "34 vagas de Cork aproveitadas (de 183 lidas)"
     },
     {
       "id": "linkedin",
       "name": "LinkedIn Jobs (Público)",
       "requiresKey": false,
-      "status": "ok",
-      "rawCount": 12,
-      "acceptedCount": 8,
-      "message": "8 vagas de Cork aproveitadas (de 12 lidas)"
+      "status": "empty",
+      "rawCount": 0,
+      "acceptedCount": 0,
+      "message": "Nenhuma vaga retornada agora (site pode estar limitando acessos)"
     },
     {
       "id": "adzuna",

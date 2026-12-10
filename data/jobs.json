@@ -43,7 +43,7 @@
     "fitScore": 99,
     "fitTier": "high",
     "fitLabel": "Alta chance",
-    "isNewToday": true
+    "isNewToday": false
   },
   {
     "id": "5f6cca34b4ab",
@@ -216,9 +216,9 @@
     "isNewToday": false
   },
   {
-    "id": "f5f44476ee19",
-    "title": "kitchen porter",
-    "company": "JobsDoneDeal",
+    "id": "ca4798856b7e",
+    "title": "Kitchen Porter",
+    "company": "BaxterStorey IRL",
     "rawLocation": "Cork, Ireland",
     "locationLabel": "Cork",
     "town": "cork",
@@ -258,11 +258,11 @@
       "Bike to work scheme"
     ],
     "isEnriched": true,
-    "url": "https://ie.talent.com/view?id=636468215956970192",
+    "url": "https://ie.talent.com/view?id=535316365398380253",
     "sources": [
       {
         "name": "Talent.com",
-        "url": "https://ie.talent.com/view?id=636468215956970192"
+        "url": "https://ie.talent.com/view?id=535316365398380253"
       },
       {
         "name": "SimplyHired.ie",
@@ -1580,6 +1580,48 @@
     "isNewToday": false
   },
   {
+    "id": "04498317637f",
+    "title": "Dispatch Operative",
+    "company": "Morgan McKinley",
+    "rawLocation": "Cork, Munster, Republic of Ireland",
+    "locationLabel": "Cork",
+    "town": "cork",
+    "zone": "city",
+    "salary": "",
+    "contractType": "",
+    "schedule": "unknown",
+    "description": "Applications are invited for the position of Dispatch Clerk, Roadstone Ltd to be based in Classis, Ovens, Co. Cork. The person appointed will report to the Location Manager, Classis, and may be also be required to cover Dispatch and Clerical duties in the greater Southern area. Key areas of responsibility: Scheduling of deliveries, optimising of transport and processing of dockets. Daily Cash reconciliations. Ensure the smooth operation of the Dispatch office. Reporting of Complaints and Safety issues to the Location Manager. Entering clocked hours onto Zellis. Management of the Dispatch reports for SOX compliance. Issuing Purchase Orders and liaising with suppliers and Contractors. Filing of delivery dockets and timesheets relevant to PO's issued. Manage and operate the office in accordance with policies and procedures. Process all orders in an efficient and a timely manner. Other duties as requested by the Location Manager. The following knowledge, skills, competencies are required for this role: Team player with an ability to work on own initiative. Strong organisational and administrative skills. Excellent communication and inter-personal skills. Detail orientated with an ability to operate to strict timelines/deadlines. Good IT skills (Microsoft Office). Knowledge of Zellis, Oracle and Command Alkon systems would be an advantage. Knowledge of Roadstone building materials would be an advantage. Skills: Microsoft Office Communication Transport\n\nTLNT1_IJ",
+    "qualifications": [],
+    "benefits": [],
+    "isEnriched": true,
+    "url": "https://ie.talent.com/view?id=582021299290113185",
+    "sources": [
+      {
+        "name": "Talent.com",
+        "url": "https://ie.talent.com/view?id=582021299290113185"
+      }
+    ],
+    "postedAt": "2026-12-08T19:22:55.000Z",
+    "firstSeenAt": "2026-12-10T05:51:16.471Z",
+    "recommendedCv": {
+      "id": "warehouse",
+      "cvCode": "CV 04",
+      "label": "Warehouse / Estoque",
+      "cvFile": "CV_04_Warehouse_Estoque_PT.md",
+      "matchedKeywords": [
+        "dispatch"
+      ]
+    },
+    "secondaryCv": null,
+    "alerts": [],
+    "specificRequirements": [],
+    "positives": [],
+    "fitScore": 78,
+    "fitTier": "high",
+    "fitLabel": "Alta chance",
+    "isNewToday": true
+  },
+  {
     "id": "312f2baf2335",
     "title": "Temporary Kitchen Assistant",
     "company": "The Floury Apron",
@@ -2572,58 +2614,6 @@
     "isNewToday": true
   },
   {
-    "id": "ecb7bbbd1317",
-    "title": "Cleaner",
-    "company": "PizzaExpress",
-    "rawLocation": "Cork, County Cork, Ireland",
-    "locationLabel": "Região de Cork",
-    "town": "cork",
-    "zone": "county",
-    "salary": "",
-    "contractType": "Full-time",
-    "schedule": "full-time",
-    "description": "Where those who love pizza can be their true self.\n\nBenefits:\n\n• Free Food on shift\n• Plus tips - You'll receive tips/Tronc*\n• 50% off food and drink when you’re not working\n• Wellbeing Support for you and your family\n• Referral Bonus of €450 for referring pizza chefs and €1150 for referring managers\n• Pension & Life Assurance\n• Pay Rate is €12.80 per hour for under 20s and €13.50 for age 20 and over\n• Learning and Development Opportunities to invest in you\n\nYou’ll be the heart of our team, making sure that everything in our Pizzeria is spotless and restocked. You’ll create the perfect atmosphere in which our customers can have enlivening experiences and enjoy our famous pizza. Just be yourself and we will bring the best out of you.\n\nNo Experience Required.\n\nWhat you’ll be doing:\n\nRun the pot wash, clean crockery and glassware and restock\n\nClean floors and bathrooms\n\nWorking in a dynamic and energetic environment\n\nWho we are:\n\nWhere those who love pizza can be their true self.   We’ve been around since 1965, bringing pizza to the UK and have since grown to a multichannel, international brand.  Our people are at the heart of our success and everything we do; we believe you should always be able to express yourself.\n\nHere you can be yourself.\n\nInclusivity and respect are at the heart of our business and are valued by our teams, customers, and suppliers. PizzaExpress and Milano is a place where everyone is welcome, and everyone belongs.  That’s why we assess each application on the aptitude to do the job and nothing else.\n\nIf you are invited to an interview, please let your interviewer know at the time of booking if you require any reasonable adjustments to be made for you.\n\n• Tronc, or card gratuities, is a fair way to pay gratuities to our teams.  All Tronc goes to you, shared between our waiting and non-waiting teams.  You’ll get this at the end of each pay period, along with your normal pay and it’s one of the best perks about working in hospitality.",
-    "qualifications": [],
-    "benefits": [],
-    "isEnriched": true,
-    "url": "https://ie.linkedin.com/jobs/view/cleaner-at-pizzaexpress-4495280521",
-    "sources": [
-      {
-        "name": "LinkedIn",
-        "url": "https://ie.linkedin.com/jobs/view/cleaner-at-pizzaexpress-4495280521"
-      }
-    ],
-    "postedAt": "2026-11-26T00:00:00.000Z",
-    "firstSeenAt": "2026-12-06T18:10:39.274Z",
-    "recommendedCv": {
-      "id": "cleaner",
-      "cvCode": "CV 01",
-      "label": "Cleaner (Limpeza)",
-      "cvFile": "CV_01_Cleaner_General_Cleaner_PT.md",
-      "matchedKeywords": [
-        "cleaner"
-      ]
-    },
-    "secondaryCv": null,
-    "alerts": [
-      {
-        "id": "full-time-only",
-        "level": "medium",
-        "label": "Aparece como Full-time",
-        "detail": "Verifique se aceitam estudante ou se o horário bate com o seu."
-      }
-    ],
-    "specificRequirements": [],
-    "positives": [
-      "Treinamento incluso",
-      "Fins de semana / Turnos"
-    ],
-    "fitScore": 63,
-    "fitTier": "medium",
-    "fitLabel": "Boa chance",
-    "isNewToday": false
-  },
-  {
     "id": "9d2f252beeb1",
     "title": "Cleaning Operative",
     "company": "MITIE Facilities Management",
@@ -3358,7 +3348,7 @@
   },
   {
     "id": "bf56d40a833b",
-    "title": "Warehouse Operative",
+    "title": "Warehouse Operative - Cork",
     "company": "DHL Global Forwarding (Ireland) Limited",
     "rawLocation": "Cork, Munster, Ireland",
     "locationLabel": "Cork",
@@ -3504,7 +3494,7 @@
     "fitScore": 19,
     "fitTier": "low",
     "fitLabel": "Ver requisitos",
-    "isNewToday": true
+    "isNewToday": false
   },
   {
     "id": "b3bf8a9ed89c",
