@@ -216,9 +216,9 @@
     "isNewToday": false
   },
   {
-    "id": "ca4798856b7e",
-    "title": "Kitchen Porter",
-    "company": "BaxterStorey IRL",
+    "id": "f5f44476ee19",
+    "title": "kitchen porter",
+    "company": "JobsDoneDeal",
     "rawLocation": "Cork, Ireland",
     "locationLabel": "Cork",
     "town": "cork",
@@ -258,11 +258,11 @@
       "Bike to work scheme"
     ],
     "isEnriched": true,
-    "url": "https://ie.talent.com/view?id=535316365398380253",
+    "url": "https://ie.talent.com/view?id=636468215956970192",
     "sources": [
       {
         "name": "Talent.com",
-        "url": "https://ie.talent.com/view?id=535316365398380253"
+        "url": "https://ie.talent.com/view?id=636468215956970192"
       },
       {
         "name": "SimplyHired.ie",
@@ -1619,7 +1619,7 @@
     "fitScore": 78,
     "fitTier": "high",
     "fitLabel": "Alta chance",
-    "isNewToday": true
+    "isNewToday": false
   },
   {
     "id": "312f2baf2335",
@@ -1694,7 +1694,7 @@
     "id": "dc6a1aa7d972",
     "title": "Sales Assistant with warehouse duties 24h/week - Blackpool, Cork",
     "company": "JYSK",
-    "rawLocation": "Cork, Ireland",
+    "rawLocation": "Cork, IE",
     "locationLabel": "Blackpool · Cork City",
     "town": "blackpool",
     "zone": "city",
@@ -1722,11 +1722,11 @@
       "Company pension"
     ],
     "isEnriched": true,
-    "url": "https://ie.talent.com/view?id=648751043580333133",
+    "url": "https://ie.talent.com/view?id=648648607575441651",
     "sources": [
       {
         "name": "Talent.com",
-        "url": "https://ie.talent.com/view?id=648751043580333133"
+        "url": "https://ie.talent.com/view?id=648648607575441651"
       },
       {
         "name": "SimplyHired.ie",
@@ -2200,7 +2200,7 @@
     "fitScore": 70,
     "fitTier": "medium",
     "fitLabel": "Boa chance",
-    "isNewToday": true
+    "isNewToday": false
   },
   {
     "id": "4c1429dd61f4",
@@ -2376,73 +2376,6 @@
     "isNewToday": false
   },
   {
-    "id": "d2d32bd13fd3",
-    "title": "Cleaner",
-    "company": "Pizza Express",
-    "rawLocation": "Cork, County Cork",
-    "locationLabel": "Região de Cork",
-    "town": "cork",
-    "zone": "county",
-    "salary": "€12.80–€14.83 an hour",
-    "contractType": "Permanent, Full-time",
-    "schedule": "full-time",
-    "description": "Where those who love pizza can be their true self.\n\nBenefits:\n\n• Free Food on shift\n• Plus tips - You'll receive tips/Tronc*\n• 50% off food and drink when you’re not working\n• Wellbeing Support for you and your family\n• Referral Bonus of €450 for referring pizza chefs and €1150 for referring managers\n• Pension & Life Assurance\n• Pay Rate is €12.80 per hour for under 20s and €13.50 for age 20 and over\n• Learning and Development Opportunities to invest in you\n\nYou’ll be the heart of our team, making sure that everything in our Pizzeria is spotless and restocked. You’ll create the perfect atmosphere in which our customers can have enlivening experiences and enjoy our famous pizza. Just be yourself and we will bring the best out of you.\n\nNo experience required.\n\nWhat you’ll be doing:\n\nRun the pot wash, clean crockery and glassware and restock\n\nClean floors and bathrooms\n\nWorking in a dynamic and energetic environment\n\nWho we are:\n\nWhere those who love pizza can be their true self. We’ve been around since 1965, bringing pizza to the UK and have since grown to a multichannel, international brand. Our people are at the heart of our success and everything we do; we believe you should always be able to express yourself.\n\nHere you can be yourself.\n\nInclusivity and respect are at the heart of our business and are valued by our teams, customers, and suppliers. PizzaExpress and Milano is a place where everyone is welcome, and everyone belongs. That’s why we assess each application on the aptitude to do the job and nothing else.\n\nIf you are invited to an interview, please let your interviewer know at the time of booking if you require any reasonable adjustments to be made for you.\n\n• Tronc, or card gratuities, is a fair way to pay gratuities to our teams. All Tronc goes to you, shared between our waiting and non-waiting teams. You’ll get this at the end of each pay period, along with your normal pay and it’s one of the best perks about working in hospitality.",
-    "qualifications": [
-      "No experience needed",
-      "Permanent",
-      "Floor cleaning",
-      "Kitchen pot-washing",
-      "Food allowance",
-      "Tips",
-      "Stocking",
-      "Italian restaurant",
-      "Dishwasher",
-      "Bathroom cleaning"
-    ],
-    "benefits": [
-      "Referral programme",
-      "Food allowance"
-    ],
-    "isEnriched": true,
-    "url": "https://www.simplyhired.ie/job/jiSMPD0dwj3rjVt8TkmORriLuqVl411khuO15sXh9hg5McN-FChBAw",
-    "sources": [
-      {
-        "name": "SimplyHired.ie",
-        "url": "https://www.simplyhired.ie/job/jiSMPD0dwj3rjVt8TkmORriLuqVl411khuO15sXh9hg5McN-FChBAw"
-      }
-    ],
-    "postedAt": "2026-11-26T08:45:06.278Z",
-    "firstSeenAt": "2026-12-06T18:10:10.830Z",
-    "recommendedCv": {
-      "id": "cleaner",
-      "cvCode": "CV 01",
-      "label": "Cleaner (Limpeza)",
-      "cvFile": "CV_01_Cleaner_General_Cleaner_PT.md",
-      "matchedKeywords": [
-        "cleaner",
-        "cleaning"
-      ]
-    },
-    "secondaryCv": null,
-    "alerts": [
-      {
-        "id": "full-time-only",
-        "level": "medium",
-        "label": "Aparece como Full-time",
-        "detail": "Verifique se aceitam estudante ou se o horário bate com o seu."
-      }
-    ],
-    "specificRequirements": [],
-    "positives": [
-      "Treinamento incluso",
-      "Fins de semana / Turnos"
-    ],
-    "fitScore": 67,
-    "fitTier": "medium",
-    "fitLabel": "Boa chance",
-    "isNewToday": false
-  },
-  {
     "id": "e94e80fd51df",
     "title": "Temporary Reception Cover - December Opportunities",
     "company": "Morgan McKinley",
@@ -2609,6 +2542,60 @@
       "Fins de semana / Turnos"
     ],
     "fitScore": 64,
+    "fitTier": "medium",
+    "fitLabel": "Boa chance",
+    "isNewToday": true
+  },
+  {
+    "id": "27addacd2387",
+    "title": "Cleaner",
+    "company": "MITIE Facilities Management",
+    "rawLocation": "Mallow, Cork",
+    "locationLabel": "Mallow · Região de Cork",
+    "town": "mallow",
+    "zone": "county",
+    "salary": "€14.80 per hour",
+    "contractType": "PART_TIME",
+    "schedule": "flexible",
+    "description": "Location: Mallow, Cork\n\nShift pattern : Monday to Friday - 08.30am-11.00am\n\n2.5hrs a day, 12.5hrs a week\n\nPayrate: €14.80\n\nAbout Mitie :\n\nMitie Ireland is a leading facilities management, consultancy and professional services company. We offer a range of specialist services including technical services, security, cleaning, industrial cleaning, energy and sustainability, and professional consultancy. Our breadth and depth of services and expertise means that we can help to increase efficiencies, reduce costs, increase sustainability, and improve performance for our clients.\n\nWe work with a wide range of private and public clients to create great work environments. At the 2025 Facilities Management Awards, our outstanding work was recognised with awards for 'Client and Service Provider', 'Best People Development' and 'Excellence in Health & Safety'. Mitie Ireland also won Facilities Management Company of the Year at the recent Chambers Ireland in Business Awards 2024.\n\nMitie have been awarded the IBEC Keep Well Mark in and 2025 for our commitment to employee wellbeing and we have also been named in the Top 100 Employers for Wellbeing in Ireland. Mitie were the first FM company to achieve the Keep Well mark for employee wellbeing. We are proud of our diverse workforce and recognise our people through a number of reward and recognition schemes, as well as through our learning and tailored personal development\n\nWe are Mitie, the future of high-performing places.\n\nKey Responsibilities:\n\nMop and vacuum floors\n\nCarry out touchpoint cleaning\n\nClean desks, chairs, and surrounding work areas\n\nDust desks, chair legs, and surfaces up to hand height\n\nClean kitchen and workplace appliances\n\nEmpty bins and dispose of rubbish safely\n\nClean and sanitise toilets and bathrooms\n\nEnsure all areas are kept clean, tidy, and hygienic\n\nFollow health and safety procedures at all times\n\nAbout You:\n• Good attention to detail\n• Ability to work independently and as part of a team\n• Reliable and punctual approach to work\n• Previous cleaning experience is beneficial but not essential\n\nCompany Benefits:\n• Free Virtual GP Service\n• Mi Recognition (Thanking employees for a job well done ranging from €25 €250)\n• Talent Referral Scheme (Earn €100 €3000 for referring a friend to Mitie)\n• Mi Deals (Fantastic savings at high street stores)\n• Long service awards (Ranging from €50- €300)\n• A non-contributory life assurance scheme\n• Personal Retirement Savings Account (PRSA) scheme\n• Employee Assistance Programme (EAP)\n• Save as you Earn Scheme (a riskfree savings plan that allows you to buy Mitie shares at a special discount)\n• Bike2Work Scheme\n• Tax Saver Scheme\n• Learning & development (access to 200 courses on our L&D platform)\n\nAhead of being contacted by our Talent Team in relation to your application, we would like to inform you that you will need to provide the following documents if you successfully obtain a position with us:\n\nProof of right to work\n\nPhoto ID A passport or driving licence is required as proof of ID.\n\nProof of address dated in last 3 months\n\nBank Statement dated in last 3 months\n\nProof of PPS\n\nReference details\n\nNegotiable Salary\n\nThis job description is intended to give the post holder an appreciation of the role envisaged for this position and the range of duties undertaken. It does not attempt to detail every activity, and should be utilised as a general guide, detailing the minimum requirements and responsibilities of the position. Specific tasks and objectives will be agreed with the post holder following the appraisal process and on an as and when required basis throughout the post holder's period of employment.\n\nMitie is an equal opportunity employer\n\nTo be considered for this role you will be redirected to and must complete the application process on our careers page. To start the process, click the Apply button below to Login/Register.",
+    "qualifications": [],
+    "benefits": [],
+    "isEnriched": true,
+    "url": "https://www.jobs.ie/job/cleaner/mitie-facilities-management-job108452354",
+    "sources": [
+      {
+        "name": "Jobs.ie",
+        "url": "https://www.jobs.ie/job/cleaner/mitie-facilities-management-job108452354"
+      }
+    ],
+    "postedAt": "2026-12-10T08:46:15.593Z",
+    "firstSeenAt": "2026-12-10T09:10:32.891Z",
+    "recommendedCv": {
+      "id": "cleaner",
+      "cvCode": "CV 01",
+      "label": "Cleaner (Limpeza)",
+      "cvFile": "CV_01_Cleaner_General_Cleaner_PT.md",
+      "matchedKeywords": [
+        "cleaner",
+        "cleaning",
+        "facilities"
+      ]
+    },
+    "secondaryCv": null,
+    "alerts": [
+      {
+        "id": "driving",
+        "level": "high",
+        "label": "Exige carro / CNH",
+        "detail": "A vaga cita carteira de motorista ou carro próprio."
+      }
+    ],
+    "specificRequirements": [],
+    "positives": [
+      "Part-time / Flexível",
+      "Fins de semana / Turnos"
+    ],
+    "fitScore": 61,
     "fitTier": "medium",
     "fitLabel": "Boa chance",
     "isNewToday": true
