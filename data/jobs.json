@@ -1486,6 +1486,52 @@
     "isNewToday": false
   },
   {
+    "id": "854053fb3c4b",
+    "title": "Kitchen Porter",
+    "company": "Brook Foods",
+    "rawLocation": "Cork, Munster, Ireland",
+    "locationLabel": "Cork",
+    "town": "cork",
+    "zone": "city",
+    "salary": "",
+    "contractType": "",
+    "schedule": "unknown",
+    "description": "• Dishwashing – Wash dishes, utensils, and kitchen equipment either by hand or using industrial dishwashers\n• Kitchen Cleanliness – Clean and sanitise kitchen surfaces, countertops, and food preparation areas. Empty rubbish bins and ensure proper disposal of waste materials\n• Food Preparation – Assist chefs and cooks with basic food preparation tasks, such as peeling, chopping, and slicing ingredients\n• Inventory Management – Assist in receiving, storing, and organising kitchen supplies and ingredients\n• Compliance with Health and safety – maintain cleanliness and organisation of the kitchen ensuring equipment is in good working order\n• Goods in and out\n\nQualifications\n\n• No formal education is required, but a high school diploma or equivalent may be preferred\n• Physical stamina and the ability to stand for extended periods and lift heavy objects\n• Good attention to detail and the ability to follow instructions\n• Basic knowledge of kitchen equipment and sanitation practices is a plus\n• Strong communication and teamwork skills\n\nAdditional Information\n\nFor almost 20 years, for every client, in every location (whether that’s an office, stadium, cathedral or university), we have created beautiful spaces, exciting menus and friendly teams, so that each and every customer can have the hospitality experience they deserve.\n\nWe need the brightest and the best to join us to make this all possible. We will support you to create your hospitality legacy and build a career that you are proud of.\n\nOur drive and belief in our people, means that we always strive to supercharge our team’s careers. ‘Better’ is a daily habit that sits deep within our DNA, meaning learning will be front and centre of your experience working with us.\n\nJoin us, and be part of the food revolution!\n\nBaxterStorey Values:\n\nALWAYS VISIONARY\n\nWe strive for better, we never settle, never compromise, never follow. We lead the way, blazing our own trail.\n\nWHOLEHEARTEDLY POSITIVE\n\nWe are up-beat, motivating and inspiring. Our love for what we do radiates through our food, and is amplified by our people.\n\nCREATIVELY COLLABORATIVE\n\nWe embrace our differences to push creativity and we work together to be better.\n\nFOREVER CONSCIOUS\n\nWe work together as a team to lead by example, protecting the planet and supporting local communities.\n\nInterested? Even if you don’t meet all requirements, we like to hear from you. If you are motivated and hungry to learn, we can work together to develop your potential.\n\nBaxterStorey is committed to encouraging equality, diversity, and inclusion among our workforce.\n\nThe aim is for our workforce to be truly representative of all sections of society and our customers, and for each team member to feel respected and able to give their best.\n\nAnd to support our commitment to this we have set ourselves an ED&I (Equity, Diversity and Inclusion) ambition to ‘set the standard and to be recognised for having the most inclusive culture in hospitality’.",
+    "qualifications": [],
+    "benefits": [],
+    "isEnriched": true,
+    "url": "https://ie.talent.com/view?id=649963855352763409",
+    "sources": [
+      {
+        "name": "Talent.com",
+        "url": "https://ie.talent.com/view?id=649963855352763409"
+      }
+    ],
+    "postedAt": "2026-12-11T02:56:05.000Z",
+    "firstSeenAt": "2026-12-11T07:43:40.685Z",
+    "recommendedCv": {
+      "id": "kitchen-porter",
+      "cvCode": "CV 02",
+      "label": "Kitchen Porter (Cozinha/Pratos)",
+      "cvFile": "CV_02_Kitchen_Porter_PT.md",
+      "matchedKeywords": [
+        "kitchen porter"
+      ]
+    },
+    "secondaryCv": {
+      "id": "housekeeper",
+      "cvCode": "CV 03",
+      "label": "Housekeeper (Hotel/Arrumação)"
+    },
+    "alerts": [],
+    "specificRequirements": [],
+    "positives": [],
+    "fitScore": 78,
+    "fitTier": "high",
+    "fitLabel": "Alta chance",
+    "isNewToday": true
+  },
+  {
     "id": "04498317637f",
     "title": "Dispatch Operative",
     "company": "Morgan McKinley",
@@ -1528,10 +1574,10 @@
     "isNewToday": false
   },
   {
-    "id": "ca4798856b7e",
+    "id": "d64cf22df69f",
     "title": "Kitchen Porter",
-    "company": "BaxterStorey IRL",
-    "rawLocation": "Cork, Ireland",
+    "company": "Aramark",
+    "rawLocation": "Cork, CO, IE",
     "locationLabel": "Cork",
     "town": "cork",
     "zone": "city",
@@ -1542,11 +1588,11 @@
     "qualifications": [],
     "benefits": [],
     "isEnriched": true,
-    "url": "https://ie.talent.com/view?id=535316365398380253",
+    "url": "https://ie.talent.com/view?id=638679228506376816",
     "sources": [
       {
         "name": "Talent.com",
-        "url": "https://ie.talent.com/view?id=535316365398380253"
+        "url": "https://ie.talent.com/view?id=638679228506376816"
       },
       {
         "name": "LinkedIn",
