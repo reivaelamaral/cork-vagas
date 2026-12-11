@@ -217,11 +217,11 @@
   },
   {
     "id": "f5f44476ee19",
-    "title": "kitchen porter",
+    "title": "Kitchen Porter",
     "company": "JobsDoneDeal",
-    "rawLocation": "Cork, Ireland",
-    "locationLabel": "Cork",
-    "town": "cork",
+    "rawLocation": "Ballincollig, Cork, Ireland",
+    "locationLabel": "Ballincollig · Cork City",
+    "town": "ballincollig",
     "zone": "city",
     "salary": "€15.10 an hour",
     "contractType": "Full-time, Day shift, Part-time",
@@ -258,11 +258,11 @@
       "Bike to work scheme"
     ],
     "isEnriched": true,
-    "url": "https://ie.talent.com/view?id=636468215956970192",
+    "url": "https://ie.talent.com/view?id=633017488873752265",
     "sources": [
       {
         "name": "Talent.com",
-        "url": "https://ie.talent.com/view?id=636468215956970192"
+        "url": "https://ie.talent.com/view?id=633017488873752265"
       },
       {
         "name": "SimplyHired.ie",
@@ -360,53 +360,6 @@
     "isNewToday": false
   },
   {
-    "id": "c18f267c7832",
-    "title": "Store Assistant - Glanmire",
-    "company": "Aldi Ireland",
-    "rawLocation": "Glanmire, County Cork, Ireland",
-    "locationLabel": "Glanmire · Cork City",
-    "town": "glanmire",
-    "zone": "city",
-    "salary": "",
-    "contractType": "Full-time",
-    "schedule": "flexible",
-    "description": "At Aldi, no day is the same. Every day brings something new —you'll be at the heart of the store, ensuring everything runs seamlessly. From receiving deliveries and stocking shelves to assisting customers and creating a welcoming atmosphere, your role is vital. Become part of a fast paced, friendly team where every colleague contributes to creating an exceptional shopping experience. We offer a range of contract opportunities, including both permanent and fixed-term positions, depending on the needs of the store.\n\nKey Responsibilities\n\n• Provide friendly, efficient customer service\n• Stock shelves, check product quality and maintain strong merchandising standards\n• Operate tills accurately and promptly\n\nSkills & Experience\n\n• Friendly, approachable, and ready to support customers and the team\n• Hardworking and comfortable being busy and on your feet\n• Reliable and flexible with a can-do attitude in a fast-moving environment\n• Confident handling numbers and basic till operations\n• Retail experience is a plus but not essential - attitude matters most!\n• Opportunities to progress: We’re always looking for future leaders, and high-performing Store Assistants may have opportunities to progress to Deputy Store Manager\n\nOur Benefits\n\n• Competitive pay with pay rises linked to your time with Aldi\n• 25 hours per week, however additional hours may be available\n• 4 weeks paid annual leave plus bank holidays\n• Comprehensive training and ongoing development to build your career\n• Access to wellbeing programmes and lifestyle discounts\n• Family leave including maternity, paternity, neonatal and adoption leave after one year\n• Comprehensive training and ongoing development to support your career, including opportunities to progress to Deputy Store Manager\n\nBefore you apply\n\nShifts can start as early as 6am and finish as late as 10pm (stores vary). Please ensure you have reliable transport options to get to store for these times before applying.",
-    "qualifications": [],
-    "benefits": [],
-    "isEnriched": true,
-    "url": "https://ie.linkedin.com/jobs/view/store-assistant-glanmire-at-aldi-ireland-4495843680",
-    "sources": [
-      {
-        "name": "LinkedIn",
-        "url": "https://ie.linkedin.com/jobs/view/store-assistant-glanmire-at-aldi-ireland-4495843680"
-      }
-    ],
-    "postedAt": "2026-11-27T00:00:00.000Z",
-    "firstSeenAt": "2026-12-06T18:10:39.281Z",
-    "recommendedCv": {
-      "id": "warehouse",
-      "cvCode": "CV 04",
-      "label": "Warehouse / Estoque",
-      "cvFile": "CV_04_Warehouse_Estoque_PT.md",
-      "matchedKeywords": [
-        "stock",
-        "merchandising",
-        "store assistant"
-      ]
-    },
-    "secondaryCv": null,
-    "alerts": [],
-    "specificRequirements": [],
-    "positives": [
-      "Part-time / Flexível",
-      "Fins de semana / Turnos"
-    ],
-    "fitScore": 93,
-    "fitTier": "high",
-    "fitLabel": "Alta chance",
-    "isNewToday": false
-  },
-  {
     "id": "89b60bdcfc09",
     "title": "Production Operative",
     "company": "Excel Recruitment",
@@ -460,7 +413,7 @@
     "fitScore": 92,
     "fitTier": "high",
     "fitLabel": "Alta chance",
-    "isNewToday": true
+    "isNewToday": false
   },
   {
     "id": "7bb2219e08bd",
@@ -849,53 +802,6 @@
     "positives": [
       "Part-time / Flexível",
       "Temporária / Evento"
-    ],
-    "fitScore": 89,
-    "fitTier": "high",
-    "fitLabel": "Alta chance",
-    "isNewToday": false
-  },
-  {
-    "id": "e98d907ea859",
-    "title": "Housekeeper",
-    "company": "Man Friday",
-    "rawLocation": "Kinsale, County Cork",
-    "locationLabel": "Kinsale · Região de Cork",
-    "town": "kinsale",
-    "zone": "county",
-    "salary": "€14.15–€15.50 an hour",
-    "contractType": "Part-time",
-    "schedule": "part-time",
-    "description": "Housekeeper for Man Friday Restaurant in Kinsale. Closed Sundays and Mondays. Morning hours but can be flexible\n\nPay: €14.15-€15.50 per hour\n\nWork Location: In person",
-    "qualifications": [
-      "Restaurant"
-    ],
-    "benefits": [],
-    "isEnriched": true,
-    "url": "https://www.simplyhired.ie/job/Kie-y6X7NAjcsqBgIBaI9vhb8XZgJ-bUIXK4PKfxNVMr0IAiU0jA0Q",
-    "sources": [
-      {
-        "name": "SimplyHired.ie",
-        "url": "https://www.simplyhired.ie/job/Kie-y6X7NAjcsqBgIBaI9vhb8XZgJ-bUIXK4PKfxNVMr0IAiU0jA0Q"
-      }
-    ],
-    "postedAt": "2026-11-26T09:43:40.520Z",
-    "firstSeenAt": "2026-12-06T18:10:10.831Z",
-    "recommendedCv": {
-      "id": "housekeeper",
-      "cvCode": "CV 03",
-      "label": "Housekeeper (Hotel/Arrumação)",
-      "cvFile": "CV_03_Housekeeper_PT.md",
-      "matchedKeywords": [
-        "housekeeper"
-      ]
-    },
-    "secondaryCv": null,
-    "alerts": [],
-    "specificRequirements": [],
-    "positives": [
-      "Part-time / Flexível",
-      "Fins de semana / Turnos"
     ],
     "fitScore": 89,
     "fitTier": "high",
@@ -1622,6 +1528,56 @@
     "isNewToday": false
   },
   {
+    "id": "ca4798856b7e",
+    "title": "Kitchen Porter",
+    "company": "BaxterStorey IRL",
+    "rawLocation": "Cork, Ireland",
+    "locationLabel": "Cork",
+    "town": "cork",
+    "zone": "city",
+    "salary": "",
+    "contractType": "",
+    "schedule": "unknown",
+    "description": "• Dishwashing – Wash dishes, utensils, and kitchen equipment either by hand or using industrial dishwashers\n• Kitchen Cleanliness – Clean and sanitise kitchen surfaces, countertops, and food preparation areas. Empty rubbish bins and ensure proper disposal of waste materials\n• Food Preparation – Assist chefs and cooks with basic food preparation tasks, such as peeling, chopping, and slicing ingredients\n• Inventory Management – Assist in receiving, storing, and organising kitchen supplies and ingredients\n• Compliance with Health and safety – maintain cleanliness and organisation of the kitchen ensuring equipment is in good working order\n• Goods in and out\n\nQualifications\n\n• Physical stamina and the ability to stand for extended periods and lift heavy objects\n• Good attention to detail and the ability to follow instructions\n• Basic knowledge of kitchen equipment and sanitation practices is a plus\n• Strong communication and teamwork skills\n\nAdditional Information\n\nFor almost 20 years, for every client, in every location (whether that’s an office, stadium, cathedral or university), we have created beautiful spaces, exciting menus and friendly teams, so that each and every customer can have the hospitality experience they deserve.\n\nWe need the brightest and the best to join us to make this all possible. We will support you to create your hospitality legacy and build a career that you are proud of.\n\nOur drive and belief in our people, means that we always strive to supercharge our team’s careers. ‘Better’ is a daily habit that sits deep within our DNA, meaning learning will be front and centre of your experience working with us.\n\nJoin us, and be part of the food revolution!\n\nBaxterStorey Values:\n\nALWAYS VISIONARY\n\nWe strive for better, we never settle, never compromise, never follow. We lead the way, blazing our own trail.\n\nWHOLEHEARTEDLY POSITIVE\n\nWe are up-beat, motivating and inspiring. Our love for what we do radiates through our food, and is amplified by our people.\n\nCREATIVELY COLLABORATIVE\n\nWe embrace our differences to push creativity and we work together to be better.\n\nFOREVER CONSCIOUS\n\nWe work together as a team to lead by example, protecting the planet and supporting local communities.\n\nInterested? Even if you don’t meet all requirements, we like to hear from you. If you are motivated and hungry to learn, we can work together to develop your potential.\n\nBaxterStorey is committed to encouraging equality, diversity, and inclusion among our workforce.\n\nThe aim is for our workforce to be truly representative of all sections of society and our customers, and for each team member to feel respected and able to give their best.\n\nAnd to support our commitment to this we have set ourselves an ED&I (Equity, Diversity and Inclusion) ambition to ‘set the standard and to be recognised for having the most inclusive culture in hospitality’.",
+    "qualifications": [],
+    "benefits": [],
+    "isEnriched": true,
+    "url": "https://ie.talent.com/view?id=535316365398380253",
+    "sources": [
+      {
+        "name": "Talent.com",
+        "url": "https://ie.talent.com/view?id=535316365398380253"
+      },
+      {
+        "name": "LinkedIn",
+        "url": "https://ie.linkedin.com/jobs/view/kitchen-porter-at-baxterstorey-ireland-4495332538"
+      }
+    ],
+    "postedAt": "2026-11-27T19:30:22.000Z",
+    "firstSeenAt": "2026-12-11T00:32:30.226Z",
+    "recommendedCv": {
+      "id": "kitchen-porter",
+      "cvCode": "CV 02",
+      "label": "Kitchen Porter (Cozinha/Pratos)",
+      "cvFile": "CV_02_Kitchen_Porter_PT.md",
+      "matchedKeywords": [
+        "kitchen porter"
+      ]
+    },
+    "secondaryCv": {
+      "id": "housekeeper",
+      "cvCode": "CV 03",
+      "label": "Housekeeper (Hotel/Arrumação)"
+    },
+    "alerts": [],
+    "specificRequirements": [],
+    "positives": [],
+    "fitScore": 78,
+    "fitTier": "high",
+    "fitLabel": "Alta chance",
+    "isNewToday": false
+  },
+  {
     "id": "312f2baf2335",
     "title": "Temporary Kitchen Assistant",
     "company": "The Floury Apron",
@@ -1694,7 +1650,7 @@
     "id": "dc6a1aa7d972",
     "title": "Sales Assistant with warehouse duties 24h/week - Blackpool, Cork",
     "company": "JYSK",
-    "rawLocation": "Cork, IE",
+    "rawLocation": "Cork, Ireland",
     "locationLabel": "Blackpool · Cork City",
     "town": "blackpool",
     "zone": "city",
@@ -1722,11 +1678,11 @@
       "Company pension"
     ],
     "isEnriched": true,
-    "url": "https://ie.talent.com/view?id=648648607575441651",
+    "url": "https://ie.talent.com/view?id=648751043580333133",
     "sources": [
       {
         "name": "Talent.com",
-        "url": "https://ie.talent.com/view?id=648648607575441651"
+        "url": "https://ie.talent.com/view?id=648751043580333133"
       },
       {
         "name": "SimplyHired.ie",
@@ -2111,11 +2067,11 @@
     ],
     "benefits": [],
     "isEnriched": true,
-    "url": "https://ie.linkedin.com/jobs/view/cleaner-at-ocs-4493637636",
+    "url": "https://ie.linkedin.com/jobs/view/cleaner-at-ocs-4491777685",
     "sources": [
       {
         "name": "LinkedIn",
-        "url": "https://ie.linkedin.com/jobs/view/cleaner-at-ocs-4493637636"
+        "url": "https://ie.linkedin.com/jobs/view/cleaner-at-ocs-4491777685"
       },
       {
         "name": "SimplyHired.ie",
@@ -2544,7 +2500,7 @@
     "fitScore": 64,
     "fitTier": "medium",
     "fitLabel": "Boa chance",
-    "isNewToday": true
+    "isNewToday": false
   },
   {
     "id": "27addacd2387",
@@ -2995,80 +2951,6 @@
       "Fins de semana / Turnos"
     ],
     "fitScore": 55,
-    "fitTier": "medium",
-    "fitLabel": "Boa chance",
-    "isNewToday": false
-  },
-  {
-    "id": "28a3f26772ed",
-    "title": "Cleaner",
-    "company": "BidvestNoonan",
-    "rawLocation": "Bishopstown, County Cork",
-    "locationLabel": "Bishopstown · Cork City",
-    "town": "bishopstown",
-    "zone": "city",
-    "salary": "€14.80–€15.80 an hour",
-    "contractType": "Permanent, Full-time",
-    "schedule": "full-time",
-    "description": "About The Role\n\nJob title: Industrial Cleaner\n\nHourly rate: €14.80 -15.80 (DOE)\n\nLocation: Cork\n\nContract: Permanent, 39 hours per week\n\nShift Pattern: 8am to 4pm, Mon- Fri\n\nAbout the Role\n\nBidvest Noonan is seeking an Industrial Cleaner to join the team. As part of the mobile team, you will work across a variety of industries, including pharmaceutical, manufacturing, healthcare, and retail.\n\nBased across Cork, you will support cleaning projects at multiple sites while working alongside a skilled, supportive team.\n\nWith full training provided, it’s a great opportunity to build your industrial cleaning expertise.\n\nKey Responsibilities of the Industrial Cleaner\n\n• Performing industrial cleaning across a wide range of client sites.\n• Carrying out power washing, window cleaning, and general industrial cleaning duties.\n• Working as part of a mobile team, delivering high-quality results in fast‑paced environments.\n• Ensuring safety, compliance, and professionalism at all times\n\nKey Requirements of the Industrial Cleaner\n\n• Safe Pass & Manual Handling Certificates – Required\n• MEWP Ticket – Advantageous\n• Full Driver’s Licence – Advantageous\n• Strong work ethic, reliability, and willingness to learn\n• Ability to work as part of a mobile, fast-paced team\n\nBVNHP\n\nAbout Us\n\n‘For nearly 50 years, we’ve played a vital role in helping our customers succeed. Built on strong, long‑standing relationships, our business is powered by people who are deeply connected to the communities where we live and work.\n\nOur purpose guides every action and decision we make, “to proudly create safer and healthier communities today, for tomorrow.” It reflects who we are, what we stand for, and the impact we strive to make every day.\n\nAcross our team of 27,000 dedicated professionals from 157 countries, that purpose comes to life through commitment, care, and a shared responsibility to the people we serve—now and for generations to come. 'When you join Bidvest Noonan, you’re joining a team where your work has real impact, where your career can grow, where you belong, and where you help shape a safer, healthier future for us all.’",
-    "qualifications": [
-      "Permanent",
-      "Industrial cleaning",
-      "Manual Handling Certificate",
-      "Window cleaning"
-    ],
-    "benefits": [],
-    "isEnriched": true,
-    "url": "https://www.simplyhired.ie/job/7p6oonVVAofoyP8XWd0fHA0ZAIuHWXV3_ptPcH3RqdTda0C8cw54AQ",
-    "sources": [
-      {
-        "name": "SimplyHired.ie",
-        "url": "https://www.simplyhired.ie/job/7p6oonVVAofoyP8XWd0fHA0ZAIuHWXV3_ptPcH3RqdTda0C8cw54AQ"
-      }
-    ],
-    "postedAt": "2026-11-26T10:12:03.208Z",
-    "firstSeenAt": "2026-12-06T18:10:10.832Z",
-    "recommendedCv": {
-      "id": "cleaner",
-      "cvCode": "CV 01",
-      "label": "Cleaner (Limpeza)",
-      "cvFile": "CV_01_Cleaner_General_Cleaner_PT.md",
-      "matchedKeywords": [
-        "cleaner",
-        "cleaning",
-        "industrial cleaner"
-      ]
-    },
-    "secondaryCv": null,
-    "alerts": [
-      {
-        "id": "full-time-only",
-        "level": "medium",
-        "label": "Aparece como Full-time",
-        "detail": "Verifique se aceitam estudante ou se o horário bate com o seu."
-      },
-      {
-        "id": "certificate-hard",
-        "level": "high",
-        "label": "Exige licença/certificado: Safe Pass (cartão de obra), Certificado técnico de obra (CSCS / Altura)",
-        "detail": "Esta vaga pede um documento ou licença específica que precisa ter antes de trabalhar: Safe Pass (cartão de obra), Certificado técnico de obra (CSCS / Altura)."
-      },
-      {
-        "id": "manual-handling",
-        "level": "info",
-        "label": "Pede Manual Handling (curso rápido)",
-        "detail": "É um curso curto e comum na Irlanda que dá para fazer online em poucas horas."
-      }
-    ],
-    "specificRequirements": [
-      "Safe Pass (cartão de obra)",
-      "Certificado técnico de obra (CSCS / Altura)"
-    ],
-    "positives": [
-      "Treinamento incluso",
-      "Fins de semana / Turnos"
-    ],
-    "fitScore": 53,
     "fitTier": "medium",
     "fitLabel": "Boa chance",
     "isNewToday": false
