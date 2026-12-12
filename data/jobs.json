@@ -155,11 +155,11 @@
   },
   {
     "id": "f5f44476ee19",
-    "title": "Kitchen Porter",
+    "title": "kitchen porter",
     "company": "JobsDoneDeal",
-    "rawLocation": "Ballincollig, Cork, Ireland",
-    "locationLabel": "Ballincollig · Cork City",
-    "town": "ballincollig",
+    "rawLocation": "Cork, Ireland",
+    "locationLabel": "Cork",
+    "town": "cork",
     "zone": "city",
     "salary": "€15.10 an hour",
     "contractType": "Full-time, Day shift, Part-time",
@@ -196,11 +196,11 @@
       "Bike to work scheme"
     ],
     "isEnriched": true,
-    "url": "https://ie.talent.com/view?id=633017488873752265",
+    "url": "https://ie.talent.com/view?id=636468215956970192",
     "sources": [
       {
         "name": "Talent.com",
-        "url": "https://ie.talent.com/view?id=633017488873752265"
+        "url": "https://ie.talent.com/view?id=636468215956970192"
       },
       {
         "name": "SimplyHired.ie",
@@ -211,7 +211,7 @@
         "url": "https://ie.linkedin.com/jobs/view/kitchen-porter-at-baxterstorey-ireland-4495332538"
       }
     ],
-    "postedAt": "2026-12-02T12:58:50.464Z",
+    "postedAt": "2026-12-11T02:56:05.000Z",
     "firstSeenAt": "2026-12-06T18:10:10.832Z",
     "recommendedCv": {
       "id": "kitchen-porter",
@@ -248,7 +248,52 @@
     "fitScore": 94,
     "fitTier": "high",
     "fitLabel": "Alta chance",
-    "isNewToday": false
+    "isNewToday": true
+  },
+  {
+    "id": "a0b19af20f92",
+    "title": "Warehouse Worker - 24h/week - Blackpool, Cork",
+    "company": "JYSK",
+    "rawLocation": "Cork, Ireland",
+    "locationLabel": "Blackpool · Cork City",
+    "town": "blackpool",
+    "zone": "city",
+    "salary": "",
+    "contractType": "",
+    "schedule": "part-time",
+    "description": "Are you excited about sales? And do you want to provide JYSK in Ireland’s best customer service together with your team? Do you like variation and a fast-paced environment?\n\nThen you can be the Sales Assistant we are looking for!\n\nWHAT WE OFFER YOU\n\nYou get the chance to join a retail company that wants to be the candidate’s first choice when choosing an employer. We are dynamic and here your inputs get heard, you get involved and your development is crucial to us. Additionally, as JYSK ambassador, you get the following:\n\n• Opportunities for own development and responsibility – we aim to appoint 80% of our future managers internally. Learn more here.\n• Internal contests between stores with attractive prizes\n• Social activities and a fun place to work\n• Competitive bonus that rewards great sales results\n• A flexible working schedule\n• 20% discount at JYSK and Lars Larsen Group companies\n• Company pension plan\n• Benefits e.g. annual party, employee assistance programme, bike to work scheme and life assurance.\n\nWHAT YOUR NEXT JOB WILL BE ABOUT\n\n• You are responsible for sales in store: you offer our customers top service with a smile!\n• Ensure a store that is 100% clean and well filled with our products\n• You will assist in receiving, unpacking and putting away the goods, both in the warehouse and in the store so you are not put off by physical work\n• Have the exciting opportunity to get the responsibility of your own area in the store\n\nMeet one of our Sales Assistants and learn about how we are as an employer here.\n\nWHAT YOU SHOULD BRING\n\n• You are outgoing, takes initiatives and give our customers the best shopping experience they could imagine\n• Have a contagious enthusiasm and enjoy talking to customers\n• You are a good colleague for your team – together you go the extra mile to achieve great results\n• Love the variety and are flexible: both in terms of tasks and in terms of hours\n• Enjoy time off during the week so that you can be ready for our customers during weekends at work\n\nAdditional Information\n\n24h/ week\n\nJYSK wants to include everyone, no matter the age, gender identity, race, sexual orientation, physical or mental ability, ethnicity, and experience. Together, we secure our inclusive culture that encourages, supports, and celebrates the diverse voices of our employees. Because a great mix of minds, talents and unique personalities makes us a stronger team\n\nWe process applications on an ongoing basis and complete the recruitment until we have found the right candidate.\n\nWe always conduct interviews - for selected positions you can also expect to have assessments and/or a video interview, where we look forward to hearing about your motivation for the job.\n\nFor more information, please visit our career page.\n\nLearn how we process your data in our Privacy Policy.\n\nTo help us review applications fairly and efficiently, we use a system that automatically checks and decides how well each application matches the role.\n\nThis system looks at your answers to a few screening questions. These questions were created by the system and reviewed by the JYSK Talent Acquisition team, and each question and answer have a certain value. Based on your answers, the system ranks all candidates to give us an idea of how closely the job fits your profile.\n\nThis helps us manage all applications and make sure everyone is treated equally. The result from the system decides if your application moves forward to the next step. But don’t worry — the final decision is always made by a person.\n\nIf you’d like to know more about how we process your personal data and your rights, please check our Privacy Policy.",
+    "qualifications": [],
+    "benefits": [],
+    "isEnriched": true,
+    "url": "https://ie.talent.com/view?id=650017000889259025",
+    "sources": [
+      {
+        "name": "Talent.com",
+        "url": "https://ie.talent.com/view?id=650017000889259025"
+      }
+    ],
+    "postedAt": "2026-12-12T02:54:58.000Z",
+    "firstSeenAt": "2026-12-12T07:47:32.625Z",
+    "recommendedCv": {
+      "id": "warehouse",
+      "cvCode": "CV 04",
+      "label": "Warehouse / Estoque",
+      "cvFile": "CV_04_Warehouse_Estoque_PT.md",
+      "matchedKeywords": [
+        "warehouse"
+      ]
+    },
+    "secondaryCv": null,
+    "alerts": [],
+    "specificRequirements": [],
+    "positives": [
+      "Part-time / Flexível",
+      "Fins de semana / Turnos"
+    ],
+    "fitScore": 93,
+    "fitTier": "high",
+    "fitLabel": "Alta chance",
+    "isNewToday": true
   },
   {
     "id": "584ac7fecfe2",
@@ -1336,6 +1381,66 @@
     "fitTier": "high",
     "fitLabel": "Alta chance",
     "isNewToday": false
+  },
+  {
+    "id": "60aa1de1d8a9",
+    "title": "Housekeeping (2026-41112)",
+    "company": "Mowlam Healthcare Group",
+    "rawLocation": "Cork, Munster, Republic of Ireland",
+    "locationLabel": "Cork",
+    "town": "cork",
+    "zone": "city",
+    "salary": "",
+    "contractType": "",
+    "schedule": "flexible",
+    "description": "We are hiring for a Housekeeper to join our existing household team in Ballincollig Community Nursing Home. Overview of the Role The Housekeeper will contribute to the efficiency and effectiveness of home management with regards to ensuring that a high standard of cleanliness is adhered to at all role will involve working in both the general areas of the nursing home and laundry. What does this role entail? Responsible for all aspects of cleaning within the home, such as vacuuming, damp, mopping, dusting, retaining excellent cleaning standards throughout the Nursing Home. Ensuring that all cleaning products/chemicals and equipment are used and stored appropriately. Assessing and confirming that all equipment/furnishings are in good repair and clean: reporting faults to manager Demonstrating a good manner when dealing with residents, family and visitors Handling all laundry including washing, ironing, and sorting clothes by nametags Ensuring cleanliness and safety in the laundry area Maintaining confidentiality at all times Being aware of all health and safety regulations, reporting hazards/potential hazards immediately. Ad hoc duties as required What are the skills and experience needed? 1 year experience working in a similar role (required) Experience working in a healthcare environment (with a good knowledge of HIQA standards) an advantage Awareness of following essential: COSHH Regulation. (Control of Substances Hazardous to Health).Riddor Regulation. (Reporting of incidents, diseases, dangerous occurrences).Health and Safety Legislation & Manual Handling Excellent communication skills Can work independently or part of a team Be reliable & keep to schedule Fluent level of English both written and oral Flexibility will be required All posts are subject to satisfactory references, medical and Garda vetting. Note This job description is intended to give the post holder an appreciation of the role and the range of duties, it does not attempt to detail every activity. Given the nature of the work, it must be stressed that maximum flexibility is required to work in the nursing home. Specific tasks and objectives will be agreed with the post holder periodically by the Home Manager. To be considered for this role you will be redirected to and must complete the application process on our careers page. To start the process, click the Apply button below to Login/Register.\n\nTLNT1_IJ",
+    "qualifications": [],
+    "benefits": [],
+    "isEnriched": true,
+    "url": "https://ie.talent.com/view?id=649939159136078338",
+    "sources": [
+      {
+        "name": "Talent.com",
+        "url": "https://ie.talent.com/view?id=649939159136078338"
+      }
+    ],
+    "postedAt": "2026-12-11T13:22:14.000Z",
+    "firstSeenAt": "2026-12-12T07:47:32.627Z",
+    "recommendedCv": {
+      "id": "housekeeper",
+      "cvCode": "CV 03",
+      "label": "Housekeeper (Hotel/Arrumação)",
+      "cvFile": "CV_03_Housekeeper_PT.md",
+      "matchedKeywords": [
+        "housekeeper",
+        "housekeeping"
+      ]
+    },
+    "secondaryCv": null,
+    "alerts": [
+      {
+        "id": "certificate",
+        "level": "medium",
+        "label": "Requisito específico: Garda Vetting (antecedentes)",
+        "detail": "A vaga menciona um requisito ou curso específico: Garda Vetting (antecedentes)."
+      },
+      {
+        "id": "manual-handling",
+        "level": "info",
+        "label": "Pede Manual Handling (curso rápido)",
+        "detail": "É um curso curto e comum na Irlanda que dá para fazer online em poucas horas."
+      }
+    ],
+    "specificRequirements": [
+      "Garda Vetting (antecedentes)"
+    ],
+    "positives": [
+      "Part-time / Flexível"
+    ],
+    "fitScore": 79,
+    "fitTier": "high",
+    "fitLabel": "Alta chance",
+    "isNewToday": true
   },
   {
     "id": "854053fb3c4b",
@@ -2744,64 +2849,71 @@
     "isNewToday": false
   },
   {
-    "id": "3c660678cdd7",
-    "title": "Food Catering assistant",
-    "company": "JobsDoneDeal",
-    "rawLocation": "Cork, Ireland",
+    "id": "d2b795896ed5",
+    "title": "General Operative / Spotter",
+    "company": "hays-gcj-v4-pd-online",
+    "rawLocation": "Cork",
     "locationLabel": "Cork",
     "town": "cork",
     "zone": "city",
     "salary": "",
     "contractType": "",
-    "schedule": "flexible",
-    "description": "ELITE CUISINE LIMITED Positions: 1 Hours: 40 hours per week Salary: Negotiable Career level: Not Required Location: ELITE CUISINE LTD., UNIT 4, Monahan Rd Bus Pk, Monahan Road, Cork, Co. Cork, T12 DT85 Closing date: 17 Sep 2026 Catering Assistant — Elite Cuisine We're looking for a Catering Assistant to join our team in Cork. The role: Assisting with food preparation, packing and portioning Loading and helping deliver catering orders to clients Supporting kitchen staff with basic prep and stock rotation Following HACCP and food safety procedures at all times Maintaining cleanliness of prep areas and equipment General kitchen and catering support during busy periods Requirements: Must hold a HACCP Level 2 certificate Must be 25 years of age or over Full, valid driving licence Able and willing to drive in Ireland Reliable, punctual and a good team player Flexible availability, including early mornings What we offer: Competitive hourly rate Friendly, supportive team environment Ongoing training and development 7am-3pm Mon-Fri (some wekend work on a Ad Hoc basis) Apply to: info@elitecuisine.ie Source: JobsIreland reference #JOB-2465134 — original listing",
+    "schedule": "unknown",
+    "description": "Your new company\n\nYour new company is a specialist contractor delivering work on one of Ireland's leading pharmaceutical sites in Limerick. They are looking to add a reliable and safety-conscious General Operative / Spotter to their team. This is an excellent opportunity for someone seeking long-term, consistent work in a well-managed and professional environment.\n\nYour new role\n\n• Spotting and safety support.\n• Pallet installation work.\n• Using hand and power tools.\n• Assisting trades on site.\n• Material handling and site upkeep.\n• Following clean room and H&S procedures.\n\nWhat you'll need to succeed\n\n• Safe Pass.\n• Manual Handling.\n• IPAF.\n• Previous construction, industrial, pharmaceutical, or clean room experience\n• Good with hand and power tools.\n\nWhat you'll get in return\n\n• Ongoing, long-term work.\n• Weekly pay.\n• Immediate start available.\n• Opportunity to work on a major pharmaceutical site.",
     "qualifications": [],
     "benefits": [],
     "isEnriched": true,
-    "url": "https://ie.talent.com/view?id=636468191610411728",
+    "url": "https://ie.talent.com/view?id=650082607783875601",
     "sources": [
       {
         "name": "Talent.com",
-        "url": "https://ie.talent.com/view?id=636468191610411728"
+        "url": "https://ie.talent.com/view?id=650082607783875601"
       }
     ],
-    "postedAt": "2026-11-28T04:38:00.000Z",
-    "firstSeenAt": "2026-12-06T20:23:33.761Z",
+    "postedAt": "2026-12-12T05:20:56.000Z",
+    "firstSeenAt": "2026-12-12T07:47:32.615Z",
     "recommendedCv": {
-      "id": "kitchen-porter",
-      "cvCode": "CV 02",
-      "label": "Kitchen Porter (Cozinha/Pratos)",
-      "cvFile": "CV_02_Kitchen_Porter_PT.md",
+      "id": "warehouse",
+      "cvCode": "CV 04",
+      "label": "Warehouse / Estoque",
+      "cvFile": "CV_04_Warehouse_Estoque_PT.md",
       "matchedKeywords": [
-        "catering assistant"
+        "general operative"
       ]
     },
     "secondaryCv": null,
     "alerts": [
       {
-        "id": "driving",
+        "id": "certificate-hard",
         "level": "high",
-        "label": "Exige carro / CNH",
-        "detail": "A vaga cita carteira de motorista ou carro próprio."
+        "label": "Exige licença/certificado: Safe Pass (cartão de obra), Certificado técnico de obra (CSCS / Altura)",
+        "detail": "Esta vaga pede um documento ou licença específica que precisa ter antes de trabalhar: Safe Pass (cartão de obra), Certificado técnico de obra (CSCS / Altura)."
       },
       {
         "id": "certificate",
         "level": "medium",
-        "label": "Requisito específico: HACCP / Higiene Alimentar",
-        "detail": "A vaga menciona um requisito ou curso específico: HACCP / Higiene Alimentar."
+        "label": "Requisito específico: Regras GMP / Cleanroom",
+        "detail": "A vaga menciona um requisito ou curso específico: Regras GMP / Cleanroom."
+      },
+      {
+        "id": "manual-handling",
+        "level": "info",
+        "label": "Pede Manual Handling (curso rápido)",
+        "detail": "É um curso curto e comum na Irlanda que dá para fazer online em poucas horas."
       }
     ],
     "specificRequirements": [
-      "HACCP / Higiene Alimentar"
+      "Safe Pass (cartão de obra)",
+      "Certificado técnico de obra (CSCS / Altura)",
+      "Regras GMP / Cleanroom"
     ],
     "positives": [
-      "Part-time / Flexível",
-      "Fins de semana / Turnos"
+      "Início imediato"
     ],
-    "fitScore": 55,
+    "fitScore": 53,
     "fitTier": "medium",
     "fitLabel": "Boa chance",
-    "isNewToday": false
+    "isNewToday": true
   },
   {
     "id": "50fbea3b117d",
