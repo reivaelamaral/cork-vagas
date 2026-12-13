@@ -287,7 +287,7 @@
     "fitScore": 93,
     "fitTier": "high",
     "fitLabel": "Alta chance",
-    "isNewToday": true
+    "isNewToday": false
   },
   {
     "id": "e947b1f920ee",
@@ -1333,7 +1333,7 @@
     "fitScore": 79,
     "fitTier": "high",
     "fitLabel": "Alta chance",
-    "isNewToday": true
+    "isNewToday": false
   },
   {
     "id": "854053fb3c4b",
