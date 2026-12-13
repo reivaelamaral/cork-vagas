@@ -240,7 +240,7 @@
     "fitScore": 93,
     "fitTier": "high",
     "fitLabel": "Alta chance",
-    "isNewToday": true
+    "isNewToday": false
   },
   {
     "id": "584ac7fecfe2",
@@ -2806,7 +2806,7 @@
     "fitScore": 53,
     "fitTier": "medium",
     "fitLabel": "Boa chance",
-    "isNewToday": true
+    "isNewToday": false
   },
   {
     "id": "50fbea3b117d",
@@ -3128,7 +3128,7 @@
     "fitScore": 34,
     "fitTier": "low",
     "fitLabel": "Ver requisitos",
-    "isNewToday": true
+    "isNewToday": false
   },
   {
     "id": "bf56d40a833b",
