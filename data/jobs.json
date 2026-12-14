@@ -104,9 +104,9 @@
     "id": "f5f44476ee19",
     "title": "Kitchen Porter",
     "company": "JobsDoneDeal",
-    "rawLocation": "Ballincollig, Cork, Ireland",
-    "locationLabel": "Ballincollig · Cork City",
-    "town": "ballincollig",
+    "rawLocation": "Cork, Ireland",
+    "locationLabel": "Cork",
+    "town": "cork",
     "zone": "city",
     "salary": "€15.10 an hour",
     "contractType": "Full-time, Day shift, Part-time",
@@ -143,11 +143,11 @@
       "Bike to work scheme"
     ],
     "isEnriched": true,
-    "url": "https://ie.talent.com/view?id=633017488873752265",
+    "url": "https://ie.talent.com/view?id=636490145453049412",
     "sources": [
       {
         "name": "Talent.com",
-        "url": "https://ie.talent.com/view?id=633017488873752265"
+        "url": "https://ie.talent.com/view?id=636490145453049412"
       },
       {
         "name": "SimplyHired.ie",
