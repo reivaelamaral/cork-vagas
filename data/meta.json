@@ -1,11 +1,11 @@
 {
-  "updatedAt": "2026-12-15T03:58:20.771Z",
-  "totalJobs": 47,
-  "newsCount": 14,
-  "newToday": 0,
+  "updatedAt": "2026-12-15T12:07:40.173Z",
+  "totalJobs": 44,
+  "newsCount": 12,
+  "newToday": 2,
   "partTimeOrFlexible": 33,
-  "highChanceCount": 23,
-  "duplicatesRemoved": 31,
+  "highChanceCount": 24,
+  "duplicatesRemoved": 30,
   "sources": [
     {
       "id": "jobsie",
@@ -30,9 +30,9 @@
       "name": "Talent.com Ireland",
       "requiresKey": false,
       "status": "ok",
-      "rawCount": 165,
-      "acceptedCount": 40,
-      "message": "40 vagas de Cork aproveitadas (de 165 lidas)"
+      "rawCount": 167,
+      "acceptedCount": 41,
+      "message": "41 vagas de Cork aproveitadas (de 167 lidas)"
     },
     {
       "id": "linkedin",
@@ -40,8 +40,8 @@
       "requiresKey": false,
       "status": "ok",
       "rawCount": 10,
-      "acceptedCount": 6,
-      "message": "6 vagas de Cork aproveitadas (de 10 lidas)"
+      "acceptedCount": 5,
+      "message": "5 vagas de Cork aproveitadas (de 10 lidas)"
     },
     {
       "id": "adzuna",

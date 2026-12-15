@@ -46,6 +46,73 @@
     "isNewToday": false
   },
   {
+    "id": "69ed30313933",
+    "title": "Accommodation Assistant",
+    "company": "Dalata Hotel Group",
+    "rawLocation": "Cork, Munster, Republic of Ireland",
+    "locationLabel": "Cork",
+    "town": "cork",
+    "zone": "city",
+    "salary": "€ Not Disclosed",
+    "contractType": "part-time",
+    "schedule": "part-time",
+    "description": "Job Ref: DAL6754\n\nBranch: Clayton Hotel Silver Springs\n\nLocation: Clayton Hotel Silver Springs, Cork\n\nSalary/Benefits: Competitive Salary\n\nContract type: Casual\n\nHours: Part Time\n\nPosted date: 02/12/2026\n\nClosing date: 02/01/2027\n\nAccommodation Assistant\n\nStart your career at Dalata Hotel Group! We are looking for team members to join us on an exciting journey.\n\nYou will receive training through our Dalata Academy to help you learn important skills. You will also meet experienced team members who can help you grow.\n\nAt Dalata, we believe in promoting from within. If you work hard, you can have new opportunities in the future. Join us and be part of a friendly team!\n\nBenefits\n\n• Free employee meals on duty\n• 50% Off FB in all properties\n• €/£60 Employee rate on rooms for all Dalata owned hotels\n• 30% Off Friends Family rate\n• Extra annual leave day for every year worked (5 days to maximum of 5 days)\n• Employee Assistance Programme\n• Cycle to Work Scheme/Transport Schemes\n• Pension access (Ask your HR Manager for local pension information)\n• Development opportunities through our Dalata Academy to support your career journey\n• Staff appreciation Initiatives, fun team building activities and regular charity events\n\nYour Job:\n\n• Ensure that all rooms and common areas are cleaned to the Dalata standard.\n• Point out anything that needs fixing.\n• Be ready to help in other departments.\n\nWhat You’ll Need:\n\n• Having experience in cleaning and housekeeping is good, but it is not needed.\n• Friendly with customers\n• Pay attention to details.\n\nAbout Us\n\nDalata Hotel Group – We bring the heart of hospitality to every hotel we own and operate. We see our growth and expansion plans as a way of spreading our unique way of caring for our guests further around the world, bringing better experiences to more people. Currently, the Dalata difference can be felt at each of our hotels in Ireland, the UK, Germany the Netherlands, and we’ll keep expanding this further, focusing on key UK cities, Dublin and Continental Europe.\n\nHelping our people to grow and develop their careers is vitally important to us and is one of our highest priorities. We have many exciting and unique internal development programmes, each crafted to make sure our employees get the learning they need to be able to take the next step in their careers.\n\nDalata Hotel Group is an Inclusive Employer. We actively encourage people from all backgrounds and abilities to apply to be part of our team. However, we understand everyone's needs are different; therefore, if you require any accommodations with this application process, please highlight your needs when you are completing your application process.\n\nWelcome to Clayton Hotel Silver Springs where our famously personal way makes your time with us a little more special.\n\nOur 4-star hotel is nestled on expansive private grounds just 3km from Cork City. With complimentary parking, deluxe and luxurious rooms, as well as our on-site restaurant and bar, Clayton Hotel Silver Springs is the perfect place for your Cork getaway. Featuring Cork’s largest conference centre with a 1500-person capacity, we have everything you need for whether it’s business or pleasure you’re travelling for.",
+    "qualifications": [
+      "Hotel",
+      "Hotel public area cleaning",
+      "Bike to work scheme"
+    ],
+    "benefits": [
+      "Annual leave",
+      "Employee assistance program",
+      "Bike to work scheme"
+    ],
+    "isEnriched": true,
+    "url": "https://ie.talent.com/view?id=579726852329834202",
+    "sources": [
+      {
+        "name": "Talent.com",
+        "url": "https://ie.talent.com/view?id=579726852329834202"
+      },
+      {
+        "name": "Jobs.ie",
+        "url": "https://www.jobs.ie/job/accommodation-assistant/clayton-hotel-silver-springs-job108410522"
+      },
+      {
+        "name": "LinkedIn",
+        "url": "https://ie.linkedin.com/jobs/view/accommodation-assistant-at-dalata-hotel-group-4495410343"
+      },
+      {
+        "name": "SimplyHired.ie",
+        "url": "https://www.simplyhired.ie/job/Lq9roFd4zC5nEfMZlGZWyVyIVK9ECCc0YtbE3fZ_wXub1OxvkaxQYQ"
+      }
+    ],
+    "postedAt": "2026-12-02T19:19:34.000Z",
+    "firstSeenAt": "2026-12-06T18:09:46.852Z",
+    "recommendedCv": {
+      "id": "housekeeper",
+      "cvCode": "CV 03",
+      "label": "Housekeeper (Hotel/Arrumação)",
+      "cvFile": "CV_03_Housekeeper_PT.md",
+      "matchedKeywords": [
+        "housekeeping",
+        "accommodation assistant",
+        "accommodation assistant"
+      ]
+    },
+    "secondaryCv": null,
+    "alerts": [],
+    "specificRequirements": [],
+    "positives": [
+      "Part-time / Flexível",
+      "Temporária / Evento"
+    ],
+    "fitScore": 97,
+    "fitTier": "high",
+    "fitLabel": "Alta chance",
+    "isNewToday": false
+  },
+  {
     "id": "5f6cca34b4ab",
     "title": "Seasonal work in Cork city for outdoor christmas shop",
     "company": "Cork Farm",
@@ -102,11 +169,11 @@
   },
   {
     "id": "f5f44476ee19",
-    "title": "kitchen porter",
+    "title": "Kitchen Porter",
     "company": "JobsDoneDeal",
-    "rawLocation": "Cork, Ireland",
-    "locationLabel": "Cork",
-    "town": "cork",
+    "rawLocation": "Ballincollig, Cork, Ireland",
+    "locationLabel": "Ballincollig · Cork City",
+    "town": "ballincollig",
     "zone": "city",
     "salary": "€15.10 an hour",
     "contractType": "Full-time, Day shift, Part-time",
@@ -143,11 +210,11 @@
       "Bike to work scheme"
     ],
     "isEnriched": true,
-    "url": "https://ie.talent.com/view?id=636468215956970192",
+    "url": "https://ie.talent.com/view?id=633017488873752265",
     "sources": [
       {
         "name": "Talent.com",
-        "url": "https://ie.talent.com/view?id=636468215956970192"
+        "url": "https://ie.talent.com/view?id=633017488873752265"
       },
       {
         "name": "SimplyHired.ie",
@@ -665,73 +732,6 @@
     "isNewToday": false
   },
   {
-    "id": "64edd90ec540",
-    "title": "Accommodation Assistant",
-    "company": "Clayton Hotel Silver Springs",
-    "rawLocation": "Cork, County Cork",
-    "locationLabel": "Região de Cork",
-    "town": "cork",
-    "zone": "county",
-    "salary": "€ Not Disclosed",
-    "contractType": "part-time",
-    "schedule": "part-time",
-    "description": "Job Ref: DAL6754\n\nBranch: Clayton Hotel Silver Springs\n\nLocation: Clayton Hotel Silver Springs, Cork\n\nSalary/Benefits: Competitive Salary\n\nContract type: Casual\n\nHours: Part Time\n\nPosted date: 02/12/2026\n\nClosing date: 02/01/2027\n\nAccommodation Assistant\n\nStart your career at Dalata Hotel Group! We are looking for team members to join us on an exciting journey.\n\nYou will receive training through our Dalata Academy to help you learn important skills. You will also meet experienced team members who can help you grow.\n\nAt Dalata, we believe in promoting from within. If you work hard, you can have new opportunities in the future. Join us and be part of a friendly team!\n\nBenefits\n\n• Free employee meals on duty\n• 50% Off FB in all properties\n• €/£60 Employee rate on rooms for all Dalata owned hotels\n• 30% Off Friends Family rate\n• Extra annual leave day for every year worked (5 days to maximum of 5 days)\n• Employee Assistance Programme\n• Cycle to Work Scheme/Transport Schemes\n• Pension access (Ask your HR Manager for local pension information)\n• Development opportunities through our Dalata Academy to support your career journey\n• Staff appreciation Initiatives, fun team building activities and regular charity events\n\nYour Job:\n\n• Ensure that all rooms and common areas are cleaned to the Dalata standard.\n• Point out anything that needs fixing.\n• Be ready to help in other departments.\n\nWhat You’ll Need:\n\n• Having experience in cleaning and housekeeping is good, but it is not needed.\n• Friendly with customers\n• Pay attention to details.\n\nAbout Us\n\nDalata Hotel Group – We bring the heart of hospitality to every hotel we own and operate. We see our growth and expansion plans as a way of spreading our unique way of caring for our guests further around the world, bringing better experiences to more people. Currently, the Dalata difference can be felt at each of our hotels in Ireland, the UK, Germany the Netherlands, and we’ll keep expanding this further, focusing on key UK cities, Dublin and Continental Europe.\n\nHelping our people to grow and develop their careers is vitally important to us and is one of our highest priorities. We have many exciting and unique internal development programmes, each crafted to make sure our employees get the learning they need to be able to take the next step in their careers.\n\nDalata Hotel Group is an Inclusive Employer. We actively encourage people from all backgrounds and abilities to apply to be part of our team. However, we understand everyone's needs are different; therefore, if you require any accommodations with this application process, please highlight your needs when you are completing your application process.\n\nWelcome to Clayton Hotel Silver Springs where our famously personal way makes your time with us a little more special.\n\nOur 4-star hotel is nestled on expansive private grounds just 3km from Cork City. With complimentary parking, deluxe and luxurious rooms, as well as our on-site restaurant and bar, Clayton Hotel Silver Springs is the perfect place for your Cork getaway. Featuring Cork’s largest conference centre with a 1500-person capacity, we have everything you need for whether it’s business or pleasure you’re travelling for.",
-    "qualifications": [
-      "Hotel",
-      "Hotel public area cleaning",
-      "Bike to work scheme"
-    ],
-    "benefits": [
-      "Annual leave",
-      "Employee assistance program",
-      "Bike to work scheme"
-    ],
-    "isEnriched": true,
-    "url": "https://www.jobs.ie/job/accommodation-assistant/clayton-hotel-silver-springs-job108410522",
-    "sources": [
-      {
-        "name": "Jobs.ie",
-        "url": "https://www.jobs.ie/job/accommodation-assistant/clayton-hotel-silver-springs-job108410522"
-      },
-      {
-        "name": "Talent.com",
-        "url": "https://ie.talent.com/view?id=579726852329834202"
-      },
-      {
-        "name": "LinkedIn",
-        "url": "https://ie.linkedin.com/jobs/view/accommodation-assistant-at-dalata-hotel-group-4495410343"
-      },
-      {
-        "name": "SimplyHired.ie",
-        "url": "https://www.simplyhired.ie/job/Lq9roFd4zC5nEfMZlGZWyVyIVK9ECCc0YtbE3fZ_wXub1OxvkaxQYQ"
-      }
-    ],
-    "postedAt": "2026-12-02T19:19:34.000Z",
-    "firstSeenAt": "2026-12-06T18:09:46.852Z",
-    "recommendedCv": {
-      "id": "housekeeper",
-      "cvCode": "CV 03",
-      "label": "Housekeeper (Hotel/Arrumação)",
-      "cvFile": "CV_03_Housekeeper_PT.md",
-      "matchedKeywords": [
-        "housekeeping",
-        "accommodation assistant",
-        "accommodation assistant"
-      ]
-    },
-    "secondaryCv": null,
-    "alerts": [],
-    "specificRequirements": [],
-    "positives": [
-      "Part-time / Flexível",
-      "Temporária / Evento"
-    ],
-    "fitScore": 89,
-    "fitTier": "high",
-    "fitLabel": "Alta chance",
-    "isNewToday": false
-  },
-  {
     "id": "e7b4e03b4c14",
     "title": "Kitchen Porter/Kitchen Assistant",
     "company": "Sage",
@@ -856,58 +856,14 @@
     "id": "75643b25191e",
     "title": "Deli Assistant",
     "company": "Applegreen",
-    "rawLocation": "Bandon, County Cork, Ireland",
-    "locationLabel": "Bandon · Região de Cork",
-    "town": "bandon",
+    "rawLocation": "Hollyhill, County Cork, Ireland",
+    "locationLabel": "Região de Cork",
+    "town": "cork",
     "zone": "county",
     "salary": "",
     "contractType": "Full-time",
     "schedule": "flexible",
     "description": "Deli Team Member - Applegreen Hollyhill\n\nAs a Bakewell Team Member at Applegreen, you will be a crucial part of our front-line operations.\n\nIf you’re looking for a fulfilling role where you can make a difference every day and build lasting relationships, we’d love to hear from you! Apply now to join the Applegreen family and become part of a company that values community, teamwork, our customers.\n\n• Full flexibility required\n\nWhat will I be doing as a Bakewell Team Member at Applegreen?\n\n• Support day to day operations of the business.\n• Ensure shop floor is clean and tidy.\n• Ensure all food safety policies are met.\n• Food preparation.\n• Follow and enforce Bakewell manual training contents.\n• Stock control and management.\n• Create the best food experience possible for customers.\n• Work closely with management to achieve weekly and quarterly targets.\n\nWhy Should I join the Applegreen Team?\n\nBenefits\n\n• All colleagues are eligible for a discount, allowing exclusive discounts on Bakewell Deli foods and hot drinks.\n• Bike to work scheme (available after 6 months of service).\n• HSF Health Plans schemes for healthcare expenses including dental, optical and many more.\n• Wellbeing platform with micro-modules and articles to support your mental health and wellbeing. In addition, our Employee Assistance Programme is a free confidential counselling service which offers support on personal, family, work, and money matters.\n• Flexible schedules.\n• Company pension scheme.\n• Exclusive offers on broadband and mobile plans.\n• Refer a friend scheme.\n• Development opportunities through a variety of online and classroom-based learning delivered by inhouse and external industry experts.\n\nAn Applegreen Bakewell Team Member would ideally:\n\n• Have a can-do attitude who has strong communication skills and enjoys interacting with customers.\n• Ability to work well with colleagues, contributing to a positive team environment.\n• Enjoy working in a fast-paced environment.\n• Willingness to learn and adapt to new tasks.\n\nINDHP",
-    "qualifications": [],
-    "benefits": [],
-    "isEnriched": true,
-    "url": "https://ie.linkedin.com/jobs/view/deli-assistant-at-applegreen-4497102101",
-    "sources": [
-      {
-        "name": "LinkedIn",
-        "url": "https://ie.linkedin.com/jobs/view/deli-assistant-at-applegreen-4497102101"
-      }
-    ],
-    "postedAt": "2026-12-03T00:00:00.000Z",
-    "firstSeenAt": "2026-12-06T18:10:39.274Z",
-    "recommendedCv": {
-      "id": "kitchen-porter",
-      "cvCode": "CV 02",
-      "label": "Kitchen Porter (Cozinha/Pratos)",
-      "cvFile": "CV_02_Kitchen_Porter_PT.md",
-      "matchedKeywords": [
-        "deli assistant"
-      ]
-    },
-    "secondaryCv": null,
-    "alerts": [],
-    "specificRequirements": [],
-    "positives": [
-      "Part-time / Flexível"
-    ],
-    "fitScore": 85,
-    "fitTier": "high",
-    "fitLabel": "Alta chance",
-    "isNewToday": false
-  },
-  {
-    "id": "5e66bc35607e",
-    "title": "Deli Assistant",
-    "company": "Applegreen Stores",
-    "rawLocation": "Hollyhill, County Cork, IE",
-    "locationLabel": "Região de Cork",
-    "town": "cork",
-    "zone": "county",
-    "salary": "",
-    "contractType": "Permanent, Part-time",
-    "schedule": "part-time",
-    "description": "Deli Team Member - Applegreen Hollyhill\n\nAs a Bakewell Team Member at Applegreen, you will be a crucial part of our front-line operations.\n\nIf youre looking for a fulfilling role where you can make a difference every day and build lasting relationships, wed love to hear from you! Apply now to join the Applegreen family and become part of a company that values community, teamwork, our customers.\n\n• Full flexibility required\n\nWhat will I be doing as a Bakewell Team Member at Applegreen?\n\n• Support day to day operations of the business.\n• Ensure shop floor is clean and tidy.\n• Ensure all food safety policies are met.\n• Food preparation.\n• Follow and enforce Bakewell manual training contents.\n• Stock control and management.\n• Create the best food experience possible for customers.\n• Work closely with management to achieve weekly and quarterly targets.\n\nWhy Should I join the Applegreen Team?\n\nBenefits\n\n• All colleagues are eligible for a discount, allowing exclusive discounts on Bakewell Deli foods and hot drinks.\n• Bike to work scheme (available after 6 months of service).\n• HSF Health Plans schemes for healthcare expenses including dental, optical and many more.\n• Wellbeing platform with micro-modules and articles to support your mental health and wellbeing. In addition, our Employee Assistance Programme is a free confidential counselling service which offers support on personal, family, work, and money matters.\n• Flexible schedules.\n• Company pension scheme.\n• Exclusive offers on broadband and mobile plans.\n• Refer a friend scheme.\n• Development opportunities through a variety of online and classroom-based learning delivered by inhouse and external industry experts.\n\nAn Applegreen Bakewell Team Member would ideally:\n\n• Have a can-do attitude who has strong communication skills and enjoys interacting with customers.\n• Ability to work well with colleagues, contributing to a positive team environment.\n• Enjoy working in a fast-paced environment.\n• Willingness to learn and adapt to new tasks.\n\nINDHP",
     "qualifications": [
       "Food production",
       "Customer communication",
@@ -927,19 +883,23 @@
       "Referral programme"
     ],
     "isEnriched": true,
-    "url": "https://ie.talent.com/view?id=648560620437515137",
+    "url": "https://ie.talent.com/view?id=648560599614368641",
     "sources": [
       {
         "name": "Talent.com",
-        "url": "https://ie.talent.com/view?id=648560620437515137"
+        "url": "https://ie.talent.com/view?id=648560599614368641"
+      },
+      {
+        "name": "LinkedIn",
+        "url": "https://ie.linkedin.com/jobs/view/deli-assistant-at-applegreen-4497102101"
       },
       {
         "name": "SimplyHired.ie",
         "url": "https://www.simplyhired.ie/job/5_KfGbxEdI4gt1OeURXTJKWnWrgaIwHmgJFbXER3uY498-5cIzmLiA"
       }
     ],
-    "postedAt": "2026-12-02T18:33:01.000Z",
-    "firstSeenAt": "2026-12-06T18:10:10.836Z",
+    "postedAt": "2026-12-03T00:00:00.000Z",
+    "firstSeenAt": "2026-12-06T18:10:39.274Z",
     "recommendedCv": {
       "id": "kitchen-porter",
       "cvCode": "CV 02",
@@ -1021,6 +981,71 @@
     "isNewToday": false
   },
   {
+    "id": "e2ef1e3a11c0",
+    "title": "Kitchen Porter",
+    "company": "Parkway Hotel",
+    "rawLocation": "Dunmanway South",
+    "locationLabel": "Dunmanway · Região de Cork",
+    "town": "dunmanway",
+    "zone": "county",
+    "salary": "€32,240 per annum",
+    "contractType": "FULL_TIME",
+    "schedule": "flexible",
+    "description": "Kitchen Porter\n\nLocation: Dunmanway, Co. Cork\nSalary: Starting from €32,240 per year\nHours: Minimum 40 hours per week (extra hours available at the standard rate)\nStart Date: Immediate start available\n\nAbout the Job\n\nWe are looking for a reliable, hardworking Kitchen Porter to join our busy hotel kitchen team. This is a hands-on, physical kitchen cleaning role, you will be doing a lot of heavy lifting, moving stock, and keeping the back-of-house areas spotless. You need to be comfortable working alongside the chefs and kitchen team during busy service as well as getting on with things on your own unsupervised.\n\nShifts & Hours\n\n• We guarantee a minimum of 40 hours per week, worked across 4 or 5 days depending on hotel business and staff holidays.\n• Extra hours are regularly available and paid at your standard hourly rate. Occasionally a 6th day may be required during busy periods, with every hour worked paid in full.\n• Shifts are a mix of late and night hours, ranging from 2:00 PM – 12:00 AM up to 6:00 PM – 4:00 AM.\n\nWhat You’ll Be Doing\n\n• Washing pots, pans, utensils, plates, and kitchen equipment using commercial dishwashers and sinks.\n• Deep-cleaning kitchen surfaces, floors, walls, and storage areas.\n• Heavy lifting and moving of deliveries, crates, bins, and kitchen equipment.\n• Emptying bins and managing waste and recycling properly.\n• Unloading hotel deliveries, putting stock away, and rotating supplies.\n• Following food safety and hygiene rules.\n\nWhat We’re Looking For\n\n• Self-motivated: Able to work on your own without someone constantly watching over you, while also mucking in with the rest of the team when it gets busy.\n• Communication: A decent level of spoken and written English so you can understand instructions and work safely with the team.\n• Reliability & Eligibility: Punctual, flexible with late-night shifts and weekends, and holding valid permission to work full-time in Ireland.\n• Previous hotel or kitchen experience is a plus, though we will show you the ropes if you have a good work ethic.\n\nWhat We Offer\n\n• Starting salary of €32,240 with guaranteed 40 hours and paid overtime available.\n• Subsidised staff accommodation available at €100 per week (plus a shared split of electricity and waste bills).\n• Immediate start available for the right candidate.\n• Free meal on shift.\n• Free on-site parking\n• Training and progression opportunities, including HACCP food safety certification and manual handling training.\n\nBenefits:\nMeal Allowance / Canteen Parking Housing Allowance / Accommodation",
+    "qualifications": [],
+    "benefits": [],
+    "isEnriched": true,
+    "url": "https://www.jobs.ie/job/kitchen-porter/parkway-hotel-job108467039",
+    "sources": [
+      {
+        "name": "Jobs.ie",
+        "url": "https://www.jobs.ie/job/kitchen-porter/parkway-hotel-job108467039"
+      }
+    ],
+    "postedAt": "2026-12-15T09:55:55.707Z",
+    "firstSeenAt": "2026-12-15T12:07:10.773Z",
+    "recommendedCv": {
+      "id": "kitchen-porter",
+      "cvCode": "CV 02",
+      "label": "Kitchen Porter (Cozinha/Pratos)",
+      "cvFile": "CV_02_Kitchen_Porter_PT.md",
+      "matchedKeywords": [
+        "kitchen porter"
+      ]
+    },
+    "secondaryCv": {
+      "id": "housekeeper",
+      "cvCode": "CV 03",
+      "label": "Housekeeper (Hotel/Arrumação)"
+    },
+    "alerts": [
+      {
+        "id": "certificate",
+        "level": "medium",
+        "label": "Requisito específico: HACCP / Higiene Alimentar",
+        "detail": "A vaga menciona um requisito ou curso específico: HACCP / Higiene Alimentar."
+      },
+      {
+        "id": "manual-handling",
+        "level": "info",
+        "label": "Pede Manual Handling (curso rápido)",
+        "detail": "É um curso curto e comum na Irlanda que dá para fazer online em poucas horas."
+      }
+    ],
+    "specificRequirements": [
+      "HACCP / Higiene Alimentar"
+    ],
+    "positives": [
+      "Part-time / Flexível",
+      "Início imediato",
+      "Fins de semana / Turnos"
+    ],
+    "fitScore": 82,
+    "fitTier": "high",
+    "fitLabel": "Alta chance",
+    "isNewToday": true
+  },
+  {
     "id": "d16d772fe4f6",
     "title": "Part Time Cleaning Operative, Passage West , Cork",
     "company": "Derrycourt Cleaning Specialists",
@@ -1091,6 +1116,73 @@
     "fitTier": "high",
     "fitLabel": "Alta chance",
     "isNewToday": false
+  },
+  {
+    "id": "04983d8f3f72",
+    "title": "Cleaning operative",
+    "company": "Grosvenor",
+    "rawLocation": "Mahon Retail park.Co.Cork, Mahon Retail park.Co.Cork",
+    "locationLabel": "Mahon · Cork City",
+    "town": "mahon",
+    "zone": "city",
+    "salary": "€14.80 an hour",
+    "contractType": "Part-time",
+    "schedule": "part-time",
+    "description": "Location: Ballincollig,Co.Cork\n\nJob Type: Part - time cover position until 10/01/27\n\nHourly Rate: € 14.80 per hour\n\nStart Date: Immediately\n\nDays Required: Monday to Saturday\n\nHours : 1.5 hour /day\n\nGrosvenor Services\n\nIn line with section 8 of the asylum and immigration act 1996, no individual will be employed by Grosvenor Services unless they can provide original documents that prove their nationality and eligibility to work in the UK this applies to all job applicants.\n\nPlease note all successful applicants will have access to their employee portal to view and print their payslips as we follow a \"paperless\" policy within our company.\n\nGrosvenor Services is an Equal Opportunities Employer\n\nGrosvenor Security\n\nIn line with section 8 of the asylum and immigration act 1996, no individual will be employed by Grosvenor Security unless they can provide original documents that prove their nationality and eligibility to work in the UK this applies to all job applicants.\n\nPlease note all successful applicants will have access to their employee portal to view and print their payslips as we follow a \"paperless\" policy within our company.\n\nGrosvenor Security is an Equal Opportunities Employer.\n\nAbout the Role\n\nWe are seeking a reliable Cleaning Operator to join our team in Ballincollig. This is a permanent part time position which is ideal for individuals who take pride in maintaining a clean environment and enjoy working professionally. The role will be available starting immediately.\n\nKey Responsibilities\n\nMaintain cleanliness and hygiene in designated areas of the facility.\n\nPerform cleaning tasks such as dusting, mopping, vacuuming, and sanitizing surfaces.\n\nEnsure all cleaning supplies are stocked and report any shortages to the supervisor.\n\nWork independently while adhering to health and safety standards.\n\nMaintain a professional demeanour while interacting with staff and visitors.\n\nRequirements\n\nPrevious cleaning experience is preferred but not essential.\n\nStrong attention to detail and a commitment to maintaining a clean environment.\n\nAbility to work independently and manage time effectively.\n\nGood communication skills and a proactive approach to teamwork.\n\nWhy Join Us?\n\nCompetitive Pay: Earn €14.80 per hour.\n\nSupportive Team Environment: Join a friendly team that values your contributions and promotes a positive atmosphere.\n\nOpportunity for Growth: Gain experience and develop skills in a role that offers potential for advancement.\n\nIf you're ready to contribute to a clean and welcoming environment , apply now! Join our team and be a part of a workplace that values cleanliness and professionalism. We look forward to welcoming you",
+    "qualifications": [
+      "Communication skills",
+      "Sanitising surfaces",
+      "Mops",
+      "Stocking",
+      "Vacuum cleaners",
+      "Permanent"
+    ],
+    "benefits": [],
+    "isEnriched": true,
+    "url": "https://ie.talent.com/view?id=649998409686656726",
+    "sources": [
+      {
+        "name": "Talent.com",
+        "url": "https://ie.talent.com/view?id=649998409686656726"
+      },
+      {
+        "name": "LinkedIn",
+        "url": "https://ie.linkedin.com/jobs/view/cleaning-operative-at-grosvenor-services-4497547088"
+      },
+      {
+        "name": "SimplyHired.ie",
+        "url": "https://www.simplyhired.ie/job/C_w0n1ptFrboIJK6fIRp_HoL5GiqTaDfKC50uBTq4CEkpcXH8V3kgQ"
+      }
+    ],
+    "postedAt": "2026-12-14T19:12:39.000Z",
+    "firstSeenAt": "2026-12-06T18:10:10.823Z",
+    "recommendedCv": {
+      "id": "cleaner",
+      "cvCode": "CV 01",
+      "label": "Cleaner (Limpeza)",
+      "cvFile": "CV_01_Cleaner_General_Cleaner_PT.md",
+      "matchedKeywords": [
+        "cleaning",
+        "hygiene"
+      ]
+    },
+    "secondaryCv": null,
+    "alerts": [
+      {
+        "id": "experience",
+        "level": "medium",
+        "label": "Pede muita experiência",
+        "detail": "Pede vários anos de experiência ou função de liderança."
+      }
+    ],
+    "specificRequirements": [],
+    "positives": [
+      "Part-time / Flexível"
+    ],
+    "fitScore": 79,
+    "fitTier": "high",
+    "fitLabel": "Alta chance",
+    "isNewToday": true
   },
   {
     "id": "60aa1de1d8a9",
@@ -1523,73 +1615,6 @@
     "isNewToday": false
   },
   {
-    "id": "04983d8f3f72",
-    "title": "Cleaning operative",
-    "company": "Grosvenor Services",
-    "rawLocation": "Midleton, County Cork, Ireland",
-    "locationLabel": "Midleton · Região de Cork",
-    "town": "midleton",
-    "zone": "county",
-    "salary": "€14.80 an hour",
-    "contractType": "Part-time",
-    "schedule": "part-time",
-    "description": "Location: Ballincollig,Co.Cork\n\nJob Type: Part - time cover position until 10/01/27\n\nHourly Rate: € 14.80 per hour\n\nStart Date: Immediately\n\nDays Required: Monday to Saturday\n\nHours : 1.5 hour /day\n\nGrosvenor Services\n\nIn line with section 8 of the asylum and immigration act 1996, no individual will be employed by Grosvenor Services unless they can provide original documents that prove their nationality and eligibility to work in the UK this applies to all job applicants.\n\nPlease note all successful applicants will have access to their employee portal to view and print their payslips as we follow a \"paperless\" policy within our company.\n\nGrosvenor Services is an Equal Opportunities Employer\n\nGrosvenor Security\n\nIn line with section 8 of the asylum and immigration act 1996, no individual will be employed by Grosvenor Security unless they can provide original documents that prove their nationality and eligibility to work in the UK this applies to all job applicants.\n\nPlease note all successful applicants will have access to their employee portal to view and print their payslips as we follow a \"paperless\" policy within our company.\n\nGrosvenor Security is an Equal Opportunities Employer.\n\nAbout the Role\n\nWe are seeking a reliable Cleaning Operator to join our team in Ballincollig. This is a permanent part time position which is ideal for individuals who take pride in maintaining a clean environment and enjoy working professionally. The role will be available starting immediately.\n\nKey Responsibilities\n\nMaintain cleanliness and hygiene in designated areas of the facility.\n\nPerform cleaning tasks such as dusting, mopping, vacuuming, and sanitizing surfaces.\n\nEnsure all cleaning supplies are stocked and report any shortages to the supervisor.\n\nWork independently while adhering to health and safety standards.\n\nMaintain a professional demeanour while interacting with staff and visitors.\n\nRequirements\n\nPrevious cleaning experience is preferred but not essential.\n\nStrong attention to detail and a commitment to maintaining a clean environment.\n\nAbility to work independently and manage time effectively.\n\nGood communication skills and a proactive approach to teamwork.\n\nWhy Join Us?\n\nCompetitive Pay: Earn €14.80 per hour.\n\nSupportive Team Environment: Join a friendly team that values your contributions and promotes a positive atmosphere.\n\nOpportunity for Growth: Gain experience and develop skills in a role that offers potential for advancement.\n\nIf you're ready to contribute to a clean and welcoming environment , apply now! Join our team and be a part of a workplace that values cleanliness and professionalism. We look forward to welcoming you",
-    "qualifications": [
-      "Communication skills",
-      "Sanitising surfaces",
-      "Mops",
-      "Stocking",
-      "Vacuum cleaners",
-      "Permanent"
-    ],
-    "benefits": [],
-    "isEnriched": true,
-    "url": "https://ie.linkedin.com/jobs/view/cleaning-operative-at-grosvenor-services-4497547088",
-    "sources": [
-      {
-        "name": "LinkedIn",
-        "url": "https://ie.linkedin.com/jobs/view/cleaning-operative-at-grosvenor-services-4497547088"
-      },
-      {
-        "name": "SimplyHired.ie",
-        "url": "https://www.simplyhired.ie/job/C_w0n1ptFrboIJK6fIRp_HoL5GiqTaDfKC50uBTq4CEkpcXH8V3kgQ"
-      },
-      {
-        "name": "Talent.com",
-        "url": "https://ie.talent.com/view?id=648819828181306445"
-      }
-    ],
-    "postedAt": "2026-12-04T14:21:29.609Z",
-    "firstSeenAt": "2026-12-06T18:10:10.823Z",
-    "recommendedCv": {
-      "id": "cleaner",
-      "cvCode": "CV 01",
-      "label": "Cleaner (Limpeza)",
-      "cvFile": "CV_01_Cleaner_General_Cleaner_PT.md",
-      "matchedKeywords": [
-        "cleaning",
-        "hygiene"
-      ]
-    },
-    "secondaryCv": null,
-    "alerts": [
-      {
-        "id": "experience",
-        "level": "medium",
-        "label": "Pede muita experiência",
-        "detail": "Pede vários anos de experiência ou função de liderança."
-      }
-    ],
-    "specificRequirements": [],
-    "positives": [
-      "Part-time / Flexível"
-    ],
-    "fitScore": 71,
-    "fitTier": "medium",
-    "fitLabel": "Boa chance",
-    "isNewToday": false
-  },
-  {
     "id": "839cbb056dab",
     "title": "Night Cleaner",
     "company": "Carrigaline Court Hotel",
@@ -1857,69 +1882,6 @@
       "Part-time / Flexível",
       "Fins de semana / Turnos",
       "Temporária / Evento"
-    ],
-    "fitScore": 65,
-    "fitTier": "medium",
-    "fitLabel": "Boa chance",
-    "isNewToday": false
-  },
-  {
-    "id": "4b61ebbf3899",
-    "title": "Kitchen Porter",
-    "company": "Parlour Coffee",
-    "rawLocation": "Blackrock",
-    "locationLabel": "Blackrock · Cork City",
-    "town": "blackrock",
-    "zone": "city",
-    "salary": "€30,000 - €35,000 per annum",
-    "contractType": "FULL_TIME",
-    "schedule": "full-time",
-    "description": "Full Time Position - FIG Blackrock\n\nImmediate Start\n\nMust be available for full time hours with daytime availability.\n\nKitchen Porter with 2 years experience required for busy Cafe/Restaurant. Good hours, good tips and staff meals.\n\nGreat friendly kitchen environment.\n\nSkills:\nDishwashing cleaning Deep cleaning HACCP Punctuality\n\nBenefits:\nTips Staff Meals",
-    "qualifications": [],
-    "benefits": [],
-    "isEnriched": true,
-    "url": "https://www.jobs.ie/job/kitchen-porter/parlour-coffee-job108403018",
-    "sources": [
-      {
-        "name": "Jobs.ie",
-        "url": "https://www.jobs.ie/job/kitchen-porter/parlour-coffee-job108403018"
-      }
-    ],
-    "postedAt": "2026-12-01T11:56:52.553Z",
-    "firstSeenAt": "2026-12-06T18:09:46.854Z",
-    "recommendedCv": {
-      "id": "kitchen-porter",
-      "cvCode": "CV 02",
-      "label": "Kitchen Porter (Cozinha/Pratos)",
-      "cvFile": "CV_02_Kitchen_Porter_PT.md",
-      "matchedKeywords": [
-        "kitchen porter"
-      ]
-    },
-    "secondaryCv": {
-      "id": "housekeeper",
-      "cvCode": "CV 03",
-      "label": "Housekeeper (Hotel/Arrumação)"
-    },
-    "alerts": [
-      {
-        "id": "full-time-only",
-        "level": "medium",
-        "label": "Aparece como Full-time",
-        "detail": "Verifique se aceitam estudante ou se o horário bate com o seu."
-      },
-      {
-        "id": "certificate",
-        "level": "medium",
-        "label": "Requisito específico: HACCP / Higiene Alimentar",
-        "detail": "A vaga menciona um requisito ou curso específico: HACCP / Higiene Alimentar."
-      }
-    ],
-    "specificRequirements": [
-      "HACCP / Higiene Alimentar"
-    ],
-    "positives": [
-      "Início imediato"
     ],
     "fitScore": 65,
     "fitTier": "medium",
@@ -2276,97 +2238,6 @@
     "positives": [
       "Part-time / Flexível",
       "Treinamento incluso",
-      "Fins de semana / Turnos"
-    ],
-    "fitScore": 56,
-    "fitTier": "medium",
-    "fitLabel": "Boa chance",
-    "isNewToday": false
-  },
-  {
-    "id": "5276b4606abf",
-    "title": "Full Time Cleaner",
-    "company": "Leisureworld",
-    "rawLocation": "Cork, County Cork",
-    "locationLabel": "Região de Cork",
-    "town": "cork",
-    "zone": "county",
-    "salary": "€14.15 an hour",
-    "contractType": "Permanent, Full-time",
-    "schedule": "full-time",
-    "description": "Position available in our LeisureWorld Bishopstown site\n\nRoster will include morning, evening and weekend shifts.\n\nPurpose of Role\n\nThe key function of this role is to ensure the building, facility and grounds at LeisureWorld are maintained to a high standard at all times.\n\nThe Company\n\nLeisureWorld is an Irish owned company founded in 1997 with the purpose of operating and managing local authority leisure centres throughout Cork City.\n\nWe operate three leisure centres at Bishopstown, Churchfield, Douglas, one golf course at Mahon and one arts & heritage visitor centre at St Peter’s Church in Cork City. We provide fully equipped gyms, excellent pool facilities, fitness studios and all weather pitches. Our golf facility is located in a picturesque location with exceptional putting greens. St Peters Church dates back to the 12th century and now serves as a multidisciplinary arts centre on one of the city’s oldest building on the city’s most historic streets. Our centres are the perfect place for a family day out; to keep fit; to meet new friends; or just to relax and unwind. We aim to make a positive impact on individuals, the communities in which they live and the city as a whole.\n\nBenefits:\n\n• Family Membership for you and your family – Max numbers apply\n• Reduced golf fees at Mahon Golf Course\n• 50% Discount on Kids Swimming Lessons for the child allocated to your family membership (when applicable)\n• 50% Discount on Kids camps (when applicable)\n• Pitch Bookings are Free off Peak / Free Peak if not in use by Customer\n• Career promotions – opportunities to be promoted within the company\n• Development courses to aid career progression\n• Save money with our cycle to work scheme applicable after 1-year full employment.\n• Plan for your future with access to the companies PRSA Pension scheme\n• Health & Wellness Policy\n• Free Parking with the exception of St Peters\n• Employee ‘Thank you’ lunches\n• Employee Social events\n• Additional bonus day (Good Friday)\n\nThe Duties - Key Responsibilities:\n\n· Adhere to the companies NOP (Normal Operating Procedures)/EAP Emergency Action Plan)\n\n· Health & Safety Policy compliance\n\n· Upkeep of all cleaning equipment and report any equipment defect to the Manager on duty.\n\n· Proactively identify and report and potential hazards and incidents, to prevent any risks to customers and/or colleagues.\n\n· Adhere to all facility policies, rules and regulations when on shift\n\n· Responsible for the safe handling, transportation and storage of centre equipment\n\n· Assist in the setting up and dismantling of equipment for different activities and events, when required\n\n· Undertake daily cleaning tasks of the facility in order to maintain to a high standard of cleanliness throughout the building\n\n· Complete checks & logs whilst carrying out duties\n\n· You may be required to complete other departmental duties assigned to you as necessary\n\n· Complete additional duties assigned by Management\n\n· Demonstrate excellent customer service care skills at all times\n\n· Dealing with customers in a friendly, polite and professional manner\n\n· Adhere to the Culture and Values of LeisureWorld\n\n· Participate and successfully complete regular in-house training sessions including manual handing, child protection, chemical awareness, equipment.\n\n· You will be required to actively assist the Duty Manager in training and mentoring new employees\n\nThe Person:\n\nThe successful candidate will possess the following skills, experience and competencies.\n\n· Patience, empathy and a genuine desire to help others.\n\n· The ability to build and maintain effective working relationships.\n\nEssential\n\n· Previous experience in a similar role\n\n· Cleaning/Caretaker experience\n\n· Adequate level of fitness\n\n· Flexible with hours including mornings, evenings and weekends.\n\nThe selection process may include short-listing of candidates and will be based on the requirements of the position. It is important that you provide a detailed and accurate account of where you believe your skills and experience meet the requirements for the position.\n\nISSUED BY THE HR DEPARTMENT AT LW MANAGEMENT\n\nApplicants must have the legal right to live and work in Ireland.\n\nWe are an equal opportunities employer.\n\nPay: €14.15 per hour\n\nExpected hours: 39.0 per week\n\nBenefits:\n\n• Bike to work scheme\n• Employee discount\n• Gym membership\n• On-site gym\n• On-site parking\n\nApplication question(s):\n\n• What days of the week are you available to work?\n\nExperience:\n\n• Cleaning: 1 year (required)\n\nWork authorisation:\n\n• Ireland (required)\n\nWork Location: In person",
-    "qualifications": [
-      "Maintenance",
-      "No degree",
-      "Mentoring",
-      "Cleaning",
-      "In-person",
-      "Risk identification",
-      "Customer communication",
-      "Workplace hazard reporting",
-      "Permanent",
-      "Coaching",
-      "Mentoring junior staff",
-      "In-person customer service",
-      "Groundskeeping",
-      "Manual handling protocols",
-      "Bike to work scheme",
-      "On-site gym",
-      "Staff training",
-      "Leisure centre",
-      "Relationship management",
-      "Accident reporting",
-      "Commercial cleaning",
-      "Hazard identification",
-      "On-site parking"
-    ],
-    "benefits": [
-      "Free parking",
-      "Employee assistance program",
-      "Employee discount",
-      "Gym membership",
-      "Bike to work scheme",
-      "On-site gym",
-      "On-site parking"
-    ],
-    "isEnriched": true,
-    "url": "https://www.simplyhired.ie/job/x2IvR8_zkQFXvPmdBNHT2R-zRjX8Eadi0HoJV3MNl5DjRVgDCJSX5A",
-    "sources": [
-      {
-        "name": "SimplyHired.ie",
-        "url": "https://www.simplyhired.ie/job/x2IvR8_zkQFXvPmdBNHT2R-zRjX8Eadi0HoJV3MNl5DjRVgDCJSX5A"
-      }
-    ],
-    "postedAt": "2026-12-01T10:59:40.632Z",
-    "firstSeenAt": "2026-12-06T18:10:10.831Z",
-    "recommendedCv": {
-      "id": "cleaner",
-      "cvCode": "CV 01",
-      "label": "Cleaner (Limpeza)",
-      "cvFile": "CV_01_Cleaner_General_Cleaner_PT.md",
-      "matchedKeywords": [
-        "cleaner",
-        "cleaning",
-        "facilities"
-      ]
-    },
-    "secondaryCv": null,
-    "alerts": [
-      {
-        "id": "full-time-only",
-        "level": "medium",
-        "label": "Aparece como Full-time",
-        "detail": "Verifique se aceitam estudante ou se o horário bate com o seu."
-      },
-      {
-        "id": "manual-handling",
-        "level": "info",
-        "label": "Pede Manual Handling (curso rápido)",
-        "detail": "É um curso curto e comum na Irlanda que dá para fazer online em poucas horas."
-      }
-    ],
-    "specificRequirements": [],
-    "positives": [
       "Fins de semana / Turnos"
     ],
     "fitScore": 56,
@@ -3003,107 +2874,6 @@
     "specificRequirements": [],
     "positives": [],
     "fitScore": 14,
-    "fitTier": "low",
-    "fitLabel": "Ver requisitos",
-    "isNewToday": false
-  },
-  {
-    "id": "6b85fc1bf901",
-    "title": "Warehouse Operative - Builders Providers",
-    "company": "Elite Talent Hub",
-    "rawLocation": "County Cork",
-    "locationLabel": "Região de Cork",
-    "town": "cork",
-    "zone": "county",
-    "salary": "€28,000–€32,000 a year",
-    "contractType": "Permanent",
-    "schedule": "full-time",
-    "description": "Warehouse Operative / Forklift Driver - Cork\n\nElite Talent Hub is a specialist in permanent staffing solutions for clients both nationally and internationally.\n\nAbout the Role:\n\nOur client, a well-established supply and distribution company in Cork, is looking for a Warehouse Operative / Forklift Driver to join their busy warehouse team on a permanent, full-time basis. This role suits someone with a proactive attitude and a willingness to learn - full on-the-job training is provided, with genuine development and upskilling opportunities.\n\nKey Responsibilities:\n\n• Pick orders accurately and pack and wrap them for dispatch to company protocols\n• Check all orders before dispatch and report any issues such as duplicates or shortages, ensuring order, invoice and goods match\n• Check in deliveries and highlight any issues\n• Check the courier manifest to confirm the correct number of boxes, pallets, returns and any changes\n• Load and unload vehicles and move and store products in the correct areas\n• Carry out stock counts and put away stock and orders in allocated areas\n• Deal with colleagues, customers and hauliers in a proactive, engaging and helpful manner\n• Maintain and keep the work area tidy and adhere to all health and safety requirements\n• Report issues or concerns to the supervisor and carry out other tasks as assigned by the manager\n\nRequirements:\n\n• Forklift licence desired - multi-directional forklift experience an advantage but not essential\n• Full driving licence\n• Good communication skills and enjoy a warehouse environment and dealing with customers\n• Attention to detail and a quality focus\n• Availability to work overtime as required\n\nWhat's on Offer:\n\n• Salary up to EUR 32,000 per year, depending on experience (DOE)\n• Paid overtime when required\n• Pension plan\n• Development and upskilling opportunities\n• Health and wellbeing support\n• On-site parking\n\nAll applications are treated in strict confidence. The client's name will be shared with suitable candidates at interview stage.\n\n#INDETH-BE",
-    "qualifications": [
-      "Customer service",
-      "Forklift",
-      "Quality control",
-      "Warehouse",
-      "Communication skills",
-      "Customer communication",
-      "Permanent",
-      "Packing",
-      "Stock auditing",
-      "Forklift Licence",
-      "Put-away",
-      "Client communication",
-      "Organising storage areas",
-      "Packaging",
-      "Receiving shipments",
-      "Customer engagement",
-      "Quality inspection",
-      "Incoming goods inspection",
-      "Document review",
-      "Materials handling",
-      "Picking & packing",
-      "Documentation review",
-      "Order picker",
-      "Load & unload",
-      "On-site parking"
-    ],
-    "benefits": [
-      "On-site parking"
-    ],
-    "isEnriched": true,
-    "url": "https://www.simplyhired.ie/job/86oMEAaQLeACf3sm8KvaAiLaz5rc5EgkDk1I3Elb4ct7oV8wOTsgEQ",
-    "sources": [
-      {
-        "name": "SimplyHired.ie",
-        "url": "https://www.simplyhired.ie/job/86oMEAaQLeACf3sm8KvaAiLaz5rc5EgkDk1I3Elb4ct7oV8wOTsgEQ"
-      }
-    ],
-    "postedAt": "2026-12-01T12:01:31.792Z",
-    "firstSeenAt": "2026-12-06T18:10:10.835Z",
-    "recommendedCv": {
-      "id": "warehouse",
-      "cvCode": "CV 04",
-      "label": "Warehouse / Estoque",
-      "cvFile": "CV_04_Warehouse_Estoque_PT.md",
-      "matchedKeywords": [
-        "warehouse",
-        "stock",
-        "picker",
-        "picking",
-        "packing"
-      ]
-    },
-    "secondaryCv": null,
-    "alerts": [
-      {
-        "id": "driving",
-        "level": "high",
-        "label": "Exige carro / CNH",
-        "detail": "A vaga cita carteira de motorista ou carro próprio."
-      },
-      {
-        "id": "experience",
-        "level": "medium",
-        "label": "Pede muita experiência",
-        "detail": "Pede vários anos de experiência ou função de liderança."
-      },
-      {
-        "id": "full-time-only",
-        "level": "medium",
-        "label": "Aparece como Full-time",
-        "detail": "Verifique se aceitam estudante ou se o horário bate com o seu."
-      },
-      {
-        "id": "certificate-hard",
-        "level": "high",
-        "label": "Exige licença/certificado: Empilhadeira (Forklift)",
-        "detail": "Esta vaga pede um documento ou licença específica que precisa ter antes de trabalhar: Empilhadeira (Forklift)."
-      }
-    ],
-    "specificRequirements": [
-      "Empilhadeira (Forklift)"
-    ],
-    "positives": [],
-    "fitScore": 10,
     "fitTier": "low",
     "fitLabel": "Ver requisitos",
     "isNewToday": false
