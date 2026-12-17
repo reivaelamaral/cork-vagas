@@ -46,10 +46,60 @@
     "isNewToday": false
   },
   {
-    "id": "e947b1f920ee",
+    "id": "f249ed71a56a",
+    "title": "Cleaner",
+    "company": "Feoil O'Criostoir Beef & Lamb Wholesaler",
+    "rawLocation": "Ballincollig, County Cork",
+    "locationLabel": "Ballincollig · Cork City",
+    "town": "ballincollig",
+    "zone": "city",
+    "salary": "€14.15–€23.66 an hour",
+    "contractType": "Part-time",
+    "schedule": "part-time",
+    "description": "We are looking for a reliable, hardworking and trustworthy Cleaner to join our team! The job is Monday to Friday 3pm to 6pm and possibly some Saturday's\n\nThe ideal candidate will be:\n\n· Reliable, punctual and hardworking.\n\n· Friendly with a positive attitude.\n\n· Able to work independently and as part of a team.\n\n· Experienced in cleaning (preferred but not essential) and ability to use a power hose\n\n· Have good attention to detail.\n\nWhat we offer:\n\n· Friendly working environment.\n\n· Flexible working hours.\n\n· Competitive rates of pay.\n\nPay: €14.15-€23.66 per hour\n\nExpected hours: 15.0 – 20.0 per week\n\nBenefits:\n\n• On-site parking\n\nAbility to commute/relocate:\n\n• Ballincollig, County Cork: reliably commute or plan to relocate before starting work (required)\n\nLanguage:\n\n• English (required)\n\nWork authorisation:\n\n• Ireland (required)\n\nWork Location: In person",
+    "qualifications": [
+      "English",
+      "Pressure washers"
+    ],
+    "benefits": [
+      "On-site parking"
+    ],
+    "isEnriched": true,
+    "url": "https://www.simplyhired.ie/job/-l8MdwtM57vR-r8R02WwcBcX4sG0Zlcn3l0__JApXOU-lTY-jgTGCQ",
+    "sources": [
+      {
+        "name": "SimplyHired.ie",
+        "url": "https://www.simplyhired.ie/job/-l8MdwtM57vR-r8R02WwcBcX4sG0Zlcn3l0__JApXOU-lTY-jgTGCQ"
+      }
+    ],
+    "postedAt": "2026-12-10T12:49:10.564Z",
+    "firstSeenAt": "2026-12-17T19:51:13.939Z",
+    "recommendedCv": {
+      "id": "cleaner",
+      "cvCode": "CV 01",
+      "label": "Cleaner (Limpeza)",
+      "cvFile": "CV_01_Cleaner_General_Cleaner_PT.md",
+      "matchedKeywords": [
+        "cleaner",
+        "cleaning"
+      ]
+    },
+    "secondaryCv": null,
+    "alerts": [],
+    "specificRequirements": [],
+    "positives": [
+      "Part-time / Flexível"
+    ],
+    "fitScore": 97,
+    "fitTier": "high",
+    "fitLabel": "Alta chance",
+    "isNewToday": false
+  },
+  {
+    "id": "4b6e9441b66c",
     "title": "Accommodation Assistant",
-    "company": "Radisson Blu Hotel Cork",
-    "rawLocation": "Little Island, County Cork, Ireland",
+    "company": "The iNUA Collection",
+    "rawLocation": "Little Island, County Cork",
     "locationLabel": "Little Island · Cork City",
     "town": "little island",
     "zone": "city",
@@ -73,15 +123,15 @@
     ],
     "benefits": [],
     "isEnriched": true,
-    "url": "https://ie.linkedin.com/jobs/view/accommodation-assistant-at-radisson-blu-hotel-cork-4496442867",
+    "url": "https://www.simplyhired.ie/job/cWTjbwlSdmJZUK3EsAcC2VtW_NPyAWEelLxuWoBdRrxhKuDVRNKCVQ",
     "sources": [
-      {
-        "name": "LinkedIn",
-        "url": "https://ie.linkedin.com/jobs/view/accommodation-assistant-at-radisson-blu-hotel-cork-4496442867"
-      },
       {
         "name": "SimplyHired.ie",
         "url": "https://www.simplyhired.ie/job/cWTjbwlSdmJZUK3EsAcC2VtW_NPyAWEelLxuWoBdRrxhKuDVRNKCVQ"
+      },
+      {
+        "name": "LinkedIn",
+        "url": "https://ie.linkedin.com/jobs/view/accommodation-assistant-at-radisson-blu-hotel-cork-4496442867"
       }
     ],
     "postedAt": "2026-12-07T15:06:23.542Z",
@@ -118,15 +168,17 @@
     "town": "cork",
     "zone": "county",
     "salary": "€14.80 an hour",
-    "contractType": "Permanent, Part-time",
+    "contractType": "Part-time",
     "schedule": "part-time",
     "description": "About The Role\n\nAre you looking for new role? If so we have a fantastic opportunity for Cleaning Operative to join us onsite with our client Mercy University Hospital in Cork City Centre.\n\nWhat to expect\n\n• Cleaning duties which including, vacuuming, dusting and cleaning, wiping surface areas and making sure all areas are neat and tidy\n• Carry out any reasonable work instruction to the standard required\n• To carry out regular and thorough treatments/inspections so as to maintain such conditions\n• Dust control/vacuum and mop floors & Buff/Polish floors where needed\n• Cleaning duties which including, vacuuming, dusting and cleaning, wiping surface areas and making sure all areas are neat and tidy.\n• Alongside, Empty and reline waste bins & dispose of rubbish\n\nSkills & experience required\n\n• Do you have good social and communication skills?\n• Do you have good oral and written English?\n• Do you have experience within a similar role? if not full training will be given\n\nAbout Us\n\nFor nearly 50 years, we’ve played a vital role in helping our customers succeed. Built on strong, long‑standing relationships, our business is powered by people who are deeply connected to the communities where we live and work.\n\nOur purpose guides every action and decision we make, “to proudly create safer and healthier communities today, for tomorrow.” It reflects who we are, what we stand for, and the impact we strive to make every day.\n\nAcross our team of 27,000 dedicated professionals from 157 countries, that purpose comes to life through commitment, care, and a shared responsibility to the people we serve—now and for generations to come. 'When you join Bidvest Noonan, you’re joining a team where your work has real impact, where your career can grow, where you belong, and where you help shape a safer, healthier future for us all.’",
     "qualifications": [
-      "Mops",
       "English",
+      "Communication skills",
+      "Permanent",
+      "Mops",
       "Proper waste disposal",
       "Vacuum cleaners",
-      "Communication skills"
+      "Teaching hospital"
     ],
     "benefits": [],
     "isEnriched": true,
@@ -161,107 +213,10 @@
     "isNewToday": false
   },
   {
-    "id": "f5f44476ee19",
-    "title": "kitchen porter",
-    "company": "JobsDoneDeal",
-    "rawLocation": "Cork, Ireland",
-    "locationLabel": "Cork",
-    "town": "cork",
-    "zone": "city",
-    "salary": "€15.10 an hour",
-    "contractType": "Full-time, Day shift, Part-time",
-    "schedule": "flexible",
-    "description": "Job Introduction\n\n• Permanent Full time\n\n30.5 hours per week\n\nMonday to Friday\n\n€15.10 per hour\n\nOpportunities for career development\n\nPlus our Sodexo employee benefits package\n\nNote: Shifts for this position are:\n\nMonday: 09:00 to 15:30, Tuesday 09:15 to 15:45 Wednesday 09:15 to 15:45, Thursday 09:15 to 15:45 and Friday 9am to 3pm\n\nKitchen Porter\n\nLittle Island, Cork - Full Time\n\nThis role delivers in more ways than one.\n\nWe're passionate about cooking up exceptional service to our corporate colleagues and clients, and we know that a clean and efficient kitchen is they key in making that possible. An energetic and proactive team player, you'll be the backbone of our catering services! Join a team that values you for being you. Valued. Recognised. Rewarded.\n\nWhat you'll do:\n\nKeep all kitchen areas, equipment, crockery, and utensils clean, tidy, and well-organised\n\nHelp the chefs to check, accept, and correctly store incoming deliveries\n\nDisposing of kitchen waste and recyclables safely and responsibly\n\nAssist chefs with food prep tasks if needed\n\nWork closely with the kitchen team and supporting your colleagues\n\nWhat you'll bring:\n\nWe provide full training, but if you’ve worked in a kitchen before, that’s a plus!\n\nComfortable working in a fast-paced, high-energy environment\n\nA good eye for cleanliness and hygiene\n\nA team-first attitude and a willingness to pitch in\n\nWhy Sodexo?:\n\nWorking with Sodexo is more than a job; it’s a chance to be part of something greater.\n\nBelong in a company and team that values you for you.\n\nAct with purpose and have an impact through your everyday actions.\n\nThrive in your own way.\n\nWe also offer a range of perks, rewards and benefits for our colleagues and their families:\n\nUnlimited access to an online platform offering wellbeing support\n\nAn extensive Employee Assistance Programme to help with everyday issues or life's larger problems, including legal and financial advice, support with work or personal issues impacting your wellbeing\n\nAccess to a 24hr virtual GP Service\n\nSodexo Discounts Scheme, offering great deals 24/7 across popular big-brand retailers\n\nSave for your future by becoming a member of the Pension Plan\n\nOpportunities to enable colleagues to grow and succeed throughout their career at Sodexo, including a variety of learning and development tools\n\nBike to Work Scheme to help colleagues to do their bit for the environment whilst keeping fit\n\nSodexo UK and Irelands enhanced benefits and leave policies\n\nA little more about Sodexo:\n\nAt Sodexo, our purpose is to create a better every day for everyone to build a better life for all. As the global leader in services that improve the Quality of Life, we operate in 55 countries, serving over 100million consumers each day through our unique combination of On-Site Food and FM Services, Benefits & Rewards Services and Personal & Home Services.\n\nWe are committed to being an inclusive employer. We are a forces friendly employer. We welcome and encourage applications from people with a diverse variety of experiences, backgrounds and identities. We encourage our employees to get involved with our Employee Networks such as Pride, Sodexo Parents & Carers, Sodexo Disability, Ability network, SoTogether, Generations and Origins.\n\nWe’re a Disability Confident Leader employer. We’re committed to changing attitudes towards disability, and making sure disabled people have the chance to fulfil their aspirations. We run a Disability Confident interview scheme for candidates with disabilities who meet the minimum selection criteria for the job.\n\nClick here to read more about what we do to promote an inclusive culture.\n\nReady to be part of something greater?\n\nBelong in a team. Thrive in service.\n\nSodexo reserves the right to close this advert early if we are in receipt of a high number of applications",
-    "qualifications": [
-      "In-person",
-      "Kitchen",
-      "Put-away",
-      "Bike to work scheme",
-      "Receiving shipments",
-      "Incoming goods inspection",
-      "Food preparation",
-      "Kitchen waste management",
-      "Dishwasher",
-      "Restaurant",
-      "Communication skills",
-      "Kitchen experience",
-      "Kitchen health and safety standards",
-      "Workplace hazard reporting",
-      "Permanent",
-      "Food hygiene",
-      "Food safety and hygiene regulations",
-      "Food delivery",
-      "Cross-functional collaboration",
-      "Food safety sanitising procedures",
-      "Proper waste disposal",
-      "Organising storage areas",
-      "Sanitising food preparation surfaces",
-      "Knife skills"
-    ],
-    "benefits": [
-      "Employee assistance program",
-      "Bike to work scheme"
-    ],
-    "isEnriched": true,
-    "url": "https://ie.talent.com/view?id=636468215956970192",
-    "sources": [
-      {
-        "name": "Talent.com",
-        "url": "https://ie.talent.com/view?id=636468215956970192"
-      },
-      {
-        "name": "SimplyHired.ie",
-        "url": "https://www.simplyhired.ie/job/PsWj6WT3rcubV0R4_5yMa0XqRt1YuQ-Qn9tkL75JzWAsikH6BMfgzQ"
-      },
-      {
-        "name": "LinkedIn",
-        "url": "https://ie.linkedin.com/jobs/view/kitchen-porter-at-baxterstorey-ireland-4495332538"
-      }
-    ],
-    "postedAt": "2026-12-16T19:57:40.000Z",
-    "firstSeenAt": "2026-12-06T18:10:10.832Z",
-    "recommendedCv": {
-      "id": "kitchen-porter",
-      "cvCode": "CV 02",
-      "label": "Kitchen Porter (Cozinha/Pratos)",
-      "cvFile": "CV_02_Kitchen_Porter_PT.md",
-      "matchedKeywords": [
-        "kitchen porter",
-        "dishwasher",
-        "food prep"
-      ]
-    },
-    "secondaryCv": {
-      "id": "housekeeper",
-      "cvCode": "CV 03",
-      "label": "Housekeeper (Hotel/Arrumação)"
-    },
-    "alerts": [
-      {
-        "id": "certificate",
-        "level": "medium",
-        "label": "Requisito específico: HACCP / Higiene Alimentar",
-        "detail": "A vaga menciona um requisito ou curso específico: HACCP / Higiene Alimentar."
-      }
-    ],
-    "specificRequirements": [
-      "HACCP / Higiene Alimentar"
-    ],
-    "positives": [
-      "Part-time / Flexível",
-      "Treinamento incluso",
-      "Fins de semana / Turnos"
-    ],
-    "fitScore": 94,
-    "fitTier": "high",
-    "fitLabel": "Alta chance",
-    "isNewToday": true
-  },
-  {
     "id": "a0b19af20f92",
     "title": "Warehouse Worker - 24h/week - Blackpool, Cork",
     "company": "JYSK",
-    "rawLocation": "Cork, IE",
+    "rawLocation": "Cork, Ireland",
     "locationLabel": "Blackpool · Cork City",
     "town": "blackpool",
     "zone": "city",
@@ -287,11 +242,11 @@
       "Employee assistance program"
     ],
     "isEnriched": true,
-    "url": "https://ie.talent.com/view?id=650615487448950486",
+    "url": "https://ie.talent.com/view?id=650017000889259025",
     "sources": [
       {
         "name": "Talent.com",
-        "url": "https://ie.talent.com/view?id=650615487448950486"
+        "url": "https://ie.talent.com/view?id=650017000889259025"
       },
       {
         "name": "SimplyHired.ie",
@@ -425,71 +380,6 @@
     "isNewToday": false
   },
   {
-    "id": "7bb2219e08bd",
-    "title": "Housekeeping/Accommodation Associate",
-    "company": "The Kingsley",
-    "rawLocation": "Cork, County Cork, IE",
-    "locationLabel": "Região de Cork",
-    "town": "cork",
-    "zone": "county",
-    "salary": "",
-    "contractType": "Full-time",
-    "schedule": "flexible",
-    "description": "Location: On site / Cork City, Cork, Ireland\n\njob type: Casual / Full-time\n\nSector and subsector: Hospitality | Housekeeping\n\nSalary: Competitive salary\n\nAccommodation Associate – The Kingsley, Cork\n\nLove a job well done? So do we.\n\nAt The Kingsley, our guests' first impression starts the moment they open their door, and that's where you come in. As an Accommodation Associate, you'll make sure every room, lodge and public space looks its best, so our guests feel at home from the moment they arrive.\n\nYour day-to-day\n\n• Getting rooms and lodges guest-ready: making beds, changing linen and restocking amenities\n• Clearing used linen and room service trays\n• Dusting, polishing and making sure every surface is spotless\n• Keeping our lobbies and public areas clean and welcoming\n• Owning your area and taking pride in the finished result\n\nAbout you\n\n• You notice the little things others miss\n• You're organised, energetic and work well on your own or as part of a team\n• You're friendly, well-presented and have a positive, can-do attitude\n• You have a good standard of English\n• You're fully available for 8-hour shifts on a rotating 7-day roster, as hours vary with occupancy\n\nWhy join us?\n\n• Full training and real opportunities to grow\n• Company-funded education programmes\n• Up to 50% off dining\n• Discounted stays for family and friends\n• Spa discounts and health club access\n• Staff meals and staff parking\n• Recognition and rewards for great work",
-    "qualifications": [
-      "English",
-      "Resort",
-      "Hotel linen replacement",
-      "Linen handling",
-      "Hotel public area cleaning",
-      "Hotel bed making",
-      "Stocking",
-      "Hotel"
-    ],
-    "benefits": [],
-    "isEnriched": true,
-    "url": "https://ie.talent.com/view?id=648819838505651277",
-    "sources": [
-      {
-        "name": "Talent.com",
-        "url": "https://ie.talent.com/view?id=648819838505651277"
-      },
-      {
-        "name": "LinkedIn",
-        "url": "https://ie.linkedin.com/jobs/view/housekeeping-accommodation-associate-at-the-kingsley-4496969643"
-      },
-      {
-        "name": "SimplyHired.ie",
-        "url": "https://www.simplyhired.ie/job/HHDdvtaIg43rylgRu9uq16n4Zm0TUzzfBmsQLbIRH3O0o51xM0755A"
-      }
-    ],
-    "postedAt": "2026-12-03T18:39:08.000Z",
-    "firstSeenAt": "2026-12-06T18:10:10.831Z",
-    "recommendedCv": {
-      "id": "housekeeper",
-      "cvCode": "CV 03",
-      "label": "Housekeeper (Hotel/Arrumação)",
-      "cvFile": "CV_03_Housekeeper_PT.md",
-      "matchedKeywords": [
-        "housekeeping",
-        "accommodation associate"
-      ]
-    },
-    "secondaryCv": null,
-    "alerts": [],
-    "specificRequirements": [],
-    "positives": [
-      "Part-time / Flexível",
-      "Treinamento incluso",
-      "Fins de semana / Turnos",
-      "Temporária / Evento"
-    ],
-    "fitScore": 92,
-    "fitTier": "high",
-    "fitLabel": "Alta chance",
-    "isNewToday": false
-  },
-  {
     "id": "e960d596403d",
     "title": "GMP Cleaning Operative -Fixed Term (Bishopstown, Cork)",
     "company": "ISS Facility Services",
@@ -591,45 +481,50 @@
     "isNewToday": false
   },
   {
-    "id": "39b6d02c6551",
+    "id": "b41ea6642d62",
     "title": "Aircraft Cleaning Agent - PART TIME - IRE",
-    "company": "Swissport",
-    "rawLocation": "Cork, County Cork, Ireland",
+    "company": "Swissport International AG",
+    "rawLocation": "Cork, County Cork",
     "locationLabel": "Região de Cork",
     "town": "cork",
     "zone": "county",
     "salary": "€16.29 an hour",
-    "contractType": "part-time",
+    "contractType": "Part-time, Weekend availability, Evening shift, Holidays",
     "schedule": "part-time",
     "description": "Overview:\n\nJob Title: Aircraft Cleaning Services\n\nCompany: Swissport\n\nLocation: Cork Airport\n\nContract Type: Fixed term (31st of october)\n\nHours: Part Time / 30 hours per week, between Monday – Sunday (shift work)\n\nSalary: 16.29 per hour\n\nAbout the Company:\n\nSwissport is an award winning, leading provider of ground and air cargo services, dedicated to delivering efficient and reliable solutions to airlines and airports worldwide.\n\nAbout the Role:\n\nAs an Aircraft Cleaning Agent with Swissport, you will play a pivotal role in ensuring the cleanliness and presentation of aircraft interiors, contributing to a positive passenger experience.\n\nWhat we offer\n\nAt Swissport, we recognise that our people are our greatest asset. We are committed to creating a supportive working environment where our colleagues can develop and grow. Depending on the location and vacancy, our offering may include:\n\nCompetitive pay\n\nComprehensive role-specific training\n\nAccess to our Employee Assistance Programme and wellbeing initiatives\n\nFree on-site parking while at work, where available\n\nCompany pension scheme with employer contributions\n\nOpportunities for career development and progression within Swissport and the wider aviation industry\n\nStay Connected\n\nAirports are busiest in summer, so our need for colleagues changes through the year. Swissport StayConnected is how we try to keep good people with us through the quieter winter months. At the end of the season, eligible colleagues may be offered a place on StayConnected. You'd stay employed on reduced hours over winter, keeping your airport pass, training and vetting valid, so you're ready to step straight back in when the next busy season starts. Places depend on business needs at each airport and on your performance and attendance, so they can't be guaranteed.\n\nResponsibilities:\n\nKey Responsibilities:\n\nThoroughly clean and sanitize aircraft interiors, including passenger seating areas, galleys, lavatories, and crew rest compartments.\n\nVacuum, sweep, mop, and disinfect floors to maintain cleanliness standards and ensure passenger safety and comfort.\n\nDispose of waste and hazardous materials in accordance with established procedures and safety regulations.\n\nRestock and replenish supplies such as towels, blankets, and toiletries as needed.\n\nPerform routine inspections to identify and report any maintenance issues or cleanliness concerns to the appropriate personnel.\n\nAdhere to all safety protocols, including the proper use of personal protective equipment (PPE) and chemical handling procedures.\n\nEnsure deployment of the environmental processes and procedures. Referring to the QHSE Manual.\n\nQualifications:\n\nQualifications:\n\nPrevious experience in aircraft cleaning or janitorial services is preferred but not required.\n\nAttention to detail and a commitment to maintaining high cleanliness standards.\n\nAbility to work efficiently in a fast-paced and physically demanding environment.\n\nStrong communication skills and the ability to work effectively as part of a team.\n\nFlexibility to work a variety of shifts, including early mornings, evenings, weekends, and holidays.\n\nSwissport is an equal opportunity employer committed to diversity and inclusion in the workplace.",
     "qualifications": [
+      "No degree",
+      "Communication skills",
       "Chemical handling safety procedures",
       "Sanitising surfaces",
       "Mops",
       "Personal protective equipment (PPE) adherence",
       "Proper waste disposal",
+      "Company pension",
+      "Airport",
       "Deep cleaning tasks",
       "Safety equipment",
       "Stocking",
       "Vacuum cleaners",
-      "Communication skills",
-      "Bathroom cleaning"
+      "Fixed term",
+      "Bathroom cleaning",
+      "On-site parking"
     ],
     "benefits": [
-      "Company pension",
       "Employee assistance program",
+      "Company pension",
       "On-site parking"
     ],
     "isEnriched": true,
-    "url": "https://ie.linkedin.com/jobs/view/aircraft-cleaning-agent-part-time-ire-at-swissport-4501816078",
+    "url": "https://www.simplyhired.ie/job/Ws1Z59ynRd-Q-u2_Ln32Nj1-3BcRsj2_4fT6_I-60W8tLqLrTvJo-g",
     "sources": [
-      {
-        "name": "LinkedIn",
-        "url": "https://ie.linkedin.com/jobs/view/aircraft-cleaning-agent-part-time-ire-at-swissport-4501816078"
-      },
       {
         "name": "SimplyHired.ie",
         "url": "https://www.simplyhired.ie/job/Ws1Z59ynRd-Q-u2_Ln32Nj1-3BcRsj2_4fT6_I-60W8tLqLrTvJo-g"
+      },
+      {
+        "name": "LinkedIn",
+        "url": "https://ie.linkedin.com/jobs/view/aircraft-cleaning-agent-part-time-ire-at-swissport-4501816078"
       }
     ],
     "postedAt": "2026-12-16T01:33:53.074Z",
@@ -715,23 +610,27 @@
     "town": "cork",
     "zone": "county",
     "salary": "€14.80–€20.00 an hour",
-    "contractType": "Part-time, Temporary",
+    "contractType": "Part-time",
     "schedule": "part-time",
     "description": "Employer: SOS Group\n\nJob type: Part-time, casual / as-required cover\n\nWork location: In person\n\nPay: PREMIUM HOURLY RATE (enhanced rate for cover assignments)\n\nLocation: Cork region\n\nSites covered: Blarney, Little Island, Taxi Testing Centre, Doughcloyne, Macroom, Charleville, Skibbereen, Youghal.\n\nSOS Group is recruiting a reliable Regional Mobile Cover Cleaner to support planned holiday cover, sickness absence and occasional short-notice cover across the locations above. This is a flexible, as-required opportunity rather than a guaranteed fixed weekly roster.\n\nKey responsibilities:\n\n• Clean offices, corridors, communal areas, kitchens and toilets to agreed standards.\n• Vacuum, sweep and mop floors; empty bins; sanitise touchpoints and replenish washroom supplies.\n• Use cleaning equipment safely, follow site procedures and complete required health and safety records.\n• Report defects, low stock and any issues promptly to the line manager.\n• Maintain a professional, welcoming manner when working around customers and staff.\n\nWhat we are looking for:\n\n• Previous commercial cleaning experience preferred (approximately one year desirable).\n• Reliable, punctual, detail-focused and able to work independently.\n• Ability to travel independently between the listed sites as required.\n• Flexibility to accept occasional shifts, including holiday and absence cover.\n• Legal right to work in Ireland.\n\nHours and availability: Shifts will be offered according to operational requirements. Days, start times and duration will be confirmed for each assignment. No minimum weekly hours are guaranteed unless separately agreed.\n\nPay: €14.80-€20.00 per hour\n\nBenefits:\n\n• Company pension\n• Sick pay\n\nApplication question(s):\n\n• Which of the listed sites can you cover?\n• What days/times are you generally available?\n• Can you travel independently between sites?\n\nExperience:\n\n• Cleaning: 1 year (preferred)\n\nLanguage:\n\n• English (preferred)\n\nWork authorisation:\n\n• Ireland (required)\n\nLocation:\n\n• Cork, County Cork (required)\n\nWork Location: In person",
     "qualifications": [
+      "English",
+      "Office",
+      "Kitchen",
       "Cleaning experience",
       "Record-keeping",
       "Sanitising surfaces",
       "Mops",
-      "English",
+      "Temporary",
       "Cleaning kitchen areas",
+      "Company pension",
       "Vacuum cleaners",
       "Waste removal",
       "Bathroom cleaning"
     ],
     "benefits": [
-      "Company pension",
-      "Sick pay"
+      "Sick pay",
+      "Company pension"
     ],
     "isEnriched": true,
     "url": "https://www.simplyhired.ie/job/acITTdCQAonOrfrnNoYcC1seirvsgRdVJOZBeGLEjxNg6yXGPYRpWA",
@@ -837,17 +736,21 @@
     "town": "cork",
     "zone": "county",
     "salary": "€15.40–€17.90 an hour",
-    "contractType": "Permanent",
+    "contractType": "flexible",
     "schedule": "flexible",
     "description": "Vacancy Specification\n\nAt Aldi, no day is the same. Every day brings something new —you'll be at the heart of the store, ensuring everything runs seamlessly. From receiving deliveries and stocking shelves to assisting customers and creating a welcoming atmosphere, your role is vital. Become part of a fast paced, friendly team where every colleague contributes to creating an exceptional shopping experience. We offer a range of contract opportunities, including both permanent and fixed-term positions, depending on the needs of the store.\n\nKey Responsibilities\n\n• Provide friendly, efficient customer service\n• Stock shelves, check product quality and maintain strong merchandising standards\n• Operate tills accurately and promptly\n\nSkills & Experience\n\n• Friendly, approachable, and ready to support customers and the team\n• Hardworking and comfortable being busy and on your feet\n• Reliable and flexible with a can-do attitude in a fast-moving environment\n• Confident handling numbers and basic till operations\n• Retail experience is a plus but not essential - attitude matters most!\n• Opportunities to progress: We’re always looking for future leaders, and high-performing Store Assistants may have opportunities to progress to Deputy Store Manager\n\nOur Benefits\n\n• Competitive pay with pay rises linked to your time with Aldi\n• 25 hours per week, however additional hours may be available\n• 4 weeks paid annual leave plus bank holidays\n• Comprehensive training and ongoing development to build your career\n• Access to wellbeing programmes and lifestyle discounts\n• Family leave including maternity, paternity, neonatal and adoption leave after one year\n• Comprehensive training and ongoing development to support your career, including opportunities to progress to Deputy Store Manager\n\nBefore you apply\n\nShifts can start as early as 6am and finish as late as 10pm (stores vary). Please ensure you have reliable transport options to get to store for these times before applying.",
     "qualifications": [
-      "Customer communication",
       "Merchandising",
       "Basic maths",
+      "Customer communication",
+      "Permanent",
+      "Discount store",
       "In-person customer service",
       "Processing cash transactions",
       "Receiving shipments",
-      "Stocking"
+      "Grocery store",
+      "Stocking",
+      "Pay raise"
     ],
     "benefits": [
       "Annual leave",
@@ -1000,6 +903,77 @@
     "isNewToday": false
   },
   {
+    "id": "a2dbedfb4b7a",
+    "title": "Catering Assistant",
+    "company": "BaxterStorey",
+    "rawLocation": "Carrigtwohill, County Cork",
+    "locationLabel": "Carrigtwohill · Cork City",
+    "town": "carrigtwohill",
+    "zone": "city",
+    "salary": "€14.30–€16.50 an hour",
+    "contractType": "Permanent, Full-time",
+    "schedule": "flexible",
+    "description": "Company Description\n\nTitle: CateringAssistant (Front of House)\n\nLocation: Carrigtwohill\n\nHours of Work: 37.5 Hours Per Week\n\nWorking Pattern: 7am to 3pm, Monday to Friday\n\nDay Shifts Only, Weekends and Bank Holidays Off\n\nSalary: €14.30- €16.50 Per Hour DOE\n\nBenefits:\n\n• 20 Days holiday plus bank holidays\n\nPlus your birthday off\n\n3 volunteering days\n\n3 days grandparent leave\n\n24 week’s enhanced maternity leave\n\nSecondary career leave\n\nWedding/commitment day leave\n\nFree meals on shift\n\nBespoke training and development opportunities\n\nApprenticeships opportunities for all experience levels\n\nPension and life insurance\n\nDiscounts available on our Perkbox app; high street shops, holidays & cinema\n\nWellbeing hub\n\nAccess to employee assistance programme\n\nCycle to work scheme\n\nDo you have a passion for providing genuine hospitality and impeccable service? Are you a collaborative team player? Are you friendly, professional and efficient? Yes? Then this is the role for you. At BaxterStorey, we believe that every interaction is an opportunity to create a lasting impression, that’s why we’re looking for a front of House catering Assistant who strives to exceed expectations at every turn. As a trailblazer in the hospitality industry, we are excited to open our doors to individuals who share our passion for delivering exceptional experiences and creating unforgettable moments.\n\nWe believe that it is our people that set us apart, that’s why as a member of our team, you will be supported in an inclusive environment that encourages growth and celebrates diversity. We will invest in your development with ongoing training, to ensure that you have the skills and knowledge to thrive in your role, and we guarantee a good work-life balance, because we believe that people excel when they are given the space to take care of themselves.\n\nIf you are a General Assistant who thrives on delivering extraordinary experiences, loves to be part of a harmonious and collaborative team, we would love to hear from you!\n\nJob Description\n\nService – serve food and beverages to guests in a friendly and professional manner. Ensure that guests’ needs and requests are efficiently and effectively addressed\n\nCustomer Service - provide excellent service by being attentive to guests’ needs at every point on their customer journey. Answering questions and addressing any concerns or issues in a friendly manner\n\nTeamwork - collaborate with all colleagues to ensure the smooth flow of operations and support and contribute to creating an inclusive and safe working environment\n\nAdherence to Regulations - comply with health and safety regulations, as well as any specific food service or catering guidelines established on location\n\nCleanliness - maintain cleanliness and hygiene standards in the kitchen and dining areas\n\nQualifications\n\nHave a contagious passion for food and/or customer service\n\nYou draw satisfaction from working within a collaborative and inclusive team environment\n\nAbility to adapt to challenges and opportunities with a solution-oriented perspective\n\nPrevious experience in a similar role, especially in the food service industry, is often a plus\n\nSome knowledge of food safety and sanitation practices\n\nWorks according to the BaxterStorey core values\n\nAdditional Information\n\nFor almost 20 years, for every client, in every location (whether that’s an office, stadium, cathedral or university), we have created beautiful spaces, exciting menus and friendly teams, so that each and every customer can have the hospitality experience they deserve.\n\nWe need the brightest and the best to join us to make this all possible. We will support you to create your hospitality legacy and build a career that you are proud of.\n\nOur drive and belief in our people, means that we always strive to supercharge our team’s careers. ‘Better’ is a daily habit that sits deep within our DNA, meaning learning will be front and centre of your experience working with us.\n\nJoin us, and be part of the food revolution!\n\nBaxterStorey Values:\n\nALWAYS VISIONARY\n\nWe strive for better, we never settle, never compromise, never follow. We lead the way, blazing our own trail.\n\nWHOLEHEARTEDLY POSITIVE\n\nWe are up-beat, motivating and inspiring. Our love for what we do radiates through our food, and is amplified by our people.\n\nCREATIVELY COLLABORATIVE\n\nWe embrace our differences to push creativity and we work together to be better.\n\nFOREVER CONSCIOUS\n\nWe work together as a team to lead by example, protecting the planet and supporting local communities.\n\nInterested? Even if you don’t meet all requirements, we’d like to hear from you. If you are motivated and hungry to learn, we can work together to develop your potential.\n\nWe are proud to be an inclusive employer and welcome applications from candidates of all backgrounds. We celebrate individuality and are committed to creating an inclusive environment for all employees. We encourage applications from people of all ages, abilities, gender identities, sexual orientations, races, religions, and socio-economic backgrounds.\n\nBaxterStorey is committed to encouraging equity, diversity, and inclusion (ED&I) among our workforce and aim for our workforce to be truly representative of all sections of society, and for each employee to feel respected and able to give their best. To support our commitment to this we have set ourselves an ambition to ‘set the standard and to be recognised for having the most inclusive culture in hospitality’.\n\nJoin us and bring your unique perspective to our team.",
+    "qualifications": [
+      "Serving",
+      "Kitchen health and safety standards",
+      "Customer communication",
+      "Food hygiene",
+      "Client enquiry handling",
+      "In-person customer service",
+      "Catering",
+      "Cleaning kitchen areas",
+      "Food safety and hygiene regulations",
+      "Customer engagement",
+      "Food industry",
+      "Guest services"
+    ],
+    "benefits": [
+      "Bike to work scheme",
+      "Employee assistance program",
+      "Life insurance"
+    ],
+    "isEnriched": true,
+    "url": "https://www.simplyhired.ie/job/bIeNwEmB0IqpHiPGB6OG0qO7IqwdVefszESddNucEbSCe0PW8T96gQ",
+    "sources": [
+      {
+        "name": "SimplyHired.ie",
+        "url": "https://www.simplyhired.ie/job/bIeNwEmB0IqpHiPGB6OG0qO7IqwdVefszESddNucEbSCe0PW8T96gQ"
+      }
+    ],
+    "postedAt": "2026-12-07T13:40:17.300Z",
+    "firstSeenAt": "2026-12-17T19:51:13.950Z",
+    "recommendedCv": {
+      "id": "kitchen-porter",
+      "cvCode": "CV 02",
+      "label": "Kitchen Porter (Cozinha/Pratos)",
+      "cvFile": "CV_02_Kitchen_Porter_PT.md",
+      "matchedKeywords": [
+        "catering assistant"
+      ]
+    },
+    "secondaryCv": null,
+    "alerts": [
+      {
+        "id": "certificate",
+        "level": "medium",
+        "label": "Requisito específico: HACCP / Higiene Alimentar",
+        "detail": "A vaga menciona um requisito ou curso específico: HACCP / Higiene Alimentar."
+      }
+    ],
+    "specificRequirements": [
+      "HACCP / Higiene Alimentar"
+    ],
+    "positives": [
+      "Part-time / Flexível",
+      "Fins de semana / Turnos"
+    ],
+    "fitScore": 87,
+    "fitTier": "high",
+    "fitLabel": "Alta chance",
+    "isNewToday": false
+  },
+  {
     "id": "e7b4e03b4c14",
     "title": "Kitchen Porter/Kitchen Assistant",
     "company": "Sage",
@@ -1074,6 +1048,110 @@
     "isNewToday": false
   },
   {
+    "id": "1c26fa53d60d",
+    "title": "Kitchen Porter",
+    "company": "The Address Cork",
+    "rawLocation": "Cork, County Cork",
+    "locationLabel": "Região de Cork",
+    "town": "cork",
+    "zone": "county",
+    "salary": "€15.10 an hour",
+    "contractType": "Part-time",
+    "schedule": "flexible",
+    "description": "Job Introduction\n\n• Permanent Full time\n\n30.5 hours per week\n\nMonday to Friday\n\n€15.10 per hour\n\nOpportunities for career development\n\nPlus our Sodexo employee benefits package\n\nNote: Shifts for this position are:\n\nMonday: 09:00 to 15:30, Tuesday 09:15 to 15:45 Wednesday 09:15 to 15:45, Thursday 09:15 to 15:45 and Friday 9am to 3pm\n\nKitchen Porter\n\nLittle Island, Cork - Full Time\n\nThis role delivers in more ways than one.\n\nWe're passionate about cooking up exceptional service to our corporate colleagues and clients, and we know that a clean and efficient kitchen is they key in making that possible. An energetic and proactive team player, you'll be the backbone of our catering services! Join a team that values you for being you. Valued. Recognised. Rewarded.\n\nWhat you'll do:\n\nKeep all kitchen areas, equipment, crockery, and utensils clean, tidy, and well-organised\n\nHelp the chefs to check, accept, and correctly store incoming deliveries\n\nDisposing of kitchen waste and recyclables safely and responsibly\n\nAssist chefs with food prep tasks if needed\n\nWork closely with the kitchen team and supporting your colleagues\n\nWhat you'll bring:\n\nWe provide full training, but if you’ve worked in a kitchen before, that’s a plus!\n\nComfortable working in a fast-paced, high-energy environment\n\nA good eye for cleanliness and hygiene\n\nA team-first attitude and a willingness to pitch in\n\nWhy Sodexo?:\n\nWorking with Sodexo is more than a job; it’s a chance to be part of something greater.\n\nBelong in a company and team that values you for you.\n\nAct with purpose and have an impact through your everyday actions.\n\nThrive in your own way.\n\nWe also offer a range of perks, rewards and benefits for our colleagues and their families:\n\nUnlimited access to an online platform offering wellbeing support\n\nAn extensive Employee Assistance Programme to help with everyday issues or life's larger problems, including legal and financial advice, support with work or personal issues impacting your wellbeing\n\nAccess to a 24hr virtual GP Service\n\nSodexo Discounts Scheme, offering great deals 24/7 across popular big-brand retailers\n\nSave for your future by becoming a member of the Pension Plan\n\nOpportunities to enable colleagues to grow and succeed throughout their career at Sodexo, including a variety of learning and development tools\n\nBike to Work Scheme to help colleagues to do their bit for the environment whilst keeping fit\n\nSodexo UK and Irelands enhanced benefits and leave policies\n\nA little more about Sodexo:\n\nAt Sodexo, our purpose is to create a better every day for everyone to build a better life for all. As the global leader in services that improve the Quality of Life, we operate in 55 countries, serving over 100million consumers each day through our unique combination of On-Site Food and FM Services, Benefits & Rewards Services and Personal & Home Services.\n\nWe are committed to being an inclusive employer. We are a forces friendly employer. We welcome and encourage applications from people with a diverse variety of experiences, backgrounds and identities. We encourage our employees to get involved with our Employee Networks such as Pride, Sodexo Parents & Carers, Sodexo Disability, Ability network, SoTogether, Generations and Origins.\n\nWe’re a Disability Confident Leader employer. We’re committed to changing attitudes towards disability, and making sure disabled people have the chance to fulfil their aspirations. We run a Disability Confident interview scheme for candidates with disabilities who meet the minimum selection criteria for the job.\n\nClick here to read more about what we do to promote an inclusive culture.\n\nReady to be part of something greater?\n\nBelong in a team. Thrive in service.\n\nSodexo reserves the right to close this advert early if we are in receipt of a high number of applications",
+    "qualifications": [
+      "Hotel",
+      "Kitchen",
+      "Kitchen health and safety standards",
+      "Workplace hazard reporting",
+      "Food hygiene",
+      "Kitchen pot-washing",
+      "Cleaning cooking equipment",
+      "Personal protective equipment (PPE) adherence",
+      "Food safety and hygiene regulations",
+      "Food safety sanitising procedures",
+      "HACCP",
+      "Proper waste disposal",
+      "Deep cleaning tasks",
+      "Safety equipment",
+      "Dishwasher",
+      "In-person",
+      "Put-away",
+      "Bike to work scheme",
+      "Receiving shipments",
+      "Incoming goods inspection",
+      "Food preparation",
+      "Kitchen waste management",
+      "Restaurant",
+      "Communication skills",
+      "Kitchen experience",
+      "Permanent",
+      "Food delivery",
+      "Cross-functional collaboration",
+      "Organising storage areas",
+      "Sanitising food preparation surfaces",
+      "Knife skills"
+    ],
+    "benefits": [
+      "Employee assistance program",
+      "Bike to work scheme"
+    ],
+    "isEnriched": true,
+    "url": "https://www.simplyhired.ie/job/KJgnf39JJ5cTgBnsxVlTU7L3Hh6o-WCD-yIkzizHfsBjRPV-nrWXkw",
+    "sources": [
+      {
+        "name": "SimplyHired.ie",
+        "url": "https://www.simplyhired.ie/job/KJgnf39JJ5cTgBnsxVlTU7L3Hh6o-WCD-yIkzizHfsBjRPV-nrWXkw"
+      },
+      {
+        "name": "Talent.com",
+        "url": "https://ie.talent.com/view?id=536966947988908042"
+      },
+      {
+        "name": "LinkedIn",
+        "url": "https://ie.linkedin.com/jobs/view/kitchen-porter-at-the-address-collective-4502165508"
+      }
+    ],
+    "postedAt": "2026-12-16T19:57:40.000Z",
+    "firstSeenAt": "2026-12-11T07:43:40.685Z",
+    "recommendedCv": {
+      "id": "kitchen-porter",
+      "cvCode": "CV 02",
+      "label": "Kitchen Porter (Cozinha/Pratos)",
+      "cvFile": "CV_02_Kitchen_Porter_PT.md",
+      "matchedKeywords": [
+        "kitchen porter",
+        "dishwasher",
+        "food prep"
+      ]
+    },
+    "secondaryCv": {
+      "id": "housekeeper",
+      "cvCode": "CV 03",
+      "label": "Housekeeper (Hotel/Arrumação)"
+    },
+    "alerts": [
+      {
+        "id": "certificate",
+        "level": "medium",
+        "label": "Requisito específico: HACCP / Higiene Alimentar",
+        "detail": "A vaga menciona um requisito ou curso específico: HACCP / Higiene Alimentar."
+      }
+    ],
+    "specificRequirements": [
+      "HACCP / Higiene Alimentar"
+    ],
+    "positives": [
+      "Part-time / Flexível",
+      "Treinamento incluso",
+      "Fins de semana / Turnos"
+    ],
+    "fitScore": 86,
+    "fitTier": "high",
+    "fitLabel": "Alta chance",
+    "isNewToday": true
+  },
+  {
     "id": "24e2039c1f32",
     "title": "Kitchen Porter Spitjack Cork",
     "company": "The SpitJack",
@@ -1143,6 +1221,62 @@
     "fitTier": "high",
     "fitLabel": "Alta chance",
     "isNewToday": false
+  },
+  {
+    "id": "80a39642e617",
+    "title": "Cleaner (part-time)",
+    "company": "PJ Facilities ltd",
+    "rawLocation": "Carrigaline, County Cork",
+    "locationLabel": "Carrigaline · Região de Cork",
+    "town": "carrigaline",
+    "zone": "county",
+    "salary": "From €15 an hour",
+    "contractType": "Permanent, Part-time",
+    "schedule": "part-time",
+    "description": "We need an experienced energetic person who can work by themselves and work as part of a team. The candidate needs to have a good knowledge of cleaning and is self motivated and can help us cater to our clients needs.\n\nPay: From €15.00 per hour\n\nApplication question(s):\n\n• Do you have a manual handling cert in date?\n\nLanguage:\n\n• English to a good standard (required)\n\nLocation:\n\n• Carrigaline, County Cork (preferred)\n\nWork Location: In person",
+    "qualifications": [
+      "Manual Handling Certificate",
+      "English",
+      "Cleaning"
+    ],
+    "benefits": [],
+    "isEnriched": true,
+    "url": "https://www.simplyhired.ie/job/cjC_si43dus01zfKT1Dklmi2zwZ_8so3OANRkifdV3QZrUE2hAtQRQ",
+    "sources": [
+      {
+        "name": "SimplyHired.ie",
+        "url": "https://www.simplyhired.ie/job/cjC_si43dus01zfKT1Dklmi2zwZ_8so3OANRkifdV3QZrUE2hAtQRQ"
+      }
+    ],
+    "postedAt": "2026-12-16T07:58:10.554Z",
+    "firstSeenAt": "2026-12-17T19:51:13.946Z",
+    "recommendedCv": {
+      "id": "cleaner",
+      "cvCode": "CV 01",
+      "label": "Cleaner (Limpeza)",
+      "cvFile": "CV_01_Cleaner_General_Cleaner_PT.md",
+      "matchedKeywords": [
+        "cleaner",
+        "cleaning"
+      ]
+    },
+    "secondaryCv": null,
+    "alerts": [
+      {
+        "id": "manual-handling",
+        "level": "info",
+        "label": "Pede Manual Handling (curso rápido)",
+        "detail": "É um curso curto e comum na Irlanda que dá para fazer online em poucas horas."
+      }
+    ],
+    "specificRequirements": [],
+    "positives": [
+      "Part-time / Flexível"
+    ],
+    "fitScore": 85,
+    "fitTier": "high",
+    "fitLabel": "Alta chance",
+    "isNewToday": true
   },
   {
     "id": "7ac06df55e2b",
@@ -1396,12 +1530,14 @@
     "schedule": "flexible",
     "description": "Job Introduction\n\n• Full time\n\n37.5 hours per week\n\n€15.80per hour\n\nOpportunities for career development\n\nPlus our Sodexo employee benefits package\n\nGMP Cleaner\n\nThermo Fisher Scientific Cork - Full time\n\nMake a fresh start in a company that cares.\n\nWe're looking for someone who'll bring their sparkle to our prestigious corporate client site! At Sodexo we value you for being you. In this role you'll belong in a team where your attention to the little details, makes a big difference. Valued. Recognised. Rewarded. Spring clean your career with Sodexo!\n\nWhat you'll do:\n\nBrighten the building's spaces\n\nHelp our teams maintain a welcoming environment, completing your list of daily cleaning tasks\n\nSupport with incoming tasks, providing a speedy and spotless service\n\nHelp us keep our teams safe through safety and sanitation procedures\n\nWhat you'll bring:\n\nCleaning experience is great, but not essential—we’ll show you the ropes!\n\nYou’re happy working solo or teaming up with others\n\nYou’re flexible and ready to jump into whatever the day brings\n\nYou're a team player with good spoken and written communication skills\n\nWhy Sodexo?:\n\nWorking with Sodexo is more than a job; it’s a chance to be part of something greater.\n\nBelong in a company and team that values you for you.\n\nAct with purpose and have an impact through your everyday actions.\n\nThrive in your own way.\n\nWe also offer a range of perks, rewards and benefits for our colleagues and their families:\n\nUnlimited access to an online platform offering wellbeing support\n\nAn extensive Employee Assistance Programme to help with everyday issues or life's larger problems, including legal and financial advice, support with work or personal issues impacting your wellbeing\n\nAccess to a 24hr virtual GP Service\n\nSodexo Discounts Scheme, offering great deals 24/7 across popular big-brand retailers\n\nSave for your future by becoming a member of the Pension Plan\n\nOpportunities to enable colleagues to grow and succeed throughout their career at Sodexo, including a variety of learning and development tools\n\nBike to Work Scheme to help colleagues to do their bit for the environment whilst keeping fit\n\nSodexo UK and Irelands enhanced benefits and leave policies\n\nA little more about Sodexo:\n\nAt Sodexo, our purpose is to create a better every day for everyone to build a better life for all. As the global leader in services that improve the Quality of Life, we operate in 55 countries, serving over 100million consumers each day through our unique combination of On-Site Food and FM Services, Benefits & Rewards Services and Personal & Home Services.\n\nWe are committed to being an inclusive employer. We are a forces friendly employer. We welcome and encourage applications from people with a diverse variety of experiences, backgrounds and identities. We encourage our employees to get involved with our Employee Networks such as Pride, Sodexo Parents & Carers, Sodexo Disability, Ability network, SoTogether, Generations and Origins.\n\nWe’re a Disability Confident Leader employer. We’re committed to changing attitudes towards disability, and making sure disabled people have the chance to fulfil their aspirations. We run a Disability Confident interview scheme for candidates with disabilities who meet the minimum selection criteria for the job.\n\nClick here to read more about what we do to promote an inclusive culture.\n\nReady to be part of something greater?\n\nJoin a team that values you for being you.\n\nSodexo reserves the right to close this advert early if we are in receipt of a high number of applications",
     "qualifications": [
-      "Commercial cleaning",
-      "Communication skills"
+      "In-person",
+      "Communication skills",
+      "Bike to work scheme",
+      "Commercial cleaning"
     ],
     "benefits": [
-      "Bike to work scheme",
-      "Employee assistance program"
+      "Employee assistance program",
+      "Bike to work scheme"
     ],
     "isEnriched": true,
     "url": "https://www.simplyhired.ie/job/LraseuomQQbdP507_ryQdSvOA1RQ7AbVWtOSD3pCBelj39YuphrLMA",
@@ -1533,17 +1669,21 @@
     "schedule": "flexible",
     "description": "We are hiring for a Housekeeper to join our existing household team in Ballincollig Community Nursing Home.\n\nOverview of the Role\n\nThe Housekeeper will contribute to the efficiency and effectiveness of home management with regards to ensuring that a high standard of cleanliness is adhered to at all times.This role will involve working in both the general areas of the nursing home and laundry.\n\nWhat does this role entail?\n\nResponsible for all aspects of cleaning within the home, such as vacuuming, damp, mopping, dusting, retaining excellent cleaning standards throughout the Nursing Home.\n\nEnsuring that all cleaning products/chemicals and equipment are used and stored appropriately.\n\nAssessing and confirming that all equipment/furnishings are in good repair and clean: reporting faults to manager\n\nDemonstrating a good manner when dealing with residents, family and visitors\n\nHandling all laundry including washing, ironing, and sorting clothes by nametags\n\nEnsuring cleanliness and safety in the laundry area\n\nMaintaining confidentiality at all times\n\nBeing aware of all health and safety regulations, reporting hazards/potential hazards immediately.\n\nAd hoc duties as required\n\nWhat are the skills and experience needed?\n\n1 year experience working in a similar role (required)\n\nExperience working in a healthcare environment (with a good knowledge of HIQA standards) an advantage\n\nAwareness of following essential: COSHH Regulation. (Control of Substances Hazardous to Health).Riddor Regulation. (Reporting of incidents, diseases, dangerous occurrences).Health and Safety Legislation & Manual Handling\n\nExcellent communication skills\n\nCan work independently or part of a team\n\nBe reliable & keep to schedule\n\nFluent level of English both written and oral\n\nFlexibility will be required\n\nAll posts are subject to satisfactory references, medical and Garda vetting.\n\nNote\n\nThis job description is intended to give the post holder an appreciation of the role and the range of duties, it does not attempt to detail every activity. Given the nature of the work, it must be stressed that maximum flexibility is required to work in the nursing home. Specific tasks and objectives will be agreed with the post holder periodically by the Home Manager.",
     "qualifications": [
+      "Nursing home",
+      "English",
+      "Communication skills",
+      "Long-term care facility",
       "Chemical handling safety procedures",
       "Workplace hazard reporting",
+      "Permanent",
       "House cleaning assistance",
       "Care home",
       "Mops",
-      "English",
       "Laundry sorting",
       "Equipment inspection",
       "Manual handling",
-      "Laundry ironing",
-      "Communication skills"
+      "Private nursing home",
+      "Laundry ironing"
     ],
     "benefits": [],
     "isEnriched": true,
@@ -1601,12 +1741,13 @@
     "town": "midleton",
     "zone": "county",
     "salary": "€14.80 an hour",
-    "contractType": "Part-time",
+    "contractType": "Part-time, Holidays",
     "schedule": "part-time",
     "description": "Job Title: Store Cleaner – Tesco Midleton\nHours: 20 hours per week (5 days a week, 4:00 AM – 8:00 AM) + additional cover shifts as needed\n\nAbout the Role:\nWe are looking for a reliable and detail-oriented Store Cleaner to join our team at Tesco Midleton. You will play a vital role in ensuring our store is spotless, safe, and welcoming for both customers and colleagues before the main trading day begins.\n\nKey Responsibilities:\n\n• Perform thorough cleaning duties across the sales floor, restrooms, colleague areas, and back-of-house spaces.\n• Operate cleaning machinery and use cleaning materials safely in line with health and safety guidelines.\n• Maintain high standards of hygiene and presentation throughout the store.\n• Report any maintenance issues or low stock of cleaning supplies to the supervisor\n\nWhat We’re Looking For:\n\n• Ability to work early morning shifts (4:00 AM – 8:00 AM, 5 days a week).\n• Flexibility to take on extra cover shifts for holidays or absences when required.\n• Strong attention to detail and pride in keeping workspaces clean and tidy.\n• Ability to work independently as well as part of a team.\n• Previous cleaning or retail experience is an advantage, though full training will be provided.\n\nPay: €14.80 per hour\n\nApplication question(s):\n\n• This position requires a 4am start time, can you do this?\n\nWork authorisation:\n\n• Ireland (preferred)\n\nLocation:\n\n• Midleton, County Cork (preferred)\n\nWork Location: In person",
     "qualifications": [
       "Floor cleaning",
       "Machine operation",
+      "Grocery store",
       "Bathroom cleaning"
     ],
     "benefits": [],
@@ -1706,19 +1847,26 @@
     "schedule": "full-time",
     "description": "SPAR Eastgate, an award-winning convenience retailer in Cork, is seeking a motivated, reliable Cleaning Assistant who can work both independently and as part of a team with us at SPAR, Little Island.\n\nLooking for a stable, permanent job? This is a full-time position, offering permanent, full time hours.\n\nWhat You’ll Do:\n\n• Ensure the cleanliness and organization of the food court seating area.\n• Ensure the cleanliness of the toilets.\n• Wash and sanitize dishes, utensils, and kitchen equipment.\n• Dispose of kitchen waste and maintain recycling practices.\n• Collaborate with the kitchen team for seamless operations.\n• Sweeping & mopping of floors\n\nPrior experience isn't required as full training will be provided.\n\nWhat's In It for You:\n\n• Weekly Pay, every Thursday\n• Unlimited access to an online platform offering mental health and wellbeing support.\n• An Employee Assistance Programme to help with everyday issues or larger problems where you may need additional support.\n• Free on-site parking.\n• Discounts on food and refreshing beverages.\n• Training and development opportunities.\n• Refer-a-friend scheme with additional chance to get €150 per successful referral.\n\nAt SPAR Eastgate, we believe in creating a workplace where our employees can thrive and unleash their potential. If you're ready to make a difference and be part of an exciting journey, we want to hear from you!\n\nPay: From €14.94 per hour\n\nExpected hours: 40.0 – 42.5 per week\n\nBenefits:\n\n• Bike to work scheme\n• Employee assistance program\n• Employee discount\n• Food allowance\n• On-site parking\n• Store discount\n\nApplication question(s):\n\n• This is a full-time position, does it suit?\n\nWork authorisation:\n\n• Ireland (required)\n\nLocation:\n\n• Little Island, County Cork (required)\n\nWork Location: In person",
     "qualifications": [
+      "Permanent",
       "Mops",
+      "Bike to work scheme",
       "Food safety sanitising procedures",
+      "Food allowance",
+      "Grocery store",
       "Kitchen waste management",
+      "Food court",
       "Dishwasher",
-      "Bathroom cleaning"
+      "Food and drink venue",
+      "Bathroom cleaning",
+      "On-site parking"
     ],
     "benefits": [
       "Store discount",
-      "Bike to work scheme",
-      "Food allowance",
       "Employee assistance program",
       "Employee discount",
       "Referral programme",
+      "Bike to work scheme",
+      "Food allowance",
       "On-site parking"
     ],
     "isEnriched": true,
@@ -1853,11 +2001,11 @@
     ],
     "benefits": [],
     "isEnriched": true,
-    "url": "https://ie.linkedin.com/jobs/view/cleaner-at-ocs-4502216853",
+    "url": "https://ie.linkedin.com/jobs/view/cleaner-at-ocs-4502209822",
     "sources": [
       {
         "name": "LinkedIn",
-        "url": "https://ie.linkedin.com/jobs/view/cleaner-at-ocs-4502216853"
+        "url": "https://ie.linkedin.com/jobs/view/cleaner-at-ocs-4502209822"
       },
       {
         "name": "SimplyHired.ie",
@@ -1899,8 +2047,8 @@
   {
     "id": "9b2d724fa4ce",
     "title": "Kitchen Porter",
-    "company": "The iNUA Hotel Collection",
-    "rawLocation": "Little Island, County Cork, Ireland",
+    "company": "The iNUA Collection",
+    "rawLocation": "Little Island, County Cork",
     "locationLabel": "Little Island · Cork City",
     "town": "little island",
     "zone": "city",
@@ -1926,15 +2074,15 @@
       "Employee discount"
     ],
     "isEnriched": true,
-    "url": "https://ie.linkedin.com/jobs/view/kitchen-porter-at-the-inua-hotel-collection-4497993516",
+    "url": "https://www.simplyhired.ie/job/r-h7XN5lA8dmVtx-sWEwAIOM1wmkJQVoU9fHb3QAGCAUxx-rijHrCg",
     "sources": [
-      {
-        "name": "LinkedIn",
-        "url": "https://ie.linkedin.com/jobs/view/kitchen-porter-at-the-inua-hotel-collection-4497993516"
-      },
       {
         "name": "SimplyHired.ie",
         "url": "https://www.simplyhired.ie/job/r-h7XN5lA8dmVtx-sWEwAIOM1wmkJQVoU9fHb3QAGCAUxx-rijHrCg"
+      },
+      {
+        "name": "LinkedIn",
+        "url": "https://ie.linkedin.com/jobs/view/kitchen-porter-at-the-inua-hotel-collection-4497993516"
       }
     ],
     "postedAt": "2026-12-09T15:06:01.163Z",
@@ -2231,64 +2379,6 @@
     "isNewToday": false
   },
   {
-    "id": "1c26fa53d60d",
-    "title": "Kitchen Porter",
-    "company": "The Address Cork",
-    "rawLocation": "Cork, County Cork, Ireland",
-    "locationLabel": "Região de Cork",
-    "town": "cork",
-    "zone": "county",
-    "salary": "",
-    "contractType": "",
-    "schedule": "unknown",
-    "description": "Responsible for: To maintain a high standard of operational hygiene in all kitchen areas in compliance with Hotel & Hygiene Regulations\n\nJob Description:\n\n• Areas of responsibility: To complete HACCP checklist\n• Cleaning fridges, Ovens, Food Mixers & Food Stores.\n• Pot wash and area surrounds.\n• Rubbish skip areas\n• Hygiene in Kitchen areas and storage areas.\n• All bins emptied, refuse sacks, boxes etc.\n• Arrive for work, ready to start on time, and wearing full clean uniform as per hotel standard in accordance with company grooming policy and wearing appropriate PPE as assigned by the company.\n• Maintain a high level of personal hygiene (i.e. change aprons/hats etc as required) throughout the duty shift.\n• Carry out cleaning duties as outlined in cleaning schedule and complete daily/weekly cleaning checklists for all cleaning tasks performed.\n• Cleaning of pots, pans equipment etc, as required and ensure they are stored correctly and neatly.\n• Report any damaged equipment to the head chef and/or manager on duty.\n• Emptying of bins when full or as requested.\n• Thorough deep cleaning as per schedule of kitchen/larder areas, equipment and storage areas.\n• Wear relevant protective clothing provided when handling hazardous materials. (e.g. rubber gloves/face masks)\n• Attend training sessions/meetings as required.\n• To report any damaged / defective equipment to the Senior Chef on duty.\n• To ensure that your areas of responsibility are maintained in a safe, hygienic, healthy and hazard free manner and environment.\n• To comply with company policy regarding: Fire, Health & Safety, Hygiene, Food Hygiene and Security.\n• To be aware of and understand your responsibilities outlined in the Health and Safety Statement and Staff Handbook.",
-    "qualifications": [],
-    "benefits": [],
-    "isEnriched": true,
-    "url": "https://ie.talent.com/view?id=536966947988908042",
-    "sources": [
-      {
-        "name": "Talent.com",
-        "url": "https://ie.talent.com/view?id=536966947988908042"
-      }
-    ],
-    "postedAt": "2026-12-16T19:57:40.000Z",
-    "firstSeenAt": "2026-12-11T07:43:40.685Z",
-    "recommendedCv": {
-      "id": "kitchen-porter",
-      "cvCode": "CV 02",
-      "label": "Kitchen Porter (Cozinha/Pratos)",
-      "cvFile": "CV_02_Kitchen_Porter_PT.md",
-      "matchedKeywords": [
-        "kitchen porter",
-        "pot wash"
-      ]
-    },
-    "secondaryCv": {
-      "id": "housekeeper",
-      "cvCode": "CV 03",
-      "label": "Housekeeper (Hotel/Arrumação)"
-    },
-    "alerts": [
-      {
-        "id": "certificate",
-        "level": "medium",
-        "label": "Requisito específico: HACCP / Higiene Alimentar",
-        "detail": "A vaga menciona um requisito ou curso específico: HACCP / Higiene Alimentar."
-      }
-    ],
-    "specificRequirements": [
-      "HACCP / Higiene Alimentar"
-    ],
-    "positives": [
-      "Fins de semana / Turnos"
-    ],
-    "fitScore": 60,
-    "fitTier": "medium",
-    "fitLabel": "Boa chance",
-    "isNewToday": true
-  },
-  {
     "id": "38ba1ba6667d",
     "title": "Housekeeping Assistant",
     "company": "Bishopscourt Nursing Home T12 RV0P",
@@ -2297,18 +2387,22 @@
     "town": "cork",
     "zone": "county",
     "salary": "",
-    "contractType": "Full-time",
+    "contractType": "Full-time, Every weekend",
     "schedule": "flexible",
     "description": "Bishopscourt Nursing Home is a vibrant forward-thinking Nursing Home. Modern and purpose built specifically to cater to the needs of our residents.\n\nWe are currently recruiting for energetic, outgoing and caring housekeeping assistants to join our team.\n\nWe are based in waterfall in Co, Cork. There is no Public Transport to the address having your own transport essential.\n\nWhat can we offer you:\n\n· Employee discount with college road pharmacy on over-the-counter products\n\n· Meals on Duty\n\n· Free parking\n\n· Comprehensive induction, with continued in house training.\n\n, Paid every two weeks\n\nDuties and responsibilities:\n\n· Daily cleaning of the general areas.\n\n· Daily cleaning of residents rooms.\n\n· Wiping down of surfaces.\n\n· Proper use and storage of cleaning equipment and cleaning products.\n\n· Cleaning spillages as they occur and use of wet floor signs.\n\n· Ensure safe work practices are observed and the environment is safe at all times.\n\n· Good Knowledge of Infection Prevention and Control.\n\n· Collection and correct disposal of domestic waste.\n\n. Kitchen Porter\n\n. Laundry\n\nQualifications and skills:\n\n· Previous practical experience working in a similar setting is desirable but not essential.\n\n· Ability to work independently or as part of a team.\n\n· A professional caring and empathic nature.\n\n· Demonstrate flexibility and availability to work allocated hours\n\n· A good level of the English language\n\nPart Time Saturday - Sunday 8.00am-4.00PM\n\nJob Type: Full-time\n\nBenefits:\n\n• On-site parking\n\nWork Location: In person",
     "qualifications": [
+      "Nursing home",
+      "English",
+      "Long-term care facility",
       "House cleaning assistance",
       "Care home",
       "Infection control",
-      "English",
       "Proper waste disposal",
       "Laundry",
       "Infection prevention and control standards",
-      "Commercial cleaning"
+      "Private nursing home",
+      "Commercial cleaning",
+      "On-site parking"
     ],
     "benefits": [
       "Free parking",
@@ -2367,39 +2461,42 @@
     "description": "Marketing Executive\n\nBrands\n\nBare by Vogue, LUNA Professional Haircare, LUNA by Lisa Jordan, and any future NBD Own Brands\n\nReporting to\n\nMarketing Manager\n\nDivision\n\nThe Agency\n\nLocation\n\nNBD HQ, Blarney, Co. Cork (on-site)\n\nContract\n\nFull-time, permanent\n\nAbout The Role\n\nReporting to the Marketing Manager, you'll play a key role in supporting the day-to-day marketing function across NBD's Own Brand portfolio, including Bare by Vogue, LUNA Professional Haircare and LUNA by Lisa Cosmetics.\n\nYou'll help turn marketing strategies and plans into action, supporting the coordination and execution of campaigns, product launches, trade marketing, retail and activations, PR, events and creative projects.\n\nWorking closely with the Marketing Manager, you'll take ownership of assigned marketing projects and deliverables, ensuring activity is executed on time, to a high standard and in line with each brand's identity and commercial objectives. You'll be proactive in your approach, bringing organisation, creativity and attention to detail to everything you do.\n\nYou'll develop an in-depth understanding of our brands, products, launch calendars and retail and salon partners. From bringing product launches to life and getting POS into stores, to coordinating photoshoots, supporting PR activity and managing brand assets, you'll help ensure our brands look iconic, feel premium and perform commercially wherever they show up.\n\nYou'll be part of The Agency, NBD's in-house marketing and creative team, working collaboratively with our design, social, content and digital specialists, as well as our wider sales, education, operations and warehouse teams, to ensure a joined-up approach to marketing across all channels.\n\nThis is a varied, hands-on role and a brilliant opportunity to develop your marketing expertise while playing an active part in building and growing homegrown beauty brands. You'll have plenty of support along the way, with opportunities to take on greater responsibility, develop your skills and grow alongside our expanding Own Brand portfolio.\n\nWhat You'll Do\n\nMarketing calendar campaign execution: Support the Marketing Manager in delivering the marketing calendars across all Own Brands, coordinating seasonal campaigns, promotional activity, key commercial moments and brand initiatives.\n\nNew product launches: Coordinate the day-to-day execution of product launches across the portfolio, including samples, product imagery, copy, sell-in decks, retailer listings, POS, launch kits and stock availability.\n\nRetail partner marketing: Support our retail, trade and distribution partners through the development and coordination of marketing materials, promotional campaigns, product guides, education collateral and in-store activations. Conduct store visits where required to monitor brand visibility and execution.\n\nTrade marketing: Coordinate the production and delivery of POS, CDUs, FSDUs, promotional materials and other trade marketing collateral, liaising with designers, printers, suppliers, sales and warehouse teams.\n\nProject management coordination: Maintain marketing calendars, critical paths, project trackers and launch checklists, proactively following up on actions, managing assigned deadlines and flagging potential risks to the Marketing Manager.\n\nCreative briefing asset coordination: Prepare clear briefs for the wider Agency team, including design, content, social and digital, ensuring all required assets are delivered in line with campaign objectives, brand guidelines and timelines.\n\nPhotoshoots content production: Support the planning and coordination of photoshoots and content days, including schedules, product samples, shot lists, talent, suppliers and on-the-day logistics.\n\nBrand asset management: Maintain organised and up-to-date brand asset libraries, retailer files, product imagery, templates and marketing toolkits, ensuring consistency across all brand touchpoints.\n\nPackaging product development support: Support packaging projects, including new product launches, exclusive editions, seasonal gifting, PR kits and branded merchandise, coordinating artwork, proofs, approvals and timelines.\n\nCopywriting proofreading: Write, edit and proofread marketing copy across packaging, campaigns, retailer materials, product listings, presentations and digital platforms, ensuring accuracy and consistency with each brand's tone of voice.\n\nPR influencer marketing support: Work closely with the PR team to coordinate product samples, press materials, influencer gifting, PR send-outs and campaign requirements.\n\nEvents brand activations: Assist with the planning, organisation and on-the-ground delivery of consumer events, press launches, retail pop-ups, sponsorship activations and trade shows.\n\nCross-functional collaboration: Act as a day-to-day marketing point of contact for internal teams and external partners on assigned projects, ensuring clear communication, timely follow-ups and alignment across departments.\n\nInternational marketing support: Assist with the preparation of marketing toolkits, presentations, product information and adapted campaign materials for international retailers and distributors.\n\nBudget supplier administration: Support the Marketing Manager with day-to-day budget tracking, supplier quotations, purchase orders, invoices and marketing expenditure.\n\nMarketing reporting performance: Support the preparation of campaign, launch and activation reports, gathering feedback, performance data and key learnings to inform future marketing activity.\n\nMarket competitor insights: Keep up to date with industry trends, competitor activity, retailer initiatives and emerging opportunities across the tanning, cosmetics, skincare and professional haircare categories, sharing relevant insights with the wider team.\n\nDay-to-day marketing support: Provide ongoing operational and administrative support to the Marketing Manager, proactively identifying upcoming requirements, responding to marketing requests and ensuring the smooth running of the Own Brand marketing function.\n\nWhat You'll Bring\n\nExperience: at least 1–2 years in a marketing, brand or trade marketing role, ideally with a beauty, tan, skincare, cosmetics or haircare brand.\n\nA passion for beauty: a genuine love of the category and of building brands people love.\n\nOrganisation: the ability to juggle multiple brands, lots of launches and plenty of deadlines without dropping the ball.\n\nStrong writing: a good eye for copy, detail and tone of voice.\n\nA creative eye: an instinct for what makes a brand look premium.\n\nPeople skills: confidence working with everyone from the warehouse team to retail buyers, salon owners and brand ambassadors.\n\nTools: good working knowledge of Google Workspace.\n\nA can-do attitude: happy to roll up your sleeves, especially around launches and events.\n\nDriving licence: a full clean licence for store and salon visits and events.\n\nNice to Have\n\nExperience working with retailers on promotions, listings or in-store activations.\n\nExperience with salons or the professional haircare channel.\n\nExperience working with POS, printing or packaging suppliers.\n\nExperience supporting events, activations or photoshoots.\n\nFamiliarity with Canva or Adobe Creative Suite.\n\nA qualification in marketing, business or a related discipline.\n\nBenefits\n\n20 days' annual leave with incremental days for service awarded\n\nEarly finish on Fridays\n\nCompany pension\n\n40% staff discount\n\nDeath in Service Benefit\n\nAvivacare\n\nEAP Assistance\n\nPRSA access\n\nFree onsite parking\n\nBike to Work Scheme",
     "qualifications": [
       "Google Suite",
+      "Marketing",
+      "POS",
+      "In-person",
+      "Business",
+      "Editing",
       "Budget management",
       "Purchase orders",
       "Report generation",
-      "Marketing",
       "Branding consistency",
       "Performance reporting",
       "Event vendor coordination",
+      "Bike to work scheme",
       "Content creation",
       "Stakeholder coordination",
       "Task prioritisation",
       "Calendar management",
+      "Company pension",
       "File management",
-      "POS",
       "Supplier communication",
       "Relationship management",
       "Management reporting",
       "Public relations",
       "Productivity software",
       "Cross-functional collaboration",
-      "Business",
       "Budget tracking",
-      "Marketing",
-      "Editing",
       "On-site event coordination",
       "Progress tracking (project management tasks)",
-      "Copywriting"
+      "Copywriting",
+      "On-site parking"
     ],
     "benefits": [
       "Free parking",
-      "Bike to work scheme",
       "Annual leave",
-      "Company pension",
       "Employee assistance program",
+      "Bike to work scheme",
+      "Company pension",
       "On-site parking"
     ],
     "isEnriched": true,
@@ -2450,12 +2547,18 @@
     "town": "cork",
     "zone": "county",
     "salary": "",
-    "contractType": "Permanent, Graduate, Fixed term",
-    "schedule": "flexible",
+    "contractType": "Evening shift",
+    "schedule": "part-time",
     "description": "Location\n\nCork, Co. Cork, Ireland\n\nCapabilities\n\nEnvironmental\n\nOffice Setup\n\nHybrid\n\nJob ID\n\n#49564\n\nIndustry\n\nEnvironmental\n\nAt Jacobs, we're challenging today to reinvent tomorrow by solving the world's most critical problems for thriving cities, resilient environments, mission-critical outcomes, operational advancement, scientific discovery and cutting-edge manufacturing, turning abstract ideas into realities that transform the world for good.\n\nYour impact\n\n➡️ Join our passionate ecology team and make a real difference in protecting wildlife and habitats across Ireland.\n\n➡️ As a Survey Assistant, you’ll play a vital role in collecting data that informs sustainable development and conservation efforts.\n\n➡️ From bats and birds to badgers and newts, your work will help safeguard species and ecosystems for future generations.\n\n➡️ This is your chance to turn your enthusiasm for nature into meaningful action\n\nWe Offer\n\nCompetitive hourly rate\n\n️ Accrued holiday at a rate of 1.2 hours per 10 hours worked\n\nAbout the Opportunity\n\nWe’re looking for seasonal survey assistants to support our experienced ecologists on a variety of projects. You’ll work alongside specialists in bats, water voles, botany, and ornithology, gaining hands-on experience in ecological surveying and data collection.\n\n• ️ Start Date: Onboarding from 5th April, work begins 12th April\n• ️ Locations: Cork, Dublin\n• ️ Field-Based Role: Expect early mornings, late evenings, and occasional overnight stays (all travel and accommodation expenses covered)\n• ️ Contract Type: Zero-Hour Contract\n\nWhat does a Zero-Hour Contract mean for you? Key Benefits:\n\n• Flexibility & Control: Choose when you work, ideal for balancing jobs with education, family, or other commitments.\n• Statutory Rights: You’re entitled to core rights like National Minimum/Living Wage, paid holiday, rest breaks, payslips.\n• Opportunity & Experience: Great for building skills, gaining experience, and potentially moving into permanent roles.\n\nIt’s important for you to consider that income and hours are variable, so earnings aren’t guaranteed.\n\nWhether you’re a recent graduate, a keen naturalist, or an experienced consultant, we’d love to hear from you.\n\nHere's what you'll need\n\nEssential:\n\n✅ Enthusiasm for wildlife or ecology\n\n✅ Organised and dependable\n\n✅ Happy to work away from home\n\n✅ Driving licence (please specify on your CV)\n\n✅ Right to work in the UK\n\nDesirable:\n\n✅ Degree in ecology or related subject\n\n✅ Previous experience in ecological surveys\n\n✅ Eligibility for CIEEM membership\n\nYou’ll need flexibility for unsociable hours (bat surveys at night, bird surveys at dawn) and a proactive mindset to thrive in this dynamic role.\n\n@Jacobs. A world where you can.\n\n#LI-MW3\n\nJoining Jacobs not only connects you locally but globally. Our values stand on a foundation of safety, integrity, inclusion and belonging. We put people at the heart of our business, and we truly believe that by supporting one another through our culture of caring, we all succeed. We value positive mental health and a sense of belonging for all employees.\n\nWith safety and flexibility always top of mind, we’ve gone beyond traditional ways of working so you have the support, means and space to maximize your potential. You’ll uncover flexible working arrangements, benefits, and opportunities, from well-being benefits to our global giving and volunteering program, to exploring new and inventive ways to help our clients make the world a better place. No matter what drives you, you’ll discover how you can cultivate, nurture, and achieve your goals – all at a single global company. Find out more about life at Jacobs.\n\nWe aim to embed inclusion and belonging in everything we do. We know that if we are inclusive, we’re more connected and creative. We accept people for who they are, and we champion the richness of different perspectives, lived experiences and backgrounds in the workplace, as a source of learning and innovation. We are committed to building vibrant communities within Jacobs, including through our Jacobs Employee Networks, Communities of Practice and our Find Your Community initiatives, allowing every employee to find connection, purpose, and belonging. Find out more about our Jacobs Employee Networks here.\n\nJacobs partners with VERCIDA to help us attract and retain talent from a wide range of backgrounds. For greater online accessibility please visit https://www.vercida.com/uk/employers/jacobs to view and access our roles.\n\nAs a disability confident employer, we will interview disabled candidates who best meet the criteria. We welcome applications from candidates who are seeking flexible working and from those who may not meet all the listed requirements for a role.\n\nWe value collaboration and believe that in-person interactions are crucial for both our culture and client delivery. We empower employees with our hybrid working policy, allowing them to split their work week between Jacobs offices/projects and remote locations enabling them to deliver their best work.\n\nYour application experience is important to us, and we’re keen to adapt to make every interaction even better. If you require further support or reasonable adjustments with regards to the recruitment process (for example, you require the application form in a different format), please contact the team via Careers Support.",
     "qualifications": [
+      "Office",
       "Bachelor's degree",
-      "Data collection"
+      "No degree",
+      "Outdoor work",
+      "Permanent",
+      "Graduate",
+      "Data collection",
+      "Fixed term"
     ],
     "benefits": [
       "Annual leave"
@@ -2503,7 +2606,7 @@
     "id": "839cbb056dab",
     "title": "Night Cleaner",
     "company": "Carrigaline Court Hotel",
-    "rawLocation": "Carrigaline, County Cork, IE",
+    "rawLocation": "Carrigaline, County Cork",
     "locationLabel": "Carrigaline · Região de Cork",
     "town": "carrigaline",
     "zone": "county",
@@ -2518,8 +2621,12 @@
     ],
     "benefits": [],
     "isEnriched": true,
-    "url": "https://ie.talent.com/view?id=537300462115171995",
+    "url": "https://www.simplyhired.ie/job/VKnjyGdyZkVs391whKYUEdMnz0grF5UGP0E3U1aht-cZopyU7xSotA",
     "sources": [
+      {
+        "name": "SimplyHired.ie",
+        "url": "https://www.simplyhired.ie/job/VKnjyGdyZkVs391whKYUEdMnz0grF5UGP0E3U1aht-cZopyU7xSotA"
+      },
       {
         "name": "Talent.com",
         "url": "https://ie.talent.com/view?id=537300462115171995"
@@ -2527,10 +2634,6 @@
       {
         "name": "LinkedIn",
         "url": "https://ie.linkedin.com/jobs/view/night-cleaner-at-carrigaline-court-hotel-leisure-centre-4499009464"
-      },
-      {
-        "name": "SimplyHired.ie",
-        "url": "https://www.simplyhired.ie/job/VKnjyGdyZkVs391whKYUEdMnz0grF5UGP0E3U1aht-cZopyU7xSotA"
       }
     ],
     "postedAt": "2026-12-08T19:11:58.000Z",
@@ -2566,7 +2669,7 @@
     "id": "630b56303a2f",
     "title": "Kitchen Porter",
     "company": "Carrigaline Court Hotel",
-    "rawLocation": "Carrigaline, County Cork, IE",
+    "rawLocation": "Carrigaline, County Cork",
     "locationLabel": "Carrigaline · Região de Cork",
     "town": "carrigaline",
     "zone": "county",
@@ -2585,8 +2688,12 @@
     ],
     "benefits": [],
     "isEnriched": true,
-    "url": "https://ie.talent.com/view?id=538910629331742284",
+    "url": "https://www.simplyhired.ie/job/JHiChnq-14rPiSdYWXn0d5BMUSepShuYR_CbAXZbRAnT9BNpgwew0g",
     "sources": [
+      {
+        "name": "SimplyHired.ie",
+        "url": "https://www.simplyhired.ie/job/JHiChnq-14rPiSdYWXn0d5BMUSepShuYR_CbAXZbRAnT9BNpgwew0g"
+      },
       {
         "name": "Talent.com",
         "url": "https://ie.talent.com/view?id=538910629331742284"
@@ -2594,10 +2701,6 @@
       {
         "name": "LinkedIn",
         "url": "https://ie.linkedin.com/jobs/view/kitchen-porter-at-carrigaline-court-hotel-leisure-centre-4498652340"
-      },
-      {
-        "name": "SimplyHired.ie",
-        "url": "https://www.simplyhired.ie/job/JHiChnq-14rPiSdYWXn0d5BMUSepShuYR_CbAXZbRAnT9BNpgwew0g"
       }
     ],
     "postedAt": "2026-12-07T20:21:28.536Z",
@@ -2775,24 +2878,29 @@
     "description": "We're Hiring! Yard &Warehouse Operative – New Carrigaline Branch\n\nJoin a team where your contribution truly matters.\n\nMcMahons Builders Providers has been at the heart of the Irish building industry for nearly 200 years. With a network of now 13 branches, a Truss Manufacturing plant, and three Hardwood & Sheet Material centres, we proudly serve trade professionals, DIY enthusiasts, and homeowners alike.\n\nOur Carrigaline branch is our newest, greenfield branch, giving you the opportunity to help shape it from day-1 as a hands-on Yard/Warehouse Operative in our team.\n\nWhat the Role Involves\n\nThis is a fast-paced role where no two days are the same. You’ll be a key part of the team, helping to keep our yard running smoothly and ensuring our internal customers receive the best service possible.\n\nYour responsibilities will include:\n\nUnloading deliveries of building materials and stock.\n\nPicking and preparing customer orders with care and efficiency.\n\nLoading delivery trucks for dispatch.\n\nKeeping the yard, warehouse, and shop clean, safe, and well-organised.\n\nWorking closely with your team across transport and sales to ensure excellent customer service.\n\nSupporting with stock checks, cycle counts, and general warehouse organisation.\n\nPitching in wherever needed to keep things moving – especially during busy periods.\n\nFollowing all safety procedures and operational standards.\n\nWhat We're Looking For\n\nWe’re not just hiring for skills – we’re hiring for attitude. If you’re someone who takes initiative, works well under pressure, and enjoys being part of a team that supports each other, we’d love to hear from you.\n\nIdeal candidates will have:\n\nA forklift licence (or a willingness to obtain one – training can be provided).\n\nPrevious experience in a yard or warehouse role.\n\nSome knowledge of building materials – or a genuine interest in learning.\n\nStrong customer service skills and a friendly, approachable manner.\n\nGood communication skills and a team-focused mindset.\n\nA proactive attitude and the flexibility to jump in wherever needed.\n\nBasic computer literacy.\n\nWhy Join McMahons?\n\nWe value our people and offer a supportive working environment with real opportunities to grow. Our benefits include:\n\nCompetitive pay and pension scheme\n\nEmployee referral bonus\n\nPaid maternity/paternity leave\n\nService awards and increased holiday entitlement\n\nHealth and wellness supports, including annual health checks and EAP\n\nBike to work scheme\n\nDeath in service benefit (eligibility criteria apply)\n\nFurther education and training support\n\nGenerous staff discount\n\nOn-site parking\n\nReady to build your future with McMahons?\n\nApply today and become part of a trusted name in building supplies – where teamwork, service, and a can-do attitude make all the difference.",
     "qualifications": [
       "Customer service",
-      "Forklift Licence",
-      "Cycle-counting stock management",
-      "Organising storage areas",
-      "Receiving shipments",
+      "No degree",
+      "Warehouse",
       "Cleaning",
       "Warehouse experience",
       "Computer skills",
+      "Communication skills",
+      "Forklift Licence",
+      "Cycle-counting stock management",
+      "Bike to work scheme",
+      "Organising storage areas",
+      "Receiving shipments",
+      "Home improvements store",
       "Materials handling",
       "Cross-functional collaboration",
       "Picking & packing",
-      "Communication skills",
       "Order picker",
-      "Load & unload"
+      "Load & unload",
+      "On-site parking"
     ],
     "benefits": [
-      "Bike to work scheme",
       "Employee assistance program",
       "Referral programme",
+      "Bike to work scheme",
       "On-site parking"
     ],
     "isEnriched": true,
@@ -3091,13 +3199,92 @@
     "isNewToday": false
   },
   {
-    "id": "2380482aa2be",
-    "title": "General Operative",
-    "company": "hays-gcj-v4-pd-online",
-    "rawLocation": "Cork",
-    "locationLabel": "Cork",
-    "town": "cork",
+    "id": "69b14f5fb1c5",
+    "title": "Forklift Driver / General Operative",
+    "company": "M.D. O'Shea and Sons",
+    "rawLocation": "Ballincollig, County Cork",
+    "locationLabel": "Ballincollig · Cork City",
+    "town": "ballincollig",
     "zone": "city",
+    "salary": "€15–€16 an hour",
+    "contractType": "Permanent, Full-time",
+    "schedule": "full-time",
+    "description": "We are seeking an experienced forklift operator to join our team. The ideal candidate will have experience operating forklifts and be knowledgeable in material handling practices. The successful candidate will be responsible for moving and stacking materials, loading and unloading trucks and ensuring that all materials are handled safely and efficiently.\n\nResponsibilities:\n\nOperate forklifts to move, stack, load and unload materials\n\nEnsure that all materials are handled safely and efficiently, and follow established material handling procedures\n\nComplete required paperwork including delivery receipts.\n\nAssist with other tasks as needed, such as inventory management and general warehouse duties\n\nRequirements:\n\n• Valid forklift operator certification\n• Minimum of 2 years of experience operating forklifts in a warehouse or manufacturing environment\n• Ability to work in a fast-paced environment and handle multiple tasks simultaneously\n• Strong attention to detail and ability to follow established procedures\n• Good communication and interpersonal skills\n\nIf you’re interested in applying for this position, please submit your CV and any details outlining your qualifications and experience as a forklift operator.\n\nPay: €15.00-€16.00 per hour\n\nBenefits:\n\n• Bike to work scheme\n• Company events\n• Company pension\n• Employee assistance program\n• On-site parking\n• Sick pay\n\nWork Location: In person",
+    "qualifications": [
+      "Record-keeping",
+      "Forklift Licence",
+      "Forklift",
+      "Warehouse experience",
+      "Materials handling",
+      "Communication skills",
+      "Load & unload"
+    ],
+    "benefits": [
+      "Bike to work scheme",
+      "Company pension",
+      "Company events",
+      "Employee assistance program",
+      "Sick pay",
+      "On-site parking"
+    ],
+    "isEnriched": true,
+    "url": "https://www.simplyhired.ie/job/3fGF5IfOUYdd97dSZQyyaUkcvYhgUQB6n44MAaKvwailA8ifilgyiw",
+    "sources": [
+      {
+        "name": "SimplyHired.ie",
+        "url": "https://www.simplyhired.ie/job/3fGF5IfOUYdd97dSZQyyaUkcvYhgUQB6n44MAaKvwailA8ifilgyiw"
+      }
+    ],
+    "postedAt": "2026-12-17T13:33:56.078Z",
+    "firstSeenAt": "2026-12-17T19:51:13.949Z",
+    "recommendedCv": {
+      "id": "warehouse",
+      "cvCode": "CV 04",
+      "label": "Warehouse / Estoque",
+      "cvFile": "CV_04_Warehouse_Estoque_PT.md",
+      "matchedKeywords": [
+        "warehouse",
+        "general operative"
+      ]
+    },
+    "secondaryCv": null,
+    "alerts": [
+      {
+        "id": "experience",
+        "level": "medium",
+        "label": "Pede muita experiência",
+        "detail": "Pede vários anos de experiência ou função de liderança."
+      },
+      {
+        "id": "full-time-only",
+        "level": "medium",
+        "label": "Aparece como Full-time",
+        "detail": "Verifique se aceitam estudante ou se o horário bate com o seu."
+      },
+      {
+        "id": "certificate-hard",
+        "level": "high",
+        "label": "Exige licença/certificado: Empilhadeira (Forklift)",
+        "detail": "Esta vaga pede um documento ou licença específica que precisa ter antes de trabalhar: Empilhadeira (Forklift)."
+      }
+    ],
+    "specificRequirements": [
+      "Empilhadeira (Forklift)"
+    ],
+    "positives": [],
+    "fitScore": 32,
+    "fitTier": "low",
+    "fitLabel": "Ver requisitos",
+    "isNewToday": true
+  },
+  {
+    "id": "be1020d58b2f",
+    "title": "General Operative",
+    "company": "Bord Gáis Energy",
+    "rawLocation": "Cork, County Cork",
+    "locationLabel": "Região de Cork",
+    "town": "cork",
+    "zone": "county",
     "salary": "€30,000–€35,000 a year",
     "contractType": "Full-time",
     "schedule": "full-time",
@@ -3130,15 +3317,15 @@
     ],
     "benefits": [],
     "isEnriched": true,
-    "url": "https://ie.talent.com/view?id=568794989888545274",
+    "url": "https://www.simplyhired.ie/job/tLEEkDPgFuWyPtrhWsrf1dxZTAFLcYPKx013WoP3GPnV2J3n8dIoiA",
     "sources": [
-      {
-        "name": "Talent.com",
-        "url": "https://ie.talent.com/view?id=568794989888545274"
-      },
       {
         "name": "SimplyHired.ie",
         "url": "https://www.simplyhired.ie/job/tLEEkDPgFuWyPtrhWsrf1dxZTAFLcYPKx013WoP3GPnV2J3n8dIoiA"
+      },
+      {
+        "name": "Talent.com",
+        "url": "https://ie.talent.com/view?id=568794989888545274"
       }
     ],
     "postedAt": "2026-12-16T23:02:33.000Z",
@@ -3186,161 +3373,10 @@
       "Empilhadeira (Forklift)"
     ],
     "positives": [],
-    "fitScore": 28,
+    "fitScore": 20,
     "fitTier": "low",
     "fitLabel": "Ver requisitos",
     "isNewToday": true
-  },
-  {
-    "id": "bf56d40a833b",
-    "title": "Warehouse Operative - Cork",
-    "company": "DHL Global Forwarding (Ireland) Limited",
-    "rawLocation": "Cork, Munster, Ireland",
-    "locationLabel": "Cork",
-    "town": "cork",
-    "zone": "city",
-    "salary": "€28,300–€40,600 a year",
-    "contractType": "Permanent, Full-time",
-    "schedule": "flexible",
-    "description": "Role title\n\nWarehouse Operative\n\nBusiness unit\n\nDHL Global Forwarding\n\nLocation\n\nBarnahely, Ringaskiddy, Co.Cork\n\nScope of role\n\nTo fulfil general warehouse related tasks within the customer site\n\nReporting line\n\nAssistant Team Lead\n\nDotted reporting line\n\nN/A\n\nDirect reports\n\nN/A\n\nWorking days and hours\n\n5 over 2, 07.00-19.00\n\nKey accountabilities\n\n· Pick orders in preparation for outgoing replenishment\n\n· Pick ADHOC material requests as required\n\n· Maintain cleaning materials to high standards\n\n· Work in cleanroom following GMP and SOP's\n\n· Liaise with manufacturing staff on daily requirements\n\n· Deal with customers’ requests\n\n· Collaborate with warehouse receiving team in labelling, forklift driving and any other requirements\n\n· General warehouse support tasks\n\n· Follow policies and procedures to ensure optimum storage and handling of products and materials in the warehouse and production areas.\n\n· Maintain Health and Safety standards. Working in a safe and effective manner, in line with the training that is delivered to you and attend all training courses set out by the company\n\n· Maintaining general housekeeping\n\n· Ability to effectively communicate with internal and external customers\n\n· Ensure operational compliance to all revenue and international trade legislative requirements, and all requirements under Data Protection Legislation in addition to all DHL Global Forwarding Ireland policies and procedures (H&S, Quality, Environmental, HR, etc), and work in a manner that supports the Company environment programme.\n\n· Participate in the implementation of operational processes and perform work to the standards of Good Distribution practice (GDP) for Life Science business, as required.\n\nCompetencies\n\nRelationships with others\n\nCommunicates openly and honestly, treats others with respect, values diversity, builds trust, maintains effective relationships, stays calm with difficult individuals, and listens well.\n\nTeamwork\n\nCommitted to fulfilling their role, supports team members, shares knowledge freely, contributes to team spirit, collaborates to achieve objectives, maintains quality and quantity of work, and motivates colleagues.\n\nCustomer orientation\n\nBases decisions on customer impact, builds and maintains effective relationships, focuses on customer needs, solves problems quickly, and strives to exceed customer expectations.\n\nProblem solving\n\nIdentifies issues and opportunities, uses formal techniques to find root causes, evaluates risks, analyses causes and effects, solves problems quickly, establishes effective processes, and communicates solutions.\n\nCommitment to excel\n\nAchieves targets, takes on additional roles, reviews processes, seeks feedback, adheres to DHL's values, embraces change, is flexible, seeks opportunities, provides advice, and keeps skills updated.\n\nProcedural skills\n\nOrganises workload, selects and follows appropriate procedures, meets deadlines, improves existing procedures, and creates new procedures.\n\nAttention to detail\n\nWorks accurately with large amounts of data, applies high attention to detail in written documents, and ensures procedural completion.\n\nExperience and qualifications\n\nExpected experience\n\n· 2 years of experience in a similar role\n\n· VNA forklift experience\n\n· Experience handling pharma good desirable working to GMP standards\n\nExpected qualifications\n\n· Leaving certificate or equivalent required\n\n· Freight Forwarding/Logistics degree desirable\n\n· Basic computer knowledge, MS Office, SAP, WMS\n\nThe above statements are intended to describe the general nature and level of work performed by people assigned to this role. They are not intended to be construed as an exhaustive list of all job duties performed. The Company reserves the right to revise or amend duties at any time.\n\nWe are committed to equal opportunity and reject any forms of discrimination. The basis for employee selection at DHL Group is qualifications, performance, skills and experience.\n\nBenefits:\n\n• Bike to work scheme\n• Company pension\n• Employee assistance program\n• Gym membership\n• On-site parking\n• Sick pay\n\nApplication question(s):\n\n• Do you have a valid category B driver's license\n• Do you have experience handling pharmaceutical goods\n\nExperience:\n\n• VNA Forklift: 1 year (preferred)\n• warehouse: 2 years (preferred)\n\nWork authorisation:\n\n• Ireland (preferred)\n\nWork Location: In person",
-    "qualifications": [
-      "Warehouse",
-      "Receiving shipments",
-      "Company pension",
-      "On-site parking",
-      "Forklift",
-      "Cleaning",
-      "Warehouse experience",
-      "Computer skills",
-      "Construction experience",
-      "Communication skills",
-      "Reach truck",
-      "Record-keeping",
-      "Counterbalance forklift operation",
-      "Packing",
-      "Forklift Licence",
-      "Cycle-counting stock management",
-      "Reach Forklift Licence",
-      "Inbound logistics",
-      "Stock management software",
-      "Manual handling protocols",
-      "Bike to work scheme",
-      "Organising storage areas",
-      "Incoming goods inspection",
-      "Materials handling",
-      "Pallet jack",
-      "Cross-functional collaboration",
-      "Order picker",
-      "Load & unload",
-      "Computer literacy",
-      "No degree",
-      "Data entry",
-      "Organisational skills",
-      "Permanent",
-      "Operations management",
-      "Palletised goods handling",
-      "Warehouse management system",
-      "Updating stock records",
-      "Leaving certificate",
-      "Customer communication",
-      "Labelling",
-      "Client communication",
-      "Industrial setting",
-      "GMP",
-      "Customer enquiry handling",
-      "Client services",
-      "Data protection compliance",
-      "Productivity software",
-      "Very narrow aisle (VNA) truck",
-      "SAP ERP",
-      "EU Good Distribution Practice (GDP)",
-      "B Driving Licence"
-    ],
-    "benefits": [
-      "Annual leave",
-      "Employee discount",
-      "Employee assistance program",
-      "Gym membership",
-      "Sick pay",
-      "Bike to work scheme",
-      "Company pension",
-      "On-site parking"
-    ],
-    "isEnriched": true,
-    "url": "https://ie.talent.com/view?id=621532464886258692",
-    "sources": [
-      {
-        "name": "Talent.com",
-        "url": "https://ie.talent.com/view?id=621532464886258692"
-      },
-      {
-        "name": "SimplyHired.ie",
-        "url": "https://www.simplyhired.ie/job/oxRoNtmF7wPT9VZXdzodWG91_yH24lqQ1AGmZNiV41_mcN_M4r2uKA"
-      },
-      {
-        "name": "LinkedIn",
-        "url": "https://ie.linkedin.com/jobs/view/warehouse-operative-at-ashgrove-renewables-4496918868"
-      }
-    ],
-    "postedAt": "2026-12-08T12:11:03.000Z",
-    "firstSeenAt": "2026-12-06T18:10:10.834Z",
-    "recommendedCv": {
-      "id": "warehouse",
-      "cvCode": "CV 04",
-      "label": "Warehouse / Estoque",
-      "cvFile": "CV_04_Warehouse_Estoque_PT.md",
-      "matchedKeywords": [
-        "warehouse",
-        "stock",
-        "picker",
-        "packing",
-        "replenishment"
-      ]
-    },
-    "secondaryCv": null,
-    "alerts": [
-      {
-        "id": "driving",
-        "level": "high",
-        "label": "Exige carro / CNH",
-        "detail": "A vaga cita carteira de motorista ou carro próprio."
-      },
-      {
-        "id": "experience",
-        "level": "medium",
-        "label": "Pede muita experiência",
-        "detail": "Pede vários anos de experiência ou função de liderança."
-      },
-      {
-        "id": "certificate-hard",
-        "level": "high",
-        "label": "Exige licença/certificado: Empilhadeira (Forklift)",
-        "detail": "Esta vaga pede um documento ou licença específica que precisa ter antes de trabalhar: Empilhadeira (Forklift)."
-      },
-      {
-        "id": "certificate",
-        "level": "medium",
-        "label": "Requisito específico: Regras GMP / Cleanroom",
-        "detail": "A vaga menciona um requisito ou curso específico: Regras GMP / Cleanroom."
-      },
-      {
-        "id": "manual-handling",
-        "level": "info",
-        "label": "Pede Manual Handling (curso rápido)",
-        "detail": "É um curso curto e comum na Irlanda que dá para fazer online em poucas horas."
-      }
-    ],
-    "specificRequirements": [
-      "Empilhadeira (Forklift)",
-      "Regras GMP / Cleanroom"
-    ],
-    "positives": [
-      "Part-time / Flexível"
-    ],
-    "fitScore": 19,
-    "fitTier": "low",
-    "fitLabel": "Ver requisitos",
-    "isNewToday": false
   },
   {
     "id": "abf3330e60d9",
@@ -3355,23 +3391,26 @@
     "schedule": "full-time",
     "description": "Are you an experienced warehouse order picker with forklift skills? Do you thrive in a fast-paced environment? We are looking for a motivated and detail-oriented individual to join our dynamic team!\n\nAccurately pick and pack customer orders for shipment\n\nOperate forklifts to move, stack, and organize stock within the warehouse\n\nLoad and unload deliveries, ensuring safety and efficiency\n\nConduct routine equipment checks to ensure safe operation\n\nMaintain a clean and organized workspace\n\nAssist with stock management and inventory control\n\nRequirements:\n\nProven experience as an order picker in a warehouse environment\n\nForklift certification and hands-on experience\n\nAbility to lift and move heavy objects\n\nStrong attention to detail and accuracy\n\nAbility to work well in a team environment and meet deadlines\n\nPreferred: Full, clean driver's licence\n\nWhy Join Us?\n\nDelforno offer a competitive salary and benefits package.\n\nFriendly and supportive team environment.\n\nOpportunities for career growth and development.\n\nJoin us and become a vital part of our success!\n\nJob Type: Full-time\n\nBenefits:\n\nEmployee assistance program\n\nOn-site parking\n\nStore discount\n\nWellness program\n\nSchedule:\n\nDay shift\n\nExperience:\n\nWarehouse: 1 year (preferred)\n\nLicence/Certification:\n\nManual Handling Certificate (preferred)\n\nForklift licence/qualification (preferred)\n\nWork Location: In person\n\nReference ID: Kinsale Road Cork Warehouse\n\nWork Location: In person\n\nPay: €31,300.00-€40,500.00 per year\n\nWork Location: In person",
     "qualifications": [
-      "Van driver",
       "Inventory control",
+      "Forklift",
+      "Warehouse",
+      "Cleaning",
+      "Warehouse experience",
+      "Van driver",
+      "Permanent",
       "Packing",
       "Forklift Licence",
       "Manual Handling Certificate",
-      "Forklift",
       "Organising storage areas",
       "Packaging",
       "Warehouse equipment pre-use checks",
-      "Cleaning",
-      "Warehouse experience",
       "Equipment inspection",
       "Equipment pre-use inspection",
       "Materials handling",
       "Picking & packing",
       "Order picker",
-      "Load & unload"
+      "Load & unload",
+      "On-site parking"
     ],
     "benefits": [
       "Store discount",
@@ -3441,6 +3480,157 @@
     "isNewToday": false
   },
   {
+    "id": "7a6fc62a9c11",
+    "title": "Warehouse Operative - Cork",
+    "company": "COMMERCIAL VEHICLE COMPONENTS LTD",
+    "rawLocation": "Cork, County Cork",
+    "locationLabel": "Região de Cork",
+    "town": "cork",
+    "zone": "county",
+    "salary": "€28,300–€40,600 a year",
+    "contractType": "Permanent, Full-time",
+    "schedule": "flexible",
+    "description": "Role title\n\nWarehouse Operative\n\nBusiness unit\n\nDHL Global Forwarding\n\nLocation\n\nBarnahely, Ringaskiddy, Co.Cork\n\nScope of role\n\nTo fulfil general warehouse related tasks within the customer site\n\nReporting line\n\nAssistant Team Lead\n\nDotted reporting line\n\nN/A\n\nDirect reports\n\nN/A\n\nWorking days and hours\n\n5 over 2, 07.00-19.00\n\nKey accountabilities\n\n· Pick orders in preparation for outgoing replenishment\n\n· Pick ADHOC material requests as required\n\n· Maintain cleaning materials to high standards\n\n· Work in cleanroom following GMP and SOP's\n\n· Liaise with manufacturing staff on daily requirements\n\n· Deal with customers’ requests\n\n· Collaborate with warehouse receiving team in labelling, forklift driving and any other requirements\n\n· General warehouse support tasks\n\n· Follow policies and procedures to ensure optimum storage and handling of products and materials in the warehouse and production areas.\n\n· Maintain Health and Safety standards. Working in a safe and effective manner, in line with the training that is delivered to you and attend all training courses set out by the company\n\n· Maintaining general housekeeping\n\n· Ability to effectively communicate with internal and external customers\n\n· Ensure operational compliance to all revenue and international trade legislative requirements, and all requirements under Data Protection Legislation in addition to all DHL Global Forwarding Ireland policies and procedures (H&S, Quality, Environmental, HR, etc), and work in a manner that supports the Company environment programme.\n\n· Participate in the implementation of operational processes and perform work to the standards of Good Distribution practice (GDP) for Life Science business, as required.\n\nCompetencies\n\nRelationships with others\n\nCommunicates openly and honestly, treats others with respect, values diversity, builds trust, maintains effective relationships, stays calm with difficult individuals, and listens well.\n\nTeamwork\n\nCommitted to fulfilling their role, supports team members, shares knowledge freely, contributes to team spirit, collaborates to achieve objectives, maintains quality and quantity of work, and motivates colleagues.\n\nCustomer orientation\n\nBases decisions on customer impact, builds and maintains effective relationships, focuses on customer needs, solves problems quickly, and strives to exceed customer expectations.\n\nProblem solving\n\nIdentifies issues and opportunities, uses formal techniques to find root causes, evaluates risks, analyses causes and effects, solves problems quickly, establishes effective processes, and communicates solutions.\n\nCommitment to excel\n\nAchieves targets, takes on additional roles, reviews processes, seeks feedback, adheres to DHL's values, embraces change, is flexible, seeks opportunities, provides advice, and keeps skills updated.\n\nProcedural skills\n\nOrganises workload, selects and follows appropriate procedures, meets deadlines, improves existing procedures, and creates new procedures.\n\nAttention to detail\n\nWorks accurately with large amounts of data, applies high attention to detail in written documents, and ensures procedural completion.\n\nExperience and qualifications\n\nExpected experience\n\n· 2 years of experience in a similar role\n\n· VNA forklift experience\n\n· Experience handling pharma good desirable working to GMP standards\n\nExpected qualifications\n\n· Leaving certificate or equivalent required\n\n· Freight Forwarding/Logistics degree desirable\n\n· Basic computer knowledge, MS Office, SAP, WMS\n\nThe above statements are intended to describe the general nature and level of work performed by people assigned to this role. They are not intended to be construed as an exhaustive list of all job duties performed. The Company reserves the right to revise or amend duties at any time.\n\nWe are committed to equal opportunity and reject any forms of discrimination. The basis for employee selection at DHL Group is qualifications, performance, skills and experience.\n\nBenefits:\n\n• Bike to work scheme\n• Company pension\n• Employee assistance program\n• Gym membership\n• On-site parking\n• Sick pay\n\nApplication question(s):\n\n• Do you have a valid category B driver's license\n• Do you have experience handling pharmaceutical goods\n\nExperience:\n\n• VNA Forklift: 1 year (preferred)\n• warehouse: 2 years (preferred)\n\nWork authorisation:\n\n• Ireland (preferred)\n\nWork Location: In person",
+    "qualifications": [
+      "Warehouse",
+      "Receiving shipments",
+      "Company pension",
+      "On-site parking",
+      "Forklift",
+      "Cleaning",
+      "Warehouse experience",
+      "Computer skills",
+      "Construction experience",
+      "Communication skills",
+      "Reach truck",
+      "Record-keeping",
+      "Counterbalance forklift operation",
+      "Packing",
+      "Forklift Licence",
+      "Cycle-counting stock management",
+      "Reach Forklift Licence",
+      "Inbound logistics",
+      "Stock management software",
+      "Manual handling protocols",
+      "Bike to work scheme",
+      "Organising storage areas",
+      "Incoming goods inspection",
+      "Materials handling",
+      "Pallet jack",
+      "Cross-functional collaboration",
+      "Order picker",
+      "Load & unload",
+      "Computer literacy",
+      "No degree",
+      "Data entry",
+      "Organisational skills",
+      "Permanent",
+      "Operations management",
+      "Palletised goods handling",
+      "Warehouse management system",
+      "Updating stock records",
+      "Leaving certificate",
+      "Customer communication",
+      "Labelling",
+      "Client communication",
+      "Industrial setting",
+      "GMP",
+      "Customer enquiry handling",
+      "Client services",
+      "Data protection compliance",
+      "Productivity software",
+      "Very narrow aisle (VNA) truck",
+      "SAP ERP",
+      "EU Good Distribution Practice (GDP)",
+      "B Driving Licence"
+    ],
+    "benefits": [
+      "Annual leave",
+      "Employee discount",
+      "Employee assistance program",
+      "Gym membership",
+      "Sick pay",
+      "Bike to work scheme",
+      "Company pension",
+      "On-site parking"
+    ],
+    "isEnriched": true,
+    "url": "https://www.simplyhired.ie/job/oxRoNtmF7wPT9VZXdzodWG91_yH24lqQ1AGmZNiV41_mcN_M4r2uKA",
+    "sources": [
+      {
+        "name": "SimplyHired.ie",
+        "url": "https://www.simplyhired.ie/job/oxRoNtmF7wPT9VZXdzodWG91_yH24lqQ1AGmZNiV41_mcN_M4r2uKA"
+      },
+      {
+        "name": "Talent.com",
+        "url": "https://ie.talent.com/view?id=621532464886258692"
+      },
+      {
+        "name": "LinkedIn",
+        "url": "https://ie.linkedin.com/jobs/view/warehouse-operative-at-ashgrove-renewables-4496918868"
+      }
+    ],
+    "postedAt": "2026-12-08T12:11:03.000Z",
+    "firstSeenAt": "2026-12-06T18:10:10.834Z",
+    "recommendedCv": {
+      "id": "warehouse",
+      "cvCode": "CV 04",
+      "label": "Warehouse / Estoque",
+      "cvFile": "CV_04_Warehouse_Estoque_PT.md",
+      "matchedKeywords": [
+        "warehouse",
+        "stock",
+        "picker",
+        "packing",
+        "replenishment"
+      ]
+    },
+    "secondaryCv": null,
+    "alerts": [
+      {
+        "id": "driving",
+        "level": "high",
+        "label": "Exige carro / CNH",
+        "detail": "A vaga cita carteira de motorista ou carro próprio."
+      },
+      {
+        "id": "experience",
+        "level": "medium",
+        "label": "Pede muita experiência",
+        "detail": "Pede vários anos de experiência ou função de liderança."
+      },
+      {
+        "id": "certificate-hard",
+        "level": "high",
+        "label": "Exige licença/certificado: Empilhadeira (Forklift)",
+        "detail": "Esta vaga pede um documento ou licença específica que precisa ter antes de trabalhar: Empilhadeira (Forklift)."
+      },
+      {
+        "id": "certificate",
+        "level": "medium",
+        "label": "Requisito específico: Regras GMP / Cleanroom",
+        "detail": "A vaga menciona um requisito ou curso específico: Regras GMP / Cleanroom."
+      },
+      {
+        "id": "manual-handling",
+        "level": "info",
+        "label": "Pede Manual Handling (curso rápido)",
+        "detail": "É um curso curto e comum na Irlanda que dá para fazer online em poucas horas."
+      }
+    ],
+    "specificRequirements": [
+      "Empilhadeira (Forklift)",
+      "Regras GMP / Cleanroom"
+    ],
+    "positives": [
+      "Part-time / Flexível"
+    ],
+    "fitScore": 11,
+    "fitTier": "low",
+    "fitLabel": "Ver requisitos",
+    "isNewToday": false
+  },
+  {
     "id": "2d448b26f32d",
     "title": "Social Media Executive",
     "company": "Kearys",
@@ -3453,9 +3643,14 @@
     "schedule": "full-time",
     "description": "Company Overview\n\nKeary’s Motor Group is Ireland’s largest family-owned motor group, with 18 dealerships in Dublin, Cork, Galway and Limerick. Our people come first, as we strive to recruit and retain the best people to meet our customers’ high expectations when buying and servicing their car, bike or van from Kearys.\n\nWith award-winning sales staff, dedicated financial advisors, a superb aftersales department, and a first-class business development centre, we are passionate about providing exemplary customer care. Working as a team we strive to achieve exceptional standards in this area, placing a strong emphasis on staff training, together with considerable facility development, which remains on-going.\n\nKearys Motor Group’s dedication to excellence and its strong reputation as an outstanding employer are perfectly aligned with the company’s core values – The Keary Way. The Keary Way comprises of three core pillars: People First, Customer Driven, and Professional.\n\nRole Overview\n\nKearys Motor Group is looking for top calibre candidates to join its winning team. We are currently seeking to recruit a full-time Social Media Executive to join our dynamic, growing team based in Kearys Kinsale Road, Cork. This is a hands-on role for a creative, camera-confident individual who will be the face and voice of Kearys across our social channels.\n\nLooking to move your career into next gear? Apply today to be a part of our success story.\n\nRole Responsibilities:\n\n• Present on camera, including model walkarounds, offer explainers, EV and finance Q&As, showroom tours, and staff and customer stories. Comfortable appearing on camera is a must.\n• Shoot and edit high-quality short-form video and photography for Instagram, TikTok, Facebook, YouTube and LinkedIn, ensuring on-brand storytelling.\n• Own the content calendar and execution across all social media channels, ensuring regular, engaging, and relevant communication to grow online presence and community interaction.\n• Manage comments and messages across our channels, responding promptly and building trust in the Kearys brand.\n• Bring fresh ideas and creative concepts to every campaign, identifying new formats, trends and collaborations.\n• Design engaging graphics in Canva or Adobe for social media, events, local press and radio.\n• Capture content at marketing events including product launches, sales events, open days and sponsorship partnerships.\n• Work closely with OEMs to deliver content that is aligned with brand guidelines.\n• Support paid social campaigns on Meta and TikTok with creative assets and performance optimisation.\n• Deliver monthly performance reports on reach, engagement, follower growth and social leads, uncovering opportunities for improvement.\n• Leverage AI tools to enhance content creation and efficiency, and monitor emerging social media and AI trends.\n• Ensure all content complies with OEM brand guidelines, advertising standards and GDPR.\n• Support the sales, aftersales and business development teams with tailored social content as required.\n\nRole Requirements:\n\n• Comfortable and confident on camera, in both recorded and live video.\n• Minimum of 2 years' experience creating social media content for a brand, agency or personal channels.\n• A portfolio of previous work, including video content.\n• Strong short-form video editing skills using CapCut, Premiere Pro or similar.\n• Proficiency in Canva and/or Adobe (Photoshop, Lightroom).\n• Hands-on experience with META Business Suite and TikTok, with a working knowledge of paid social.\n• Creative thinking, with a passion for fresh ideas and staying updated on social media trends.\n• Some experience using AI tools for content creation.\n• Excellent written and verbal communication skills.\n• Strong organisational skills with a high attention to detail and the ability to meet tight deadlines.\n• Full clean driver's licence is required.\n• An interest in the automotive industry and a qualification in Marketing, Media or a related field is desirable.\n\nHow to Apply: Interested candidates should submit their CV, a link to their portfolio and a short video of themselves on camera, along with a cover letter outlining their relevant experience and why they are the ideal candidate for this role.\n\nBenefits\n\n• 31 Days Paid Leave (inclusive of public holidays)\n• Company Pension\n• Healthcare Scheme\n• Employee Volunteer Day\n• 2 Company Days\n• Bike to Work Scheme\n• Referral Bonus\n• Milestone Programme\n• Professional & Personal Development\n• Rewards & Recognition\n• Employee Wellbeing Programme\n• 24/7 Employee Assistance Programme\n• Death in Service Benefit\n• Long Term Disability Scheme\n• Tax Saver scheme\n• Employee Recognition Programme\n• Sports and Social Club\n\n#INDMP",
     "qualifications": [
+      "Marketing",
+      "Writing skills",
+      "Organisational skills",
+      "Communication skills",
       "LinkedIn",
       "Photography",
       "Customer communication",
+      "Tax Saver Scheme",
       "Sales support",
       "Report writing",
       "Customer relationship building",
@@ -3464,37 +3659,36 @@
       "Report generation",
       "Facebook Advertising",
       "Engagement-boosting social media campaigns",
-      "Marketing",
-      "Writing skills",
       "Branding consistency",
       "Performance reporting",
       "Video marketing",
       "Customer enquiry handling",
       "Graphic design",
+      "Bike to work scheme",
       "Adobe Premiere Pro",
       "Canva",
       "General Data Protection Regulation (GDPR)",
       "Photo editing",
       "Customer service through social media",
+      "Company pension",
       "Customer engagement",
       "Brand storytelling",
-      "Organisational skills",
       "Product demos",
       "Content scheduling",
       "TikTok",
       "Facebook",
       "Product demonstrations",
+      "Car dealership",
       "Instagram",
-      "Video editing",
-      "Communication skills"
+      "Video editing"
     ],
     "benefits": [
+      "Annual leave",
+      "Employee assistance program",
+      "Referral programme",
       "Tax Saver Scheme",
       "Bike to work scheme",
-      "Annual leave",
-      "Company pension",
-      "Employee assistance program",
-      "Referral programme"
+      "Company pension"
     ],
     "isEnriched": true,
     "url": "https://www.simplyhired.ie/job/UTRtbCacVn9T-AKqZearg6PiI3ut4wmokRM14L9KvRqwb_kP4_16PA",
