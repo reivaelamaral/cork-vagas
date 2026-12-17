@@ -162,11 +162,11 @@
   },
   {
     "id": "f5f44476ee19",
-    "title": "Kitchen Porter",
+    "title": "kitchen porter",
     "company": "JobsDoneDeal",
-    "rawLocation": "Ballincollig, Cork, Ireland",
-    "locationLabel": "Ballincollig · Cork City",
-    "town": "ballincollig",
+    "rawLocation": "Cork, Ireland",
+    "locationLabel": "Cork",
+    "town": "cork",
     "zone": "city",
     "salary": "€15.10 an hour",
     "contractType": "Full-time, Day shift, Part-time",
@@ -203,11 +203,11 @@
       "Bike to work scheme"
     ],
     "isEnriched": true,
-    "url": "https://ie.talent.com/view?id=633017488873752265",
+    "url": "https://ie.talent.com/view?id=636468215956970192",
     "sources": [
       {
         "name": "Talent.com",
-        "url": "https://ie.talent.com/view?id=633017488873752265"
+        "url": "https://ie.talent.com/view?id=636468215956970192"
       },
       {
         "name": "SimplyHired.ie",
@@ -218,7 +218,7 @@
         "url": "https://ie.linkedin.com/jobs/view/kitchen-porter-at-baxterstorey-ireland-4495332538"
       }
     ],
-    "postedAt": "2026-12-11T02:56:05.000Z",
+    "postedAt": "2026-12-16T19:57:40.000Z",
     "firstSeenAt": "2026-12-06T18:10:10.832Z",
     "recommendedCv": {
       "id": "kitchen-porter",
@@ -255,7 +255,7 @@
     "fitScore": 94,
     "fitTier": "high",
     "fitLabel": "Alta chance",
-    "isNewToday": false
+    "isNewToday": true
   },
   {
     "id": "a0b19af20f92",
@@ -653,7 +653,7 @@
     "fitScore": 89,
     "fitTier": "high",
     "fitLabel": "Alta chance",
-    "isNewToday": true
+    "isNewToday": false
   },
   {
     "id": "a05e425bd768",
@@ -704,7 +704,7 @@
     "fitScore": 89,
     "fitTier": "high",
     "fitLabel": "Alta chance",
-    "isNewToday": true
+    "isNewToday": false
   },
   {
     "id": "7e923eb7c46d",
@@ -764,7 +764,7 @@
     "fitScore": 89,
     "fitTier": "high",
     "fitLabel": "Alta chance",
-    "isNewToday": true
+    "isNewToday": false
   },
   {
     "id": "860b213461f0",
@@ -1185,74 +1185,6 @@
       "Part-time / Flexível",
       "Fins de semana / Turnos",
       "Temporária / Evento"
-    ],
-    "fitScore": 85,
-    "fitTier": "high",
-    "fitLabel": "Alta chance",
-    "isNewToday": false
-  },
-  {
-    "id": "5e66bc35607e",
-    "title": "Deli Assistant",
-    "company": "Applegreen Stores",
-    "rawLocation": "Hollyhill, County Cork, IE",
-    "locationLabel": "Região de Cork",
-    "town": "cork",
-    "zone": "county",
-    "salary": "",
-    "contractType": "Full-time",
-    "schedule": "flexible",
-    "description": "Deli Team Member - Applegreen Hollyhill\n\nAs a Bakewell Team Member at Applegreen, you will be a crucial part of our front-line operations.\n\nIf you’re looking for a fulfilling role where you can make a difference every day and build lasting relationships, we’d love to hear from you! Apply now to join the Applegreen family and become part of a company that values community, teamwork, our customers.\n\n• Full flexibility required\n\nWhat will I be doing as a Bakewell Team Member at Applegreen?\n\n• Support day to day operations of the business.\n• Ensure shop floor is clean and tidy.\n• Ensure all food safety policies are met.\n• Food preparation.\n• Follow and enforce Bakewell manual training contents.\n• Stock control and management.\n• Create the best food experience possible for customers.\n• Work closely with management to achieve weekly and quarterly targets.\n\nWhy Should I join the Applegreen Team?\n\nBenefits\n\n• All colleagues are eligible for a discount, allowing exclusive discounts on Bakewell Deli foods and hot drinks.\n• Bike to work scheme (available after 6 months of service).\n• HSF Health Plans schemes for healthcare expenses including dental, optical and many more.\n• Wellbeing platform with micro-modules and articles to support your mental health and wellbeing. In addition, our Employee Assistance Programme is a free confidential counselling service which offers support on personal, family, work, and money matters.\n• Flexible schedules.\n• Company pension scheme.\n• Exclusive offers on broadband and mobile plans.\n• Refer a friend scheme.\n• Development opportunities through a variety of online and classroom-based learning delivered by inhouse and external industry experts.\n\nAn Applegreen Bakewell Team Member would ideally:\n\n• Have a can-do attitude who has strong communication skills and enjoys interacting with customers.\n• Ability to work well with colleagues, contributing to a positive team environment.\n• Enjoy working in a fast-paced environment.\n• Willingness to learn and adapt to new tasks.\n\nINDHP",
-    "qualifications": [
-      "Food production",
-      "Customer communication",
-      "Customer relationship building",
-      "Inventory control",
-      "Floor cleaning",
-      "Food hygiene",
-      "In-person customer service",
-      "Customer engagement",
-      "Cleaning",
-      "Communication skills"
-    ],
-    "benefits": [
-      "Bike to work scheme",
-      "Company pension",
-      "Employee assistance program",
-      "Referral programme"
-    ],
-    "isEnriched": true,
-    "url": "https://ie.talent.com/view?id=648560620437515137",
-    "sources": [
-      {
-        "name": "Talent.com",
-        "url": "https://ie.talent.com/view?id=648560620437515137"
-      },
-      {
-        "name": "LinkedIn",
-        "url": "https://ie.linkedin.com/jobs/view/deli-assistant-at-applegreen-4497102101"
-      },
-      {
-        "name": "SimplyHired.ie",
-        "url": "https://www.simplyhired.ie/job/5_KfGbxEdI4gt1OeURXTJKWnWrgaIwHmgJFbXER3uY498-5cIzmLiA"
-      }
-    ],
-    "postedAt": "2026-12-03T00:00:00.000Z",
-    "firstSeenAt": "2026-12-06T18:10:39.274Z",
-    "recommendedCv": {
-      "id": "kitchen-porter",
-      "cvCode": "CV 02",
-      "label": "Kitchen Porter (Cozinha/Pratos)",
-      "cvFile": "CV_02_Kitchen_Porter_PT.md",
-      "matchedKeywords": [
-        "deli assistant"
-      ]
-    },
-    "secondaryCv": null,
-    "alerts": [],
-    "specificRequirements": [],
-    "positives": [
-      "Part-time / Flexível"
     ],
     "fitScore": 85,
     "fitTier": "high",
@@ -1896,150 +1828,6 @@
     "isNewToday": false
   },
   {
-    "id": "dc6a1aa7d972",
-    "title": "Sales Assistant with warehouse duties 24h/week - Blackpool, Cork",
-    "company": "JYSK",
-    "rawLocation": "Cork, IE",
-    "locationLabel": "Blackpool · Cork City",
-    "town": "blackpool",
-    "zone": "city",
-    "salary": "",
-    "contractType": "Weekend availability, Full-time",
-    "schedule": "flexible",
-    "description": "Company Description\n\nWe believe our employees are key to our success. That is why we strive to offer development and possibilities of growing and finding new challenges within JYSK. Since our founder, Lars Larsen, opened his first store in Denmark in 1979, JYSK has expanded our global presence with over 3000 stores and web shops in countries around the world.\n\nOur three fundamental JYSK Values – Tradesman, Colleague and Corporate Spirit – express the behavior and attitude that we can expect from each other. We trust each other, and we believe in empowerment and freedom with responsibility. We also take pride in rewarding engagement and a great effort among our employees. With the right attitude, opportunities abound in JYSK.\n\nWe have ambitious growth plans in UK and Ireland over the next 5 years and are looking for confident, passionate and ambitious employees to come on that journey with us. If you bring Dedication… You will meet Possibilities.\n\nJob Description\n\nAre you excited about sales? And do you want to provide JYSK in Ireland’s best customer service together with your team? Do you like variation and a fast-paced environment?\n\nThen you can be the Sales Assistant we are looking for!\n\nWHAT WE OFFER YOU\n\nYou get the chance to join a retail company that wants to be the candidate’s first choice when choosing an employer. We are dynamic and here your inputs get heard, you get involved and your development is crucial to us. Additionally, as JYSK ambassador, you get the following:\n\n• Opportunities for own development and responsibility – we aim to appoint 80% of our future managers internally. Learn more here.\n\nInternal contests between stores with attractive prizes\n\nSocial activities and a fun place to work\n\nCompetitive bonus that rewards great sales results\n\nA flexible working schedule\n\n20% discount at JYSK and Lars Larsen Group companies\n\nCompany pension plan\n\nBenefits e.g. annual party, employee assistance programme, bike to work scheme and life assurance.\n\nWHAT YOUR NEXT JOB WILL BE ABOUT\n\nYou are responsible for sales in store: you offer our customers top service with a smile!\n\nEnsure a store that is 100% clean and well filled with our products\n\nYou will assist in receiving, unpacking and putting away the goods, both in the warehouse and in the store so you are not put off by physical work\n\nHave the exciting opportunity to get the responsibility of your own area in the store\n\nMeet one of our Sales Assistants and learn about how we are as an employer here.\n\nWHAT YOU SHOULD BRING\n\nYou are outgoing, takes initiatives and give our customers the best shopping experience they could imagine\n\nHave a contagious enthusiasm and enjoy talking to customers\n\nYou are a good colleague for your team – together you go the extra mile to achieve great results\n\nLove the variety and are flexible: both in terms of tasks and in terms of hours\n\nEnjoy time off during the week so that you can be ready for our customers during weekends at work\n\nAdditional Information\n\n24h/ week\n\nJYSK wants to include everyone, no matter the age, gender identity, race, sexual orientation, physical or mental ability, ethnicity, and experience. Together, we secure our inclusive culture that encourages, supports, and celebrates the diverse voices of our employees. Because a great mix of minds, talents and unique personalities makes us a stronger team\n\nWe process applications on an ongoing basis and complete the recruitment until we have found the right candidate.\n\nWe always conduct interviews - for selected positions you can also expect to have assessments and/or a video interview, where we look forward to hearing about your motivation for the job.\n\nFor more information, please visit our career page.\n\nLearn how we process your data in our Privacy Policy.\n\nTo help us review applications fairly and efficiently, we use a system that automatically checks and decides how well each application matches the role.\n\nThis system looks at your answers to a few screening questions. These questions were created by the system and reviewed by the JYSK Talent Acquisition team, and each question and answer have a certain value. Based on your answers, the system ranks all candidates to give us an idea of how closely the job fits your profile.\n\nThis helps us manage all applications and make sure everyone is treated equally. The result from the system decides if your application moves forward to the next step. But don’t worry — the final decision is always made by a person.\n\nIf you’d like to know more about how we process your personal data and your rights, please check our Privacy Policy.",
-    "qualifications": [
-      "Warehouse",
-      "Cleaning",
-      "Retail sales",
-      "Customer communication",
-      "In-person customer service",
-      "Put-away",
-      "Furniture store",
-      "Bike to work scheme",
-      "Receiving shipments",
-      "Company pension",
-      "Customer engagement",
-      "Stocking"
-    ],
-    "benefits": [
-      "Employee assistance program",
-      "Bike to work scheme",
-      "Company pension"
-    ],
-    "isEnriched": true,
-    "url": "https://ie.talent.com/view?id=648648607575441651",
-    "sources": [
-      {
-        "name": "Talent.com",
-        "url": "https://ie.talent.com/view?id=648648607575441651"
-      },
-      {
-        "name": "SimplyHired.ie",
-        "url": "https://www.simplyhired.ie/job/1c3FXSQe0Hg_V8b76qS0kIKnsXjviCBm5h4McRu1FPvkiFdmwrA42g"
-      }
-    ],
-    "postedAt": "2026-12-03T02:42:42.000Z",
-    "firstSeenAt": "2026-12-06T18:10:10.835Z",
-    "recommendedCv": {
-      "id": "warehouse",
-      "cvCode": "CV 04",
-      "label": "Warehouse / Estoque",
-      "cvFile": "CV_04_Warehouse_Estoque_PT.md",
-      "matchedKeywords": [
-        "warehouse"
-      ]
-    },
-    "secondaryCv": null,
-    "alerts": [
-      {
-        "id": "experience",
-        "level": "medium",
-        "label": "Pede muita experiência",
-        "detail": "Pede vários anos de experiência ou função de liderança."
-      }
-    ],
-    "specificRequirements": [],
-    "positives": [
-      "Part-time / Flexível",
-      "Fins de semana / Turnos"
-    ],
-    "fitScore": 75,
-    "fitTier": "high",
-    "fitLabel": "Alta chance",
-    "isNewToday": false
-  },
-  {
-    "id": "fbd1870259c2",
-    "title": "Construction Site Office Cleaner - Part Time - Kinsale GAA Club, Sleeven Co. Cork",
-    "company": "MCR GROUP",
-    "rawLocation": "Kinsale, County Cork",
-    "locationLabel": "Kinsale · Região de Cork",
-    "town": "kinsale",
-    "zone": "county",
-    "salary": "From €14.80 an hour",
-    "contractType": "Part-time, Monday to Friday",
-    "schedule": "part-time",
-    "description": "MCR is looking for a Part Time Site Office Cleaner in, Kinsale GAA Club, Sleeven Co. Cork\n\nPrevious cleaning experience is preferred.\n\nAn immediate start date is available for the right candidate.\n\nThis position is a immediate start, If you're suitable for this position apply with your CV over Indeed\n\nDuties will include:\n\n· General cleaning\n\nRequirements include:\n\n• Manual handling\n• Valid Safe Pass\n• Eligible to work in Ireland\n• Intermediate level of English\n\nSchedule:\n\nMonday Wednesday and Friday, 4 hours per visit.\n\nLocation: Kinsale GAA Club, Sleeven Co. Cork\n\nGoogle maps link: https://maps.app.goo.gl/7UPJu3E2PQHwuF1h8\n\nSalary: €14.80 per hour\n\nAbout MCR\n\nMCR Group was established in 1996. Originally established as an outsourcing company, over the years the Group has grown to provide a wide range of Cleaning, Security, Engineering and Personnel services to commercial, industrial, pharmaceutical, manufacturing, construction. educational, retail, leisure, and residential clients. We deliver these services to many market sectors currently employing a workforce of 3,000 employees.\n\nJob Types: Part-time, Permanent\n\nPay: From €14.80 per hour\n\nLicence/Certification:\n\n• Safepass Card (required)\n\nLocation:\n\n• Kinsale, County Cork (required)\n\nWork Location: In person",
-    "qualifications": [
-      "Construction site",
-      "English",
-      "Office",
-      "Permanent",
-      "Manual Handling Certificate",
-      "Manual handling protocols",
-      "Safepass Card",
-      "Commercial cleaning"
-    ],
-    "benefits": [],
-    "isEnriched": true,
-    "url": "https://www.simplyhired.ie/job/e-su6VeCBuC8CDgdKaf38UfJJ7tYnSOymQBjtUurw8iVsmUWm4JJ-A",
-    "sources": [
-      {
-        "name": "SimplyHired.ie",
-        "url": "https://www.simplyhired.ie/job/e-su6VeCBuC8CDgdKaf38UfJJ7tYnSOymQBjtUurw8iVsmUWm4JJ-A"
-      }
-    ],
-    "postedAt": "2026-12-03T14:24:21.865Z",
-    "firstSeenAt": "2026-12-06T18:10:10.829Z",
-    "recommendedCv": {
-      "id": "cleaner",
-      "cvCode": "CV 01",
-      "label": "Cleaner (Limpeza)",
-      "cvFile": "CV_01_Cleaner_General_Cleaner_PT.md",
-      "matchedKeywords": [
-        "cleaner",
-        "cleaning",
-        "office cleaner"
-      ]
-    },
-    "secondaryCv": null,
-    "alerts": [
-      {
-        "id": "certificate-hard",
-        "level": "high",
-        "label": "Exige licença/certificado: Safe Pass (cartão de obra)",
-        "detail": "Esta vaga pede um documento ou licença específica que precisa ter antes de trabalhar: Safe Pass (cartão de obra)."
-      },
-      {
-        "id": "manual-handling",
-        "level": "info",
-        "label": "Pede Manual Handling (curso rápido)",
-        "detail": "É um curso curto e comum na Irlanda que dá para fazer online em poucas horas."
-      }
-    ],
-    "specificRequirements": [
-      "Safe Pass (cartão de obra)"
-    ],
-    "positives": [
-      "Part-time / Flexível",
-      "Início imediato"
-    ],
-    "fitScore": 74,
-    "fitTier": "medium",
-    "fitLabel": "Boa chance",
-    "isNewToday": false
-  },
-  {
     "id": "b063c4481b85",
     "title": "Cleaner",
     "company": "OCS",
@@ -2450,38 +2238,18 @@
     "locationLabel": "Região de Cork",
     "town": "cork",
     "zone": "county",
-    "salary": "€15.10 an hour",
-    "contractType": "Full-time, Monday to Friday",
-    "schedule": "full-time",
-    "description": "• Dishwashing – Wash dishes, utensils, and kitchen equipment either by hand or using industrial dishwashers\n• Kitchen Cleanliness – Clean and sanitise kitchen surfaces, countertops, and food preparation areas. Empty rubbish bins and ensure proper disposal of waste materials\n• Food Preparation – Assist chefs and cooks with basic food preparation tasks, such as peeling, chopping, and slicing ingredients\n• Inventory Management – Assist in receiving, storing, and organising kitchen supplies and ingredients\n• Compliance with Health and safety – maintain cleanliness and organisation of the kitchen ensuring equipment is in good working order\n• Goods in and out\n\nQualifications\n\n• No formal education is required, but a high school diploma or equivalent may be preferred\n• Physical stamina and the ability to stand for extended periods and lift heavy objects\n• Good attention to detail and the ability to follow instructions\n• Basic knowledge of kitchen equipment and sanitation practices is a plus\n• Strong communication and teamwork skills\n\nAdditional Information\n\nFor almost 20 years, for every client, in every location (whether that’s an office, stadium, cathedral or university), we have created beautiful spaces, exciting menus and friendly teams, so that each and every customer can have the hospitality experience they deserve.\n\nWe need the brightest and the best to join us to make this all possible. We will support you to create your hospitality legacy and build a career that you are proud of.\n\nOur drive and belief in our people, means that we always strive to supercharge our team’s careers. ‘Better’ is a daily habit that sits deep within our DNA, meaning learning will be front and centre of your experience working with us.\n\nJoin us, and be part of the food revolution!\n\nBaxterStorey Values:\n\nALWAYS VISIONARY\n\nWe strive for better, we never settle, never compromise, never follow. We lead the way, blazing our own trail.\n\nWHOLEHEARTEDLY POSITIVE\n\nWe are up-beat, motivating and inspiring. Our love for what we do radiates through our food, and is amplified by our people.\n\nCREATIVELY COLLABORATIVE\n\nWe embrace our differences to push creativity and we work together to be better.\n\nFOREVER CONSCIOUS\n\nWe work together as a team to lead by example, protecting the planet and supporting local communities.\n\nInterested? Even if you don’t meet all requirements, we like to hear from you. If you are motivated and hungry to learn, we can work together to develop your potential.\n\nBaxterStorey is committed to encouraging equality, diversity, and inclusion among our workforce.\n\nThe aim is for our workforce to be truly representative of all sections of society and our customers, and for each team member to feel respected and able to give their best.\n\nAnd to support our commitment to this we have set ourselves an ED&I (Equity, Diversity and Inclusion) ambition to ‘set the standard and to be recognised for having the most inclusive culture in hospitality’.",
-    "qualifications": [
-      "In-person",
-      "Kitchen",
-      "Put-away",
-      "Bike to work scheme",
-      "Receiving shipments",
-      "Incoming goods inspection",
-      "Food preparation",
-      "Kitchen waste management",
-      "Dishwasher"
-    ],
-    "benefits": [
-      "Employee assistance program"
-    ],
+    "salary": "",
+    "contractType": "",
+    "schedule": "unknown",
+    "description": "Responsible for: To maintain a high standard of operational hygiene in all kitchen areas in compliance with Hotel & Hygiene Regulations\n\nJob Description:\n\n• Areas of responsibility: To complete HACCP checklist\n• Cleaning fridges, Ovens, Food Mixers & Food Stores.\n• Pot wash and area surrounds.\n• Rubbish skip areas\n• Hygiene in Kitchen areas and storage areas.\n• All bins emptied, refuse sacks, boxes etc.\n• Arrive for work, ready to start on time, and wearing full clean uniform as per hotel standard in accordance with company grooming policy and wearing appropriate PPE as assigned by the company.\n• Maintain a high level of personal hygiene (i.e. change aprons/hats etc as required) throughout the duty shift.\n• Carry out cleaning duties as outlined in cleaning schedule and complete daily/weekly cleaning checklists for all cleaning tasks performed.\n• Cleaning of pots, pans equipment etc, as required and ensure they are stored correctly and neatly.\n• Report any damaged equipment to the head chef and/or manager on duty.\n• Emptying of bins when full or as requested.\n• Thorough deep cleaning as per schedule of kitchen/larder areas, equipment and storage areas.\n• Wear relevant protective clothing provided when handling hazardous materials. (e.g. rubber gloves/face masks)\n• Attend training sessions/meetings as required.\n• To report any damaged / defective equipment to the Senior Chef on duty.\n• To ensure that your areas of responsibility are maintained in a safe, hygienic, healthy and hazard free manner and environment.\n• To comply with company policy regarding: Fire, Health & Safety, Hygiene, Food Hygiene and Security.\n• To be aware of and understand your responsibilities outlined in the Health and Safety Statement and Staff Handbook.",
+    "qualifications": [],
+    "benefits": [],
     "isEnriched": true,
     "url": "https://ie.talent.com/view?id=536966947988908042",
     "sources": [
       {
         "name": "Talent.com",
         "url": "https://ie.talent.com/view?id=536966947988908042"
-      },
-      {
-        "name": "LinkedIn",
-        "url": "https://ie.linkedin.com/jobs/view/kitchen-porter-at-the-address-collective-4502165508"
-      },
-      {
-        "name": "SimplyHired.ie",
-        "url": "https://www.simplyhired.ie/job/PsWj6WT3rcubV0R4_5yMa0XqRt1YuQ-Qn9tkL75JzWAsikH6BMfgzQ"
       }
     ],
     "postedAt": "2026-12-16T19:57:40.000Z",
@@ -2493,7 +2261,7 @@
       "cvFile": "CV_02_Kitchen_Porter_PT.md",
       "matchedKeywords": [
         "kitchen porter",
-        "dishwasher"
+        "pot wash"
       ]
     },
     "secondaryCv": {
@@ -2503,14 +2271,18 @@
     },
     "alerts": [
       {
-        "id": "full-time-only",
+        "id": "certificate",
         "level": "medium",
-        "label": "Aparece como Full-time",
-        "detail": "Verifique se aceitam estudante ou se o horário bate com o seu."
+        "label": "Requisito específico: HACCP / Higiene Alimentar",
+        "detail": "A vaga menciona um requisito ou curso específico: HACCP / Higiene Alimentar."
       }
     ],
-    "specificRequirements": [],
-    "positives": [],
+    "specificRequirements": [
+      "HACCP / Higiene Alimentar"
+    ],
+    "positives": [
+      "Fins de semana / Turnos"
+    ],
     "fitScore": 60,
     "fitTier": "medium",
     "fitLabel": "Boa chance",
@@ -3319,13 +3091,13 @@
     "isNewToday": false
   },
   {
-    "id": "6b88293e7308",
+    "id": "2380482aa2be",
     "title": "General Operative",
-    "company": "Apleona Ireland",
-    "rawLocation": "Cork, County Cork, IE",
-    "locationLabel": "Região de Cork",
+    "company": "hays-gcj-v4-pd-online",
+    "rawLocation": "Cork",
+    "locationLabel": "Cork",
     "town": "cork",
-    "zone": "county",
+    "zone": "city",
     "salary": "€30,000–€35,000 a year",
     "contractType": "Full-time",
     "schedule": "full-time",
@@ -3358,18 +3130,18 @@
     ],
     "benefits": [],
     "isEnriched": true,
-    "url": "https://ie.talent.com/view?id=554236098520614034",
+    "url": "https://ie.talent.com/view?id=568794989888545274",
     "sources": [
       {
         "name": "Talent.com",
-        "url": "https://ie.talent.com/view?id=554236098520614034"
+        "url": "https://ie.talent.com/view?id=568794989888545274"
       },
       {
         "name": "SimplyHired.ie",
         "url": "https://www.simplyhired.ie/job/tLEEkDPgFuWyPtrhWsrf1dxZTAFLcYPKx013WoP3GPnV2J3n8dIoiA"
       }
     ],
-    "postedAt": "2026-12-15T11:59:41.535Z",
+    "postedAt": "2026-12-16T23:02:33.000Z",
     "firstSeenAt": "2026-12-12T23:19:20.628Z",
     "recommendedCv": {
       "id": "warehouse",
@@ -3414,7 +3186,7 @@
       "Empilhadeira (Forklift)"
     ],
     "positives": [],
-    "fitScore": 20,
+    "fitScore": 28,
     "fitTier": "low",
     "fitLabel": "Ver requisitos",
     "isNewToday": true
@@ -3772,6 +3544,6 @@
     "fitScore": 10,
     "fitTier": "low",
     "fitLabel": "Ver requisitos",
-    "isNewToday": true
+    "isNewToday": false
   }
 ]
