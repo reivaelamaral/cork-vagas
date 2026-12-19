@@ -689,52 +689,6 @@
     "isNewToday": false
   },
   {
-    "id": "30dfac3dca2d",
-    "title": "Cleaning Assistant",
-    "company": "TSV",
-    "rawLocation": "Cork, County Cork",
-    "locationLabel": "Região de Cork",
-    "town": "cork",
-    "zone": "county",
-    "salary": "€15–€20 an hour",
-    "contractType": "Part-time",
-    "schedule": "part-time",
-    "description": "Cleaning assistant needed on adhoc basis\n\nPay: €15.00-€20.00 per hour\n\nExpected hours: 5.0 – 10.0 per week\n\nWork Location: In person",
-    "qualifications": [
-      "Cleaning"
-    ],
-    "benefits": [],
-    "isEnriched": true,
-    "url": "https://www.simplyhired.ie/job/PSt5-HIHF2PU8WqsEr0NqW_LKxFfAruyhubrpbAM3bVXW99ya3sk9w",
-    "sources": [
-      {
-        "name": "SimplyHired.ie",
-        "url": "https://www.simplyhired.ie/job/PSt5-HIHF2PU8WqsEr0NqW_LKxFfAruyhubrpbAM3bVXW99ya3sk9w"
-      }
-    ],
-    "postedAt": "2026-12-05T14:01:43.456Z",
-    "firstSeenAt": "2026-12-06T18:10:10.830Z",
-    "recommendedCv": {
-      "id": "cleaner",
-      "cvCode": "CV 01",
-      "label": "Cleaner (Limpeza)",
-      "cvFile": "CV_01_Cleaner_General_Cleaner_PT.md",
-      "matchedKeywords": [
-        "cleaning"
-      ]
-    },
-    "secondaryCv": null,
-    "alerts": [],
-    "specificRequirements": [],
-    "positives": [
-      "Part-time / Flexível"
-    ],
-    "fitScore": 89,
-    "fitTier": "high",
-    "fitLabel": "Alta chance",
-    "isNewToday": false
-  },
-  {
     "id": "45f0d691d3ae",
     "title": "Part Time Household/cleaner",
     "company": "Darraglynn Nursing Home",
@@ -1294,7 +1248,7 @@
     "fitScore": 83,
     "fitTier": "high",
     "fitLabel": "Alta chance",
-    "isNewToday": true
+    "isNewToday": false
   },
   {
     "id": "e2ef1e3a11c0",
@@ -2627,78 +2581,6 @@
     ],
     "positives": [],
     "fitScore": 52,
-    "fitTier": "medium",
-    "fitLabel": "Boa chance",
-    "isNewToday": false
-  },
-  {
-    "id": "50fbea3b117d",
-    "title": "Experienced Exterior Cleaner / Window Cleaner",
-    "company": "Precision Clean",
-    "rawLocation": "Cork, County Cork",
-    "locationLabel": "Região de Cork",
-    "town": "cork",
-    "zone": "county",
-    "salary": "€16–€22 an hour",
-    "contractType": "Part-time, Full-time, Monday to Friday",
-    "schedule": "flexible",
-    "description": "Experienced Exterior Cleaner / Window Cleaner – Part-Time\n\nCompany: Precision Clean Ltd\nLocation: Cork City and County\nJob Type: Part-time, permanent\nHours: 20–40 hours per week\nSalary: Competitive, depending on experience\nStart Date: Immediate\n\nAbout the Role\n\nPrecision Clean Ltd is an established professional cleaning company based in Cork. Due to ongoing commercial and residential contracts, we are looking to recruit a reliable and experienced exterior cleaner to join our team.\n\nThe successful candidate will carry out exterior cleaning services across residential properties, commercial premises, schools and construction sites.\n\nThis is a part-time position offering approximately 20–40 hours per week, with the potential for additional hours depending on workload.\n\nKey Responsibilities\n\n• Interior and exterior window cleaning.\n• Water-fed pole and traditional window cleaning.\n• Pressure washing of driveways, patios and commercial areas.\n• Softwashing of buildings and exterior surfaces.\n• Fascia, soffit and gutter cleaning.\n• After-build exterior cleaning.\n• Safe operation and maintenance of professional cleaning equipment.\n• Working independently and delivering a consistently high standard of work.\n• Adhering to company health and safety procedures.\n\nRequirements\n\n• Previous exterior cleaning experience is strongly preferred.\n• Experience with pressure washing, softwashing and water-fed pole systems is highly desirable.\n• Full, valid driving licence is essential.\n• Ability to work independently and use your own initiative.\n• Reliable, punctual and hardworking.\n• Excellent attention to detail.\n• Comfortable working outdoors in varying weather conditions.\n• Good communication and customer service skills.\n• Safe Pass and MEWP certification would be advantageous but are not essential.\n\nWhat We Offer\n\n• Competitive hourly rate based on experience and ability.\n• Approximately 20–40 hours per week.\n• Monday to Friday working schedule.\n• Opportunity for additional hours.\n• Company vehicle and professional cleaning equipment provided for work duties.\n• Established commercial and residential contracts.\n• Additional training where required.\n• Long-term employment and opportunities for salary progression.\n\nHow to Apply\n\nPlease submit your CV along with details of your previous exterior cleaning experience, the equipment you have operated and your availability to start.\n\nWe are looking for someone who takes pride in their work, is dependable and can take responsibility for our exterior cleaning contracts.\n\nImmediate start available for the right candidate.\n\nPay: €16.00-€22.00 per hour\n\nExpected hours: 20.0 – 40.0 per week\n\nWork Location: On the road",
-    "qualifications": [
-      "Construction site",
-      "Customer service",
-      "Maintenance",
-      "Communication skills",
-      "School",
-      "Outdoor work",
-      "Transport setting",
-      "Window cleaning"
-    ],
-    "benefits": [],
-    "isEnriched": true,
-    "url": "https://www.simplyhired.ie/job/SGA4rsE5B1qO5evUvh-wkNbNTTaWkgK4m_0Z7XJt_StAJF__ZCUtlw",
-    "sources": [
-      {
-        "name": "SimplyHired.ie",
-        "url": "https://www.simplyhired.ie/job/SGA4rsE5B1qO5evUvh-wkNbNTTaWkgK4m_0Z7XJt_StAJF__ZCUtlw"
-      }
-    ],
-    "postedAt": "2026-12-05T14:25:23.536Z",
-    "firstSeenAt": "2026-12-06T18:10:10.841Z",
-    "recommendedCv": {
-      "id": "cleaner",
-      "cvCode": "CV 01",
-      "label": "Cleaner (Limpeza)",
-      "cvFile": "CV_01_Cleaner_General_Cleaner_PT.md",
-      "matchedKeywords": [
-        "cleaner",
-        "cleaning",
-        "window cleaner"
-      ]
-    },
-    "secondaryCv": null,
-    "alerts": [
-      {
-        "id": "driving",
-        "level": "high",
-        "label": "Exige carro / CNH",
-        "detail": "A vaga cita carteira de motorista ou carro próprio."
-      },
-      {
-        "id": "certificate-hard",
-        "level": "high",
-        "label": "Exige licença/certificado: Safe Pass (cartão de obra), Certificado técnico de obra (CSCS / Altura)",
-        "detail": "Esta vaga pede um documento ou licença específica que precisa ter antes de trabalhar: Safe Pass (cartão de obra), Certificado técnico de obra (CSCS / Altura)."
-      }
-    ],
-    "specificRequirements": [
-      "Safe Pass (cartão de obra)",
-      "Certificado técnico de obra (CSCS / Altura)"
-    ],
-    "positives": [
-      "Part-time / Flexível",
-      "Início imediato"
-    ],
-    "fitScore": 50,
     "fitTier": "medium",
     "fitLabel": "Boa chance",
     "isNewToday": false
