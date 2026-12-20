@@ -1102,10 +1102,10 @@
     "isNewToday": false
   },
   {
-    "id": "c5ea7f9b81ea",
+    "id": "5e66bc35607e",
     "title": "Deli Assistant",
-    "company": "Centra",
-    "rawLocation": "Riverstick, County Cork, Ireland",
+    "company": "Applegreen Stores",
+    "rawLocation": "Hollyhill, County Cork, IE",
     "locationLabel": "Região de Cork",
     "town": "cork",
     "zone": "county",
@@ -1116,15 +1116,15 @@
     "qualifications": [],
     "benefits": [],
     "isEnriched": true,
-    "url": "https://ie.linkedin.com/jobs/view/deli-assistant-at-centra-4499032985",
+    "url": "https://ie.talent.com/view?id=648560620437515137",
     "sources": [
-      {
-        "name": "LinkedIn",
-        "url": "https://ie.linkedin.com/jobs/view/deli-assistant-at-centra-4499032985"
-      },
       {
         "name": "Talent.com",
         "url": "https://ie.talent.com/view?id=648560620437515137"
+      },
+      {
+        "name": "LinkedIn",
+        "url": "https://ie.linkedin.com/jobs/view/deli-assistant-at-centra-4499032985"
       }
     ],
     "postedAt": "2026-12-08T00:00:00.000Z",
@@ -3036,7 +3036,7 @@
       },
       {
         "name": "Talent.com",
-        "url": "https://ie.talent.com/view?id=621532464886258692"
+        "url": "https://ie.talent.com/view?id=593523269565424310"
       },
       {
         "name": "LinkedIn",
@@ -3105,7 +3105,7 @@
     "fitScore": 11,
     "fitTier": "low",
     "fitLabel": "Ver requisitos",
-    "isNewToday": true
+    "isNewToday": false
   },
   {
     "id": "2d448b26f32d",
