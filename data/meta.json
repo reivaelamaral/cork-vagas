@@ -1,20 +1,20 @@
 {
-  "updatedAt": "2026-12-21T22:41:47.409Z",
-  "totalJobs": 46,
+  "updatedAt": "2026-12-22T15:14:47.613Z",
+  "totalJobs": 42,
   "newsCount": 12,
-  "newToday": 6,
-  "partTimeOrFlexible": 32,
-  "highChanceCount": 29,
-  "duplicatesRemoved": 26,
+  "newToday": 5,
+  "partTimeOrFlexible": 29,
+  "highChanceCount": 25,
+  "duplicatesRemoved": 30,
   "sources": [
     {
       "id": "jobsie",
       "name": "Jobs.ie",
       "requiresKey": false,
       "status": "ok",
-      "rawCount": 76,
+      "rawCount": 73,
       "acceptedCount": 7,
-      "message": "7 vagas de Cork aproveitadas (de 76 lidas)"
+      "message": "7 vagas de Cork aproveitadas (de 73 lidas)"
     },
     {
       "id": "simplyhired",
@@ -30,18 +30,18 @@
       "name": "Talent.com Ireland",
       "requiresKey": false,
       "status": "ok",
-      "rawCount": 161,
+      "rawCount": 160,
       "acceptedCount": 35,
-      "message": "35 vagas de Cork aproveitadas (de 161 lidas)"
+      "message": "35 vagas de Cork aproveitadas (de 160 lidas)"
     },
     {
       "id": "linkedin",
       "name": "LinkedIn Jobs (Público)",
       "requiresKey": false,
       "status": "ok",
-      "rawCount": 21,
-      "acceptedCount": 9,
-      "message": "9 vagas de Cork aproveitadas (de 21 lidas)"
+      "rawCount": 38,
+      "acceptedCount": 13,
+      "message": "13 vagas de Cork aproveitadas (de 38 lidas)"
     },
     {
       "id": "adzuna",
