@@ -166,7 +166,7 @@
     "id": "643b2d168ac9",
     "title": "Cleaner - Bishopstown",
     "company": "BOYLE Sports",
-    "rawLocation": "Cork, County Cork",
+    "rawLocation": "Cork, County Cork, Ireland",
     "locationLabel": "Bishopstown · Cork City",
     "town": "bishopstown",
     "zone": "city",
@@ -187,15 +187,15 @@
     ],
     "benefits": [],
     "isEnriched": true,
-    "url": "https://www.simplyhired.ie/job/Ygm-_VZaFtJ83OYUHZNfnsPBvTkNgo_9H-VHQ9X3QqEv2yEPCrz7yA",
+    "url": "https://ie.talent.com/view?id=651575511639594001",
     "sources": [
-      {
-        "name": "SimplyHired.ie",
-        "url": "https://www.simplyhired.ie/job/Ygm-_VZaFtJ83OYUHZNfnsPBvTkNgo_9H-VHQ9X3QqEv2yEPCrz7yA"
-      },
       {
         "name": "Talent.com",
         "url": "https://ie.talent.com/view?id=651575511639594001"
+      },
+      {
+        "name": "SimplyHired.ie",
+        "url": "https://www.simplyhired.ie/job/Ygm-_VZaFtJ83OYUHZNfnsPBvTkNgo_9H-VHQ9X3QqEv2yEPCrz7yA"
       }
     ],
     "postedAt": "2026-12-22T20:10:10.000Z",
@@ -682,7 +682,7 @@
     "id": "1c26fa53d60d",
     "title": "Kitchen Porter",
     "company": "The Address Cork",
-    "rawLocation": "Cork, County Cork",
+    "rawLocation": "Cork, County Cork, Ireland",
     "locationLabel": "Região de Cork",
     "town": "cork",
     "zone": "county",
@@ -728,12 +728,8 @@
       "Bike to work scheme"
     ],
     "isEnriched": true,
-    "url": "https://www.simplyhired.ie/job/KJgnf39JJ5cTgBnsxVlTU7L3Hh6o-WCD-yIkzizHfsBjRPV-nrWXkw",
+    "url": "https://ie.talent.com/view?id=536966947988908042",
     "sources": [
-      {
-        "name": "SimplyHired.ie",
-        "url": "https://www.simplyhired.ie/job/KJgnf39JJ5cTgBnsxVlTU7L3Hh6o-WCD-yIkzizHfsBjRPV-nrWXkw"
-      },
       {
         "name": "Talent.com",
         "url": "https://ie.talent.com/view?id=536966947988908042"
@@ -741,6 +737,10 @@
       {
         "name": "LinkedIn",
         "url": "https://ie.linkedin.com/jobs/view/kitchen-porter-at-the-address-collective-4502165508"
+      },
+      {
+        "name": "SimplyHired.ie",
+        "url": "https://www.simplyhired.ie/job/KJgnf39JJ5cTgBnsxVlTU7L3Hh6o-WCD-yIkzizHfsBjRPV-nrWXkw"
       }
     ],
     "postedAt": "2026-12-22T03:23:00.000Z",
@@ -780,7 +780,7 @@
     "fitScore": 86,
     "fitTier": "high",
     "fitLabel": "Alta chance",
-    "isNewToday": true
+    "isNewToday": false
   },
   {
     "id": "118116380192",
@@ -2357,12 +2357,12 @@
         "url": "https://www.jobs.ie/job/general-operative/noel-group-job108489266"
       },
       {
-        "name": "SimplyHired.ie",
-        "url": "https://www.simplyhired.ie/job/tLEEkDPgFuWyPtrhWsrf1dxZTAFLcYPKx013WoP3GPnV2J3n8dIoiA"
-      },
-      {
         "name": "Talent.com",
         "url": "https://ie.talent.com/view?id=554236098520614034"
+      },
+      {
+        "name": "SimplyHired.ie",
+        "url": "https://www.simplyhired.ie/job/tLEEkDPgFuWyPtrhWsrf1dxZTAFLcYPKx013WoP3GPnV2J3n8dIoiA"
       }
     ],
     "postedAt": "2026-12-21T11:36:23.690Z",
