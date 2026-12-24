@@ -60,109 +60,6 @@
     "isNewToday": false
   },
   {
-    "id": "f249ed71a56a",
-    "title": "Cleaner",
-    "company": "Feoil O'Criostoir Beef & Lamb Wholesaler",
-    "rawLocation": "Ballincollig, County Cork",
-    "locationLabel": "Ballincollig · Cork City",
-    "town": "ballincollig",
-    "zone": "city",
-    "salary": "€14.15–€23.66 an hour",
-    "contractType": "Part-time",
-    "schedule": "part-time",
-    "description": "We are looking for a reliable, hardworking and trustworthy Cleaner to join our team! The job is Monday to Friday 3pm to 6pm and possibly some Saturday's\n\nThe ideal candidate will be:\n\n· Reliable, punctual and hardworking.\n\n· Friendly with a positive attitude.\n\n· Able to work independently and as part of a team.\n\n· Experienced in cleaning (preferred but not essential) and ability to use a power hose\n\n· Have good attention to detail.\n\nWhat we offer:\n\n· Friendly working environment.\n\n· Flexible working hours.\n\n· Competitive rates of pay.\n\nPay: €14.15-€23.66 per hour\n\nExpected hours: 15.0 – 20.0 per week\n\nBenefits:\n\n• On-site parking\n\nAbility to commute/relocate:\n\n• Ballincollig, County Cork: reliably commute or plan to relocate before starting work (required)\n\nLanguage:\n\n• English (required)\n\nWork authorisation:\n\n• Ireland (required)\n\nWork Location: In person",
-    "qualifications": [
-      "English",
-      "Pressure washers"
-    ],
-    "benefits": [
-      "On-site parking"
-    ],
-    "isEnriched": true,
-    "url": "https://www.simplyhired.ie/job/-l8MdwtM57vR-r8R02WwcBcX4sG0Zlcn3l0__JApXOU-lTY-jgTGCQ",
-    "sources": [
-      {
-        "name": "SimplyHired.ie",
-        "url": "https://www.simplyhired.ie/job/-l8MdwtM57vR-r8R02WwcBcX4sG0Zlcn3l0__JApXOU-lTY-jgTGCQ"
-      }
-    ],
-    "postedAt": "2026-12-10T12:49:10.564Z",
-    "firstSeenAt": "2026-12-17T19:51:13.939Z",
-    "recommendedCv": {
-      "id": "cleaner",
-      "cvCode": "CV 01",
-      "label": "Cleaner (Limpeza)",
-      "cvFile": "CV_01_Cleaner_General_Cleaner_PT.md",
-      "matchedKeywords": [
-        "cleaner",
-        "cleaning"
-      ]
-    },
-    "secondaryCv": null,
-    "alerts": [],
-    "specificRequirements": [],
-    "positives": [
-      "Part-time / Flexível"
-    ],
-    "fitScore": 97,
-    "fitTier": "high",
-    "fitLabel": "Alta chance",
-    "isNewToday": false
-  },
-  {
-    "id": "3481da78fc22",
-    "title": "Additional Cleaning - Cleaning Operative",
-    "company": "BidvestNoonan",
-    "rawLocation": "Cork, County Cork",
-    "locationLabel": "Região de Cork",
-    "town": "cork",
-    "zone": "county",
-    "salary": "€14.80 an hour",
-    "contractType": "Part-time",
-    "schedule": "part-time",
-    "description": "About The Role\n\nAre you looking for new role? If so we have a fantastic opportunity for Cleaning Operative to join us onsite with our client Mercy University Hospital in Cork City Centre.\n\nWhat to expect\n\n• Cleaning duties which including, vacuuming, dusting and cleaning, wiping surface areas and making sure all areas are neat and tidy\n• Carry out any reasonable work instruction to the standard required\n• To carry out regular and thorough treatments/inspections so as to maintain such conditions\n• Dust control/vacuum and mop floors & Buff/Polish floors where needed\n• Cleaning duties which including, vacuuming, dusting and cleaning, wiping surface areas and making sure all areas are neat and tidy.\n• Alongside, Empty and reline waste bins & dispose of rubbish\n\nSkills & experience required\n\n• Do you have good social and communication skills?\n• Do you have good oral and written English?\n• Do you have experience within a similar role? if not full training will be given\n\nAbout Us\n\nFor nearly 50 years, we’ve played a vital role in helping our customers succeed. Built on strong, long‑standing relationships, our business is powered by people who are deeply connected to the communities where we live and work.\n\nOur purpose guides every action and decision we make, “to proudly create safer and healthier communities today, for tomorrow.” It reflects who we are, what we stand for, and the impact we strive to make every day.\n\nAcross our team of 27,000 dedicated professionals from 157 countries, that purpose comes to life through commitment, care, and a shared responsibility to the people we serve—now and for generations to come. 'When you join Bidvest Noonan, you’re joining a team where your work has real impact, where your career can grow, where you belong, and where you help shape a safer, healthier future for us all.’",
-    "qualifications": [
-      "English",
-      "Communication skills",
-      "Permanent",
-      "Mops",
-      "Proper waste disposal",
-      "Vacuum cleaners",
-      "Teaching hospital"
-    ],
-    "benefits": [],
-    "isEnriched": true,
-    "url": "https://www.simplyhired.ie/job/FKXGv5MBw7BjOhv5BHEJU7mvFAWbNB_3omun1IzPdIwwulsGzfifGw",
-    "sources": [
-      {
-        "name": "SimplyHired.ie",
-        "url": "https://www.simplyhired.ie/job/FKXGv5MBw7BjOhv5BHEJU7mvFAWbNB_3omun1IzPdIwwulsGzfifGw"
-      }
-    ],
-    "postedAt": "2026-12-09T21:11:51.973Z",
-    "firstSeenAt": "2026-12-16T03:05:37.517Z",
-    "recommendedCv": {
-      "id": "cleaner",
-      "cvCode": "CV 01",
-      "label": "Cleaner (Limpeza)",
-      "cvFile": "CV_01_Cleaner_General_Cleaner_PT.md",
-      "matchedKeywords": [
-        "cleaning"
-      ]
-    },
-    "secondaryCv": null,
-    "alerts": [],
-    "specificRequirements": [],
-    "positives": [
-      "Part-time / Flexível",
-      "Treinamento incluso"
-    ],
-    "fitScore": 96,
-    "fitTier": "high",
-    "fitLabel": "Alta chance",
-    "isNewToday": false
-  },
-  {
     "id": "643b2d168ac9",
     "title": "Cleaner - Bishopstown",
     "company": "BOYLE Sports",
@@ -220,7 +117,7 @@
     "fitScore": 93,
     "fitTier": "high",
     "fitLabel": "Alta chance",
-    "isNewToday": true
+    "isNewToday": false
   },
   {
     "id": "a0b19af20f92",
@@ -1001,7 +898,7 @@
     "fitScore": 85,
     "fitTier": "high",
     "fitLabel": "Alta chance",
-    "isNewToday": true
+    "isNewToday": false
   },
   {
     "id": "a952b4ac8824",
@@ -1729,60 +1626,6 @@
     "isNewToday": false
   },
   {
-    "id": "27addacd2387",
-    "title": "Cleaner",
-    "company": "MITIE Facilities Management",
-    "rawLocation": "Mallow, Cork",
-    "locationLabel": "Mallow · Região de Cork",
-    "town": "mallow",
-    "zone": "county",
-    "salary": "€14.80 per hour",
-    "contractType": "PART_TIME",
-    "schedule": "flexible",
-    "description": "Location: Mallow, Cork\n\nShift pattern : Monday to Friday - 08.30am-11.00am\n\n2.5hrs a day, 12.5hrs a week\n\nPayrate: €14.80\n\nAbout Mitie :\n\nMitie Ireland is a leading facilities management, consultancy and professional services company. We offer a range of specialist services including technical services, security, cleaning, industrial cleaning, energy and sustainability, and professional consultancy. Our breadth and depth of services and expertise means that we can help to increase efficiencies, reduce costs, increase sustainability, and improve performance for our clients.\n\nWe work with a wide range of private and public clients to create great work environments. At the 2025 Facilities Management Awards, our outstanding work was recognised with awards for 'Client and Service Provider', 'Best People Development' and 'Excellence in Health & Safety'. Mitie Ireland also won Facilities Management Company of the Year at the recent Chambers Ireland in Business Awards 2024.\n\nMitie have been awarded the IBEC Keep Well Mark in and 2025 for our commitment to employee wellbeing and we have also been named in the Top 100 Employers for Wellbeing in Ireland. Mitie were the first FM company to achieve the Keep Well mark for employee wellbeing. We are proud of our diverse workforce and recognise our people through a number of reward and recognition schemes, as well as through our learning and tailored personal development\n\nWe are Mitie, the future of high-performing places.\n\nKey Responsibilities:\n\nMop and vacuum floors\n\nCarry out touchpoint cleaning\n\nClean desks, chairs, and surrounding work areas\n\nDust desks, chair legs, and surfaces up to hand height\n\nClean kitchen and workplace appliances\n\nEmpty bins and dispose of rubbish safely\n\nClean and sanitise toilets and bathrooms\n\nEnsure all areas are kept clean, tidy, and hygienic\n\nFollow health and safety procedures at all times\n\nAbout You:\n• Good attention to detail\n• Ability to work independently and as part of a team\n• Reliable and punctual approach to work\n• Previous cleaning experience is beneficial but not essential\n\nCompany Benefits:\n• Free Virtual GP Service\n• Mi Recognition (Thanking employees for a job well done ranging from €25 €250)\n• Talent Referral Scheme (Earn €100 €3000 for referring a friend to Mitie)\n• Mi Deals (Fantastic savings at high street stores)\n• Long service awards (Ranging from €50- €300)\n• A non-contributory life assurance scheme\n• Personal Retirement Savings Account (PRSA) scheme\n• Employee Assistance Programme (EAP)\n• Save as you Earn Scheme (a riskfree savings plan that allows you to buy Mitie shares at a special discount)\n• Bike2Work Scheme\n• Tax Saver Scheme\n• Learning & development (access to 200 courses on our L&D platform)\n\nAhead of being contacted by our Talent Team in relation to your application, we would like to inform you that you will need to provide the following documents if you successfully obtain a position with us:\n\nProof of right to work\n\nPhoto ID A passport or driving licence is required as proof of ID.\n\nProof of address dated in last 3 months\n\nBank Statement dated in last 3 months\n\nProof of PPS\n\nReference details\n\nNegotiable Salary\n\nThis job description is intended to give the post holder an appreciation of the role envisaged for this position and the range of duties undertaken. It does not attempt to detail every activity, and should be utilised as a general guide, detailing the minimum requirements and responsibilities of the position. Specific tasks and objectives will be agreed with the post holder following the appraisal process and on an as and when required basis throughout the post holder's period of employment.\n\nMitie is an equal opportunity employer\n\nTo be considered for this role you will be redirected to and must complete the application process on our careers page. To start the process, click the Apply button below to Login/Register.",
-    "qualifications": [],
-    "benefits": [],
-    "isEnriched": true,
-    "url": "https://www.jobs.ie/job/cleaner/mitie-facilities-management-job108452354",
-    "sources": [
-      {
-        "name": "Jobs.ie",
-        "url": "https://www.jobs.ie/job/cleaner/mitie-facilities-management-job108452354"
-      }
-    ],
-    "postedAt": "2026-12-10T08:46:15.593Z",
-    "firstSeenAt": "2026-12-10T09:10:32.891Z",
-    "recommendedCv": {
-      "id": "cleaner",
-      "cvCode": "CV 01",
-      "label": "Cleaner (Limpeza)",
-      "cvFile": "CV_01_Cleaner_General_Cleaner_PT.md",
-      "matchedKeywords": [
-        "cleaner",
-        "cleaning",
-        "facilities"
-      ]
-    },
-    "secondaryCv": null,
-    "alerts": [
-      {
-        "id": "driving",
-        "level": "high",
-        "label": "Exige carro / CNH",
-        "detail": "A vaga cita carteira de motorista ou carro próprio."
-      }
-    ],
-    "specificRequirements": [],
-    "positives": [
-      "Part-time / Flexível",
-      "Fins de semana / Turnos"
-    ],
-    "fitScore": 61,
-    "fitTier": "medium",
-    "fitLabel": "Boa chance",
-    "isNewToday": false
-  },
-  {
     "id": "20c1814a98c5",
     "title": "Part-Time Kitchen Assistant & Kitchen Cleaner",
     "company": "The Hungry B @ Barrett's Bar",
@@ -2161,7 +2004,7 @@
     "fitScore": 54,
     "fitTier": "medium",
     "fitLabel": "Boa chance",
-    "isNewToday": true
+    "isNewToday": false
   },
   {
     "id": "d2b795896ed5",
