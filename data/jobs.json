@@ -184,53 +184,6 @@
     "isNewToday": false
   },
   {
-    "id": "584ac7fecfe2",
-    "title": "Customer Assistant (Festive) - Mahon Point",
-    "company": "Tesco Ireland",
-    "rawLocation": "Cork, Mahon",
-    "locationLabel": "Mahon · Cork City",
-    "town": "mahon",
-    "zone": "city",
-    "salary": "",
-    "contractType": "flexible",
-    "schedule": "part-time",
-    "description": "Tesco Ireland • Mahon • Temporary • Working hours Flexible • Apply by 13-Dec-2026 About the role\n\nContract: Temporary\n\nFancy a festive in-store role? We’ve got all kinds of shifts and roles available.\n\nAcross the country, customers are counting on us to make the magic happen – and that’s why we need your help. Working in store, you’ll tackle a range of tasks, from serving customers and stocking shelves, to picking orders for home delivery. You’ll feel your impact every day, as you send customers home with a smile. Experience isn’t essential – all you need is the right attitude.\n\nBecause here, it all comes down to helping people: customers, colleagues, communities. If you’re warm and welcoming, you’ll fit right in with our caring, friendly bunch.\n\nIt all adds up to a role where you can do good, and feel good, while enjoying great flexibility. Let’s make every day a little better. Especially at Christmas.\n\n#tescoxmas\n\nWhat is in it for you\n\nWe offer excellent benefits that help make Tesco a great place to work. These include but aren’t limited to:\n\n• Competitive Salary\n• Bonus Scheme*\n• Colleague Clubcard offering 10% discount across stores and online, with 15% discount weekends once a month (Friday to Sunday), and 20% off twice a year. There is also 20% off F&F clothing, all year long, these various discounts can be extended to a family member with a 2nd Clubcard available.\n• Life Assurance\n• Pension Plan*\n• Save As You Earn Scheme*\n• Paid Family Leave\n• Bike to Work\n• Long Service Awards\n• Commuter Scheme\n• Wellbeing Initiatives\n\n*Entry requirements and rules of the scheme apply\n\nYou will be responsible for\n\n• You’ll help deliver Christmas for households across the nation.\n• You’ll provide support in store during the busy festive period.\n• You could be stocking shelves and making sure products are where they need to be.\n• Or, you could be serving customers and putting together orders for our Click and Collect service.\n• Whatever the task, you’ll take pride in making sure that customers get a brilliant experience.\n\nYou will need\n\n• Able to give great, natural customer service by proactively smiling, greeting, acknowledging and helping customers.\n• Works hard for customers, your team and your department.\n• You are able to prioritise to ensure anything you do is right for our customers.\n• Adaptable and resilient to meet the ever changing demands of our business.\n• You must be able to follow instructions either verbal or written.\n• You are reliable and a good timekeeper.\n• You must be smart and tidy at all times.\n\nAbout us\n\nOur vision at Tesco is to become every customer’s favourite way to shop, whether they are at home or out on the move. Our core purpose is “Serving our customers, communities and planet a little better every day”. Serving means more than a transactional relationship with our customers. It means acting as a responsible and sustainable business for all stakeholders, for the communities we are part of, and for the planet. Through initiatives like the Tesco Community Fund, our association with Children’s Health Foundation, our partnership with FoodCloud and our Stronger Starts programme, we have supported over 21,000 community groups, raised over €7.5 million for medical equipment, and provided almost 15 million meals nationwide, to those living in food insecurity.\n\nTesco has operated in the Irish retail market since 1997, and with 170 stores nationwide, we employ over 13,000 people in cities and towns around Ireland, supporting almost 45,000 jobs directly and indirectly. We partner with over 500 Irish suppliers - of which almost three-quarters are small and medium enterprises - which in turn supports almost 13,000 farming families around Ireland. Tesco is the single largest buyer of Irish food and drink in the world, buying €1.6 Billion a year; more than any other single country in the European Union, more than even the USA which you perceive as a massive buyer of Irish food.\n\nWe work closely with suppliers across Ireland who are dedicated to making the best products for our customers and this is reflected in the numerous awards our products have won over the years including Blás Na hÉireann, World Steak Challenge and Great Taste Awards.\n\nWe are proud to have an inclusive culture at Tesco where everyone truly feels able to be themselves. It is embedded in our values: we treat people how they want to be treated. At Tesco, we not only celebrate diversity, but recognise the value and opportunity it brings. We always want our colleagues to feel they can be themselves at work and we are committed to helping them be at their best.\n\nWe know life looks a little different for each of us. That’s why at Tesco, we always welcome chats about flexible working. Some people are at the start of their careers, some want the freedom to do the things they love. Others are going through life-changing moments like becoming a carer, nearing retirement, adapting to parenthood, or something else. So, talk to us throughout your application about how we can support.\n\nHow can I let Tesco know I need additional support?\n\nPlease let us know you need additional support by emailing This will allow us to understand more about you and how we can best support you through the recruitment process.",
-    "qualifications": [],
-    "benefits": [],
-    "isEnriched": true,
-    "url": "https://ie.talent.com/view?id=649991110241489937",
-    "sources": [
-      {
-        "name": "Talent.com",
-        "url": "https://ie.talent.com/view?id=649991110241489937"
-      }
-    ],
-    "postedAt": "2026-12-11T13:19:54.000Z",
-    "firstSeenAt": "2026-12-12T00:45:03.001Z",
-    "recommendedCv": {
-      "id": "events-temp",
-      "cvCode": "Geral / Eventos",
-      "label": "Eventos e Temporárias",
-      "cvFile": "CV_TODAS_AS_VAGAS_PT.md",
-      "matchedKeywords": [
-        "temporary",
-        "festive"
-      ]
-    },
-    "secondaryCv": null,
-    "alerts": [],
-    "specificRequirements": [],
-    "positives": [
-      "Part-time / Flexível",
-      "Fins de semana / Turnos",
-      "Temporária / Evento"
-    ],
-    "fitScore": 93,
-    "fitTier": "high",
-    "fitLabel": "Alta chance",
-    "isNewToday": false
-  },
-  {
     "id": "159ead1dc8e6",
     "title": "Cleaner",
     "company": "The SpitJack",
@@ -571,110 +524,6 @@
       "Fins de semana / Turnos"
     ],
     "fitScore": 87,
-    "fitTier": "high",
-    "fitLabel": "Alta chance",
-    "isNewToday": false
-  },
-  {
-    "id": "1c26fa53d60d",
-    "title": "Kitchen Porter",
-    "company": "The Address Cork",
-    "rawLocation": "Cork, County Cork, Ireland",
-    "locationLabel": "Região de Cork",
-    "town": "cork",
-    "zone": "county",
-    "salary": "€15.10 an hour",
-    "contractType": "Part-time",
-    "schedule": "flexible",
-    "description": "Job Introduction\n\n• Permanent Full time\n\n30.5 hours per week\n\nMonday to Friday\n\n€15.10 per hour\n\nOpportunities for career development\n\nPlus our Sodexo employee benefits package\n\nNote: Shifts for this position are:\n\nMonday: 09:00 to 15:30, Tuesday 09:15 to 15:45 Wednesday 09:15 to 15:45, Thursday 09:15 to 15:45 and Friday 9am to 3pm\n\nKitchen Porter\n\nLittle Island, Cork - Full Time\n\nThis role delivers in more ways than one.\n\nWe're passionate about cooking up exceptional service to our corporate colleagues and clients, and we know that a clean and efficient kitchen is they key in making that possible. An energetic and proactive team player, you'll be the backbone of our catering services! Join a team that values you for being you. Valued. Recognised. Rewarded.\n\nWhat you'll do:\n\nKeep all kitchen areas, equipment, crockery, and utensils clean, tidy, and well-organised\n\nHelp the chefs to check, accept, and correctly store incoming deliveries\n\nDisposing of kitchen waste and recyclables safely and responsibly\n\nAssist chefs with food prep tasks if needed\n\nWork closely with the kitchen team and supporting your colleagues\n\nWhat you'll bring:\n\nWe provide full training, but if you’ve worked in a kitchen before, that’s a plus!\n\nComfortable working in a fast-paced, high-energy environment\n\nA good eye for cleanliness and hygiene\n\nA team-first attitude and a willingness to pitch in\n\nWhy Sodexo?:\n\nWorking with Sodexo is more than a job; it’s a chance to be part of something greater.\n\nBelong in a company and team that values you for you.\n\nAct with purpose and have an impact through your everyday actions.\n\nThrive in your own way.\n\nWe also offer a range of perks, rewards and benefits for our colleagues and their families:\n\nUnlimited access to an online platform offering wellbeing support\n\nAn extensive Employee Assistance Programme to help with everyday issues or life's larger problems, including legal and financial advice, support with work or personal issues impacting your wellbeing\n\nAccess to a 24hr virtual GP Service\n\nSodexo Discounts Scheme, offering great deals 24/7 across popular big-brand retailers\n\nSave for your future by becoming a member of the Pension Plan\n\nOpportunities to enable colleagues to grow and succeed throughout their career at Sodexo, including a variety of learning and development tools\n\nBike to Work Scheme to help colleagues to do their bit for the environment whilst keeping fit\n\nSodexo UK and Irelands enhanced benefits and leave policies\n\nA little more about Sodexo:\n\nAt Sodexo, our purpose is to create a better every day for everyone to build a better life for all. As the global leader in services that improve the Quality of Life, we operate in 55 countries, serving over 100million consumers each day through our unique combination of On-Site Food and FM Services, Benefits & Rewards Services and Personal & Home Services.\n\nWe are committed to being an inclusive employer. We are a forces friendly employer. We welcome and encourage applications from people with a diverse variety of experiences, backgrounds and identities. We encourage our employees to get involved with our Employee Networks such as Pride, Sodexo Parents & Carers, Sodexo Disability, Ability network, SoTogether, Generations and Origins.\n\nWe’re a Disability Confident Leader employer. We’re committed to changing attitudes towards disability, and making sure disabled people have the chance to fulfil their aspirations. We run a Disability Confident interview scheme for candidates with disabilities who meet the minimum selection criteria for the job.\n\nClick here to read more about what we do to promote an inclusive culture.\n\nReady to be part of something greater?\n\nBelong in a team. Thrive in service.\n\nSodexo reserves the right to close this advert early if we are in receipt of a high number of applications",
-    "qualifications": [
-      "Hotel",
-      "Kitchen",
-      "Kitchen health and safety standards",
-      "Workplace hazard reporting",
-      "Food hygiene",
-      "Kitchen pot-washing",
-      "Cleaning cooking equipment",
-      "Personal protective equipment (PPE) adherence",
-      "Food safety and hygiene regulations",
-      "Food safety sanitising procedures",
-      "HACCP",
-      "Proper waste disposal",
-      "Deep cleaning tasks",
-      "Safety equipment",
-      "Dishwasher",
-      "In-person",
-      "Put-away",
-      "Bike to work scheme",
-      "Receiving shipments",
-      "Incoming goods inspection",
-      "Food preparation",
-      "Kitchen waste management",
-      "Restaurant",
-      "Communication skills",
-      "Kitchen experience",
-      "Permanent",
-      "Food delivery",
-      "Cross-functional collaboration",
-      "Organising storage areas",
-      "Sanitising food preparation surfaces",
-      "Knife skills"
-    ],
-    "benefits": [
-      "Employee assistance program",
-      "Bike to work scheme"
-    ],
-    "isEnriched": true,
-    "url": "https://ie.talent.com/view?id=536966947988908042",
-    "sources": [
-      {
-        "name": "Talent.com",
-        "url": "https://ie.talent.com/view?id=536966947988908042"
-      },
-      {
-        "name": "LinkedIn",
-        "url": "https://ie.linkedin.com/jobs/view/kitchen-porter-at-the-address-collective-4502165508"
-      },
-      {
-        "name": "SimplyHired.ie",
-        "url": "https://www.simplyhired.ie/job/KJgnf39JJ5cTgBnsxVlTU7L3Hh6o-WCD-yIkzizHfsBjRPV-nrWXkw"
-      }
-    ],
-    "postedAt": "2026-12-22T03:23:00.000Z",
-    "firstSeenAt": "2026-12-11T07:43:40.685Z",
-    "recommendedCv": {
-      "id": "kitchen-porter",
-      "cvCode": "CV 02",
-      "label": "Kitchen Porter (Cozinha/Pratos)",
-      "cvFile": "CV_02_Kitchen_Porter_PT.md",
-      "matchedKeywords": [
-        "kitchen porter",
-        "dishwasher",
-        "food prep"
-      ]
-    },
-    "secondaryCv": {
-      "id": "housekeeper",
-      "cvCode": "CV 03",
-      "label": "Housekeeper (Hotel/Arrumação)"
-    },
-    "alerts": [
-      {
-        "id": "certificate",
-        "level": "medium",
-        "label": "Requisito específico: HACCP / Higiene Alimentar",
-        "detail": "A vaga menciona um requisito ou curso específico: HACCP / Higiene Alimentar."
-      }
-    ],
-    "specificRequirements": [
-      "HACCP / Higiene Alimentar"
-    ],
-    "positives": [
-      "Part-time / Flexível",
-      "Treinamento incluso",
-      "Fins de semana / Turnos"
-    ],
-    "fitScore": 86,
     "fitTier": "high",
     "fitLabel": "Alta chance",
     "isNewToday": false
@@ -1213,61 +1062,47 @@
     "isNewToday": false
   },
   {
-    "id": "60aa1de1d8a9",
-    "title": "Housekeeping (2026-41112)",
-    "company": "Mowlam Healthcare Group",
-    "rawLocation": "Cork, Munster, Republic of Ireland",
+    "id": "ca4798856b7e",
+    "title": "Kitchen Porter",
+    "company": "BaxterStorey IRL",
+    "rawLocation": "Cork, CO, Ireland",
     "locationLabel": "Cork",
     "town": "cork",
     "zone": "city",
     "salary": "",
     "contractType": "",
-    "schedule": "flexible",
-    "description": "We are hiring for a Housekeeper to join our existing household team in Ballincollig Community Nursing Home. Overview of the Role The Housekeeper will contribute to the efficiency and effectiveness of home management with regards to ensuring that a high standard of cleanliness is adhered to at all role will involve working in both the general areas of the nursing home and laundry. What does this role entail? Responsible for all aspects of cleaning within the home, such as vacuuming, damp, mopping, dusting, retaining excellent cleaning standards throughout the Nursing Home. Ensuring that all cleaning products/chemicals and equipment are used and stored appropriately. Assessing and confirming that all equipment/furnishings are in good repair and clean: reporting faults to manager Demonstrating a good manner when dealing with residents, family and visitors Handling all laundry including washing, ironing, and sorting clothes by nametags Ensuring cleanliness and safety in the laundry area Maintaining confidentiality at all times Being aware of all health and safety regulations, reporting hazards/potential hazards immediately. Ad hoc duties as required What are the skills and experience needed? 1 year experience working in a similar role (required) Experience working in a healthcare environment (with a good knowledge of HIQA standards) an advantage Awareness of following essential: COSHH Regulation. (Control of Substances Hazardous to Health).Riddor Regulation. (Reporting of incidents, diseases, dangerous occurrences).Health and Safety Legislation & Manual Handling Excellent communication skills Can work independently or part of a team Be reliable & keep to schedule Fluent level of English both written and oral Flexibility will be required All posts are subject to satisfactory references, medical and Garda vetting. Note This job description is intended to give the post holder an appreciation of the role and the range of duties, it does not attempt to detail every activity. Given the nature of the work, it must be stressed that maximum flexibility is required to work in the nursing home. Specific tasks and objectives will be agreed with the post holder periodically by the Home Manager. To be considered for this role you will be redirected to and must complete the application process on our careers page. To start the process, click the Apply button below to Login/Register.\n\nTLNT1_IJ",
+    "schedule": "unknown",
+    "description": "• Dishwashing – Wash dishes, utensils, and kitchen equipment either by hand or using industrial dishwashers\n• Kitchen Cleanliness – Clean and sanitise kitchen surfaces, countertops, and food preparation areas. Empty rubbish bins and ensure proper disposal of waste materials\n• Food Preparation – Assist chefs and cooks with basic food preparation tasks, such as peeling, chopping, and slicing ingredients\n• Inventory Management – Assist in receiving, storing, and organising kitchen supplies and ingredients\n• Compliance with Health and safety – maintain cleanliness and organisation of the kitchen ensuring equipment is in good working order\n• Goods in and out\n\nQualifications\n\n• No formal education is required, but a high school diploma or equivalent may be preferred\n• Physical stamina and the ability to stand for extended periods and lift heavy objects\n• Good attention to detail and the ability to follow instructions\n• Basic knowledge of kitchen equipment and sanitation practices is a plus\n• Strong communication and teamwork skills\n\nAdditional Information\n\nFor almost 20 years, for every client, in every location (whether that’s an office, stadium, cathedral or university), we have created beautiful spaces, exciting menus and friendly teams, so that each and every customer can have the hospitality experience they deserve.\n\nWe need the brightest and the best to join us to make this all possible. We will support you to create your hospitality legacy and build a career that you are proud of.\n\nOur drive and belief in our people, means that we always strive to supercharge our team’s careers. ‘Better’ is a daily habit that sits deep within our DNA, meaning learning will be front and centre of your experience working with us.\n\nJoin us, and be part of the food revolution!\n\nBaxterStorey Values:\n\nALWAYS VISIONARY\n\nWe strive for better, we never settle, never compromise, never follow. We lead the way, blazing our own trail.\n\nWHOLEHEARTEDLY POSITIVE\n\nWe are up-beat, motivating and inspiring. Our love for what we do radiates through our food, and is amplified by our people.\n\nCREATIVELY COLLABORATIVE\n\nWe embrace our differences to push creativity and we work together to be better.\n\nFOREVER CONSCIOUS\n\nWe work together as a team to lead by example, protecting the planet and supporting local communities.\n\nInterested? Even if you don’t meet all requirements, we like to hear from you. If you are motivated and hungry to learn, we can work together to develop your potential.\n\nBaxterStorey is committed to encouraging equality, diversity, and inclusion among our workforce.\n\nThe aim is for our workforce to be truly representative of all sections of society and our customers, and for each team member to feel respected and able to give their best.\n\nAnd to support our commitment to this we have set ourselves an ED&I (Equity, Diversity and Inclusion) ambition to ‘set the standard and to be recognised for having the most inclusive culture in hospitality’.",
     "qualifications": [],
     "benefits": [],
     "isEnriched": true,
-    "url": "https://ie.talent.com/view?id=649939159136078338",
+    "url": "https://ie.talent.com/view?id=651032097751049942",
     "sources": [
       {
         "name": "Talent.com",
-        "url": "https://ie.talent.com/view?id=649939159136078338"
+        "url": "https://ie.talent.com/view?id=651032097751049942"
       }
     ],
-    "postedAt": "2026-12-11T13:22:14.000Z",
-    "firstSeenAt": "2026-12-12T07:47:32.627Z",
+    "postedAt": "2026-12-22T03:23:00.000Z",
+    "firstSeenAt": "2026-12-25T15:01:56.356Z",
     "recommendedCv": {
-      "id": "housekeeper",
-      "cvCode": "CV 03",
-      "label": "Housekeeper (Hotel/Arrumação)",
-      "cvFile": "CV_03_Housekeeper_PT.md",
+      "id": "kitchen-porter",
+      "cvCode": "CV 02",
+      "label": "Kitchen Porter (Cozinha/Pratos)",
+      "cvFile": "CV_02_Kitchen_Porter_PT.md",
       "matchedKeywords": [
-        "housekeeper",
-        "housekeeping"
+        "kitchen porter"
       ]
     },
-    "secondaryCv": null,
-    "alerts": [
-      {
-        "id": "certificate",
-        "level": "medium",
-        "label": "Requisito específico: Garda Vetting (antecedentes)",
-        "detail": "A vaga menciona um requisito ou curso específico: Garda Vetting (antecedentes)."
-      },
-      {
-        "id": "manual-handling",
-        "level": "info",
-        "label": "Pede Manual Handling (curso rápido)",
-        "detail": "É um curso curto e comum na Irlanda que dá para fazer online em poucas horas."
-      }
-    ],
-    "specificRequirements": [
-      "Garda Vetting (antecedentes)"
-    ],
-    "positives": [
-      "Part-time / Flexível"
-    ],
-    "fitScore": 79,
+    "secondaryCv": {
+      "id": "housekeeper",
+      "cvCode": "CV 03",
+      "label": "Housekeeper (Hotel/Arrumação)"
+    },
+    "alerts": [],
+    "specificRequirements": [],
+    "positives": [],
+    "fitScore": 78,
     "fitTier": "high",
     "fitLabel": "Alta chance",
     "isNewToday": false
@@ -1447,6 +1282,56 @@
       "Treinamento incluso",
       "Fins de semana / Turnos"
     ],
+    "fitScore": 78,
+    "fitTier": "high",
+    "fitLabel": "Alta chance",
+    "isNewToday": false
+  },
+  {
+    "id": "854053fb3c4b",
+    "title": "Kitchen Porter",
+    "company": "Brook Foods",
+    "rawLocation": "Cork, Munster, Ireland",
+    "locationLabel": "Cork",
+    "town": "cork",
+    "zone": "city",
+    "salary": "",
+    "contractType": "",
+    "schedule": "unknown",
+    "description": "• Dishwashing – Wash dishes, utensils, and kitchen equipment either by hand or using industrial dishwashers\n• Kitchen Cleanliness – Clean and sanitise kitchen surfaces, countertops, and food preparation areas. Empty rubbish bins and ensure proper disposal of waste materials\n• Food Preparation – Assist chefs and cooks with basic food preparation tasks, such as peeling, chopping, and slicing ingredients\n• Inventory Management – Assist in receiving, storing, and organising kitchen supplies and ingredients\n• Compliance with Health and safety – maintain cleanliness and organisation of the kitchen ensuring equipment is in good working order\n• Goods in and out\n\nQualifications\n\n• No formal education is required, but a high school diploma or equivalent may be preferred\n• Physical stamina and the ability to stand for extended periods and lift heavy objects\n• Good attention to detail and the ability to follow instructions\n• Basic knowledge of kitchen equipment and sanitation practices is a plus\n• Strong communication and teamwork skills\n\nAdditional Information\n\nFor almost 20 years, for every client, in every location (whether that’s an office, stadium, cathedral or university), we have created beautiful spaces, exciting menus and friendly teams, so that each and every customer can have the hospitality experience they deserve.\n\nWe need the brightest and the best to join us to make this all possible. We will support you to create your hospitality legacy and build a career that you are proud of.\n\nOur drive and belief in our people, means that we always strive to supercharge our team’s careers. ‘Better’ is a daily habit that sits deep within our DNA, meaning learning will be front and centre of your experience working with us.\n\nJoin us, and be part of the food revolution!\n\nBaxterStorey Values:\n\nALWAYS VISIONARY\n\nWe strive for better, we never settle, never compromise, never follow. We lead the way, blazing our own trail.\n\nWHOLEHEARTEDLY POSITIVE\n\nWe are up-beat, motivating and inspiring. Our love for what we do radiates through our food, and is amplified by our people.\n\nCREATIVELY COLLABORATIVE\n\nWe embrace our differences to push creativity and we work together to be better.\n\nFOREVER CONSCIOUS\n\nWe work together as a team to lead by example, protecting the planet and supporting local communities.\n\nInterested? Even if you don’t meet all requirements, we like to hear from you. If you are motivated and hungry to learn, we can work together to develop your potential.\n\nBaxterStorey is committed to encouraging equality, diversity, and inclusion among our workforce.\n\nThe aim is for our workforce to be truly representative of all sections of society and our customers, and for each team member to feel respected and able to give their best.\n\nAnd to support our commitment to this we have set ourselves an ED&I (Equity, Diversity and Inclusion) ambition to ‘set the standard and to be recognised for having the most inclusive culture in hospitality’.",
+    "qualifications": [],
+    "benefits": [],
+    "isEnriched": true,
+    "url": "https://ie.talent.com/view?id=649963855352763409",
+    "sources": [
+      {
+        "name": "Talent.com",
+        "url": "https://ie.talent.com/view?id=649963855352763409"
+      },
+      {
+        "name": "LinkedIn",
+        "url": "https://ie.linkedin.com/jobs/view/kitchen-porter-at-the-address-collective-4502165508"
+      }
+    ],
+    "postedAt": "2026-12-16T19:57:40.000Z",
+    "firstSeenAt": "2026-12-25T15:01:56.356Z",
+    "recommendedCv": {
+      "id": "kitchen-porter",
+      "cvCode": "CV 02",
+      "label": "Kitchen Porter (Cozinha/Pratos)",
+      "cvFile": "CV_02_Kitchen_Porter_PT.md",
+      "matchedKeywords": [
+        "kitchen porter"
+      ]
+    },
+    "secondaryCv": {
+      "id": "housekeeper",
+      "cvCode": "CV 03",
+      "label": "Housekeeper (Hotel/Arrumação)"
+    },
+    "alerts": [],
+    "specificRequirements": [],
+    "positives": [],
     "fitScore": 78,
     "fitTier": "high",
     "fitLabel": "Alta chance",
@@ -1765,97 +1650,6 @@
     "specificRequirements": [],
     "positives": [
       "Part-time / Flexível"
-    ],
-    "fitScore": 57,
-    "fitTier": "medium",
-    "fitLabel": "Boa chance",
-    "isNewToday": false
-  },
-  {
-    "id": "ce8ada428a26",
-    "title": "Marketing Executive",
-    "company": "National Beauty Distribution",
-    "rawLocation": "Blarney, County Cork",
-    "locationLabel": "Blarney · Região de Cork",
-    "town": "blarney",
-    "zone": "county",
-    "salary": "",
-    "contractType": "Full-time",
-    "schedule": "flexible",
-    "description": "Marketing Executive\n\nBrands\n\nBare by Vogue, LUNA Professional Haircare, LUNA by Lisa Jordan, and any future NBD Own Brands\n\nReporting to\n\nMarketing Manager\n\nDivision\n\nThe Agency\n\nLocation\n\nNBD HQ, Blarney, Co. Cork (on-site)\n\nContract\n\nFull-time, permanent\n\nAbout The Role\n\nReporting to the Marketing Manager, you'll play a key role in supporting the day-to-day marketing function across NBD's Own Brand portfolio, including Bare by Vogue, LUNA Professional Haircare and LUNA by Lisa Cosmetics.\n\nYou'll help turn marketing strategies and plans into action, supporting the coordination and execution of campaigns, product launches, trade marketing, retail and activations, PR, events and creative projects.\n\nWorking closely with the Marketing Manager, you'll take ownership of assigned marketing projects and deliverables, ensuring activity is executed on time, to a high standard and in line with each brand's identity and commercial objectives. You'll be proactive in your approach, bringing organisation, creativity and attention to detail to everything you do.\n\nYou'll develop an in-depth understanding of our brands, products, launch calendars and retail and salon partners. From bringing product launches to life and getting POS into stores, to coordinating photoshoots, supporting PR activity and managing brand assets, you'll help ensure our brands look iconic, feel premium and perform commercially wherever they show up.\n\nYou'll be part of The Agency, NBD's in-house marketing and creative team, working collaboratively with our design, social, content and digital specialists, as well as our wider sales, education, operations and warehouse teams, to ensure a joined-up approach to marketing across all channels.\n\nThis is a varied, hands-on role and a brilliant opportunity to develop your marketing expertise while playing an active part in building and growing homegrown beauty brands. You'll have plenty of support along the way, with opportunities to take on greater responsibility, develop your skills and grow alongside our expanding Own Brand portfolio.\n\nWhat You'll Do\n\nMarketing calendar campaign execution: Support the Marketing Manager in delivering the marketing calendars across all Own Brands, coordinating seasonal campaigns, promotional activity, key commercial moments and brand initiatives.\n\nNew product launches: Coordinate the day-to-day execution of product launches across the portfolio, including samples, product imagery, copy, sell-in decks, retailer listings, POS, launch kits and stock availability.\n\nRetail partner marketing: Support our retail, trade and distribution partners through the development and coordination of marketing materials, promotional campaigns, product guides, education collateral and in-store activations. Conduct store visits where required to monitor brand visibility and execution.\n\nTrade marketing: Coordinate the production and delivery of POS, CDUs, FSDUs, promotional materials and other trade marketing collateral, liaising with designers, printers, suppliers, sales and warehouse teams.\n\nProject management coordination: Maintain marketing calendars, critical paths, project trackers and launch checklists, proactively following up on actions, managing assigned deadlines and flagging potential risks to the Marketing Manager.\n\nCreative briefing asset coordination: Prepare clear briefs for the wider Agency team, including design, content, social and digital, ensuring all required assets are delivered in line with campaign objectives, brand guidelines and timelines.\n\nPhotoshoots content production: Support the planning and coordination of photoshoots and content days, including schedules, product samples, shot lists, talent, suppliers and on-the-day logistics.\n\nBrand asset management: Maintain organised and up-to-date brand asset libraries, retailer files, product imagery, templates and marketing toolkits, ensuring consistency across all brand touchpoints.\n\nPackaging product development support: Support packaging projects, including new product launches, exclusive editions, seasonal gifting, PR kits and branded merchandise, coordinating artwork, proofs, approvals and timelines.\n\nCopywriting proofreading: Write, edit and proofread marketing copy across packaging, campaigns, retailer materials, product listings, presentations and digital platforms, ensuring accuracy and consistency with each brand's tone of voice.\n\nPR influencer marketing support: Work closely with the PR team to coordinate product samples, press materials, influencer gifting, PR send-outs and campaign requirements.\n\nEvents brand activations: Assist with the planning, organisation and on-the-ground delivery of consumer events, press launches, retail pop-ups, sponsorship activations and trade shows.\n\nCross-functional collaboration: Act as a day-to-day marketing point of contact for internal teams and external partners on assigned projects, ensuring clear communication, timely follow-ups and alignment across departments.\n\nInternational marketing support: Assist with the preparation of marketing toolkits, presentations, product information and adapted campaign materials for international retailers and distributors.\n\nBudget supplier administration: Support the Marketing Manager with day-to-day budget tracking, supplier quotations, purchase orders, invoices and marketing expenditure.\n\nMarketing reporting performance: Support the preparation of campaign, launch and activation reports, gathering feedback, performance data and key learnings to inform future marketing activity.\n\nMarket competitor insights: Keep up to date with industry trends, competitor activity, retailer initiatives and emerging opportunities across the tanning, cosmetics, skincare and professional haircare categories, sharing relevant insights with the wider team.\n\nDay-to-day marketing support: Provide ongoing operational and administrative support to the Marketing Manager, proactively identifying upcoming requirements, responding to marketing requests and ensuring the smooth running of the Own Brand marketing function.\n\nWhat You'll Bring\n\nExperience: at least 1–2 years in a marketing, brand or trade marketing role, ideally with a beauty, tan, skincare, cosmetics or haircare brand.\n\nA passion for beauty: a genuine love of the category and of building brands people love.\n\nOrganisation: the ability to juggle multiple brands, lots of launches and plenty of deadlines without dropping the ball.\n\nStrong writing: a good eye for copy, detail and tone of voice.\n\nA creative eye: an instinct for what makes a brand look premium.\n\nPeople skills: confidence working with everyone from the warehouse team to retail buyers, salon owners and brand ambassadors.\n\nTools: good working knowledge of Google Workspace.\n\nA can-do attitude: happy to roll up your sleeves, especially around launches and events.\n\nDriving licence: a full clean licence for store and salon visits and events.\n\nNice to Have\n\nExperience working with retailers on promotions, listings or in-store activations.\n\nExperience with salons or the professional haircare channel.\n\nExperience working with POS, printing or packaging suppliers.\n\nExperience supporting events, activations or photoshoots.\n\nFamiliarity with Canva or Adobe Creative Suite.\n\nA qualification in marketing, business or a related discipline.\n\nBenefits\n\n20 days' annual leave with incremental days for service awarded\n\nEarly finish on Fridays\n\nCompany pension\n\n40% staff discount\n\nDeath in Service Benefit\n\nAvivacare\n\nEAP Assistance\n\nPRSA access\n\nFree onsite parking\n\nBike to Work Scheme",
-    "qualifications": [
-      "Google Suite",
-      "Marketing",
-      "POS",
-      "In-person",
-      "Business",
-      "Editing",
-      "Budget management",
-      "Purchase orders",
-      "Report generation",
-      "Branding consistency",
-      "Performance reporting",
-      "Event vendor coordination",
-      "Bike to work scheme",
-      "Content creation",
-      "Stakeholder coordination",
-      "Task prioritisation",
-      "Calendar management",
-      "Company pension",
-      "File management",
-      "Supplier communication",
-      "Relationship management",
-      "Management reporting",
-      "Public relations",
-      "Productivity software",
-      "Cross-functional collaboration",
-      "Budget tracking",
-      "On-site event coordination",
-      "Progress tracking (project management tasks)",
-      "Copywriting",
-      "On-site parking"
-    ],
-    "benefits": [
-      "Free parking",
-      "Annual leave",
-      "Employee assistance program",
-      "Bike to work scheme",
-      "Company pension",
-      "On-site parking"
-    ],
-    "isEnriched": true,
-    "url": "https://www.simplyhired.ie/job/IRA7aFFNNo7ZTrHVzE405D9SFKu57M-RcHPstIXWS1aRfytRsrUXNQ",
-    "sources": [
-      {
-        "name": "SimplyHired.ie",
-        "url": "https://www.simplyhired.ie/job/IRA7aFFNNo7ZTrHVzE405D9SFKu57M-RcHPstIXWS1aRfytRsrUXNQ"
-      }
-    ],
-    "postedAt": "2026-12-11T12:00:32.088Z",
-    "firstSeenAt": "2026-12-16T03:05:37.529Z",
-    "recommendedCv": {
-      "id": "marketing-creative",
-      "cvCode": "Portfólio / Criativo",
-      "label": "Design / Social / Vídeo",
-      "cvFile": "CV + Portfólio (Design / Social Media / Vídeo)",
-      "matchedKeywords": [
-        "content creation",
-        "marketing executive"
-      ]
-    },
-    "secondaryCv": null,
-    "alerts": [
-      {
-        "id": "driving",
-        "level": "high",
-        "label": "Exige carro / CNH",
-        "detail": "A vaga cita carteira de motorista ou carro próprio."
-      }
-    ],
-    "specificRequirements": [],
-    "positives": [
-      "Part-time / Flexível",
-      "Temporária / Evento"
     ],
     "fitScore": 57,
     "fitTier": "medium",
@@ -2735,7 +2529,7 @@
     "fitScore": 14,
     "fitTier": "low",
     "fitLabel": "Ver requisitos",
-    "isNewToday": true
+    "isNewToday": false
   },
   {
     "id": "7c329f07c949",
@@ -2760,7 +2554,7 @@
       },
       {
         "name": "Talent.com",
-        "url": "https://ie.talent.com/view?id=593523269565424310"
+        "url": "https://ie.talent.com/view?id=650682096925739522"
       },
       {
         "name": "LinkedIn",
