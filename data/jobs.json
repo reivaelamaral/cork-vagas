@@ -1,65 +1,5 @@
 [
   {
-    "id": "211a9ad58192",
-    "title": "Cleaning Operative",
-    "company": "Apleona Ireland",
-    "rawLocation": "Carrigtwohill, County Cork",
-    "locationLabel": "Carrigtwohill · Cork City",
-    "town": "carrigtwohill",
-    "zone": "city",
-    "salary": "€14.80 an hour",
-    "contractType": "Full-time, Monday to Friday",
-    "schedule": "flexible",
-    "description": "We are looking for Cleaning staff to join our team at our pharma site in Carrigtohill, Co. Cork\n\nWorking pattern: Mon-Fri 06:30-14:00, Sat 08:30-12:30\n\nMain duties and responsibilities:\n\n• Vacuum carpets and mop/buff floors.\n• Clean toilets and polish glass/brass surfaces.\n• Collect and dispose of rubbish.\n• Use cleaning materials and equipment safely (per COSHH guidelines).\n• Display safety signage during cleaning operations.\n• Report defects and safety issues promptly.\n• Maintain security awareness and report suspicious activities.\n• Undertake job-related training as needed.\n• Perform additional duties as required.\n• Work effectively as part of a team and provide excellent customer service.\n\nQualifications and Experience:\n\n• Good work record, with previous cleaning experience desirable.\n• Good level of English both verbal and written\n• Experience with cleaning equipment is desirable.\n• Basic health and safety knowledge.\n• Ability to work independently and prioritize tasks.\n• Flexible, honest, and reliable.\n\nDo you want to find out more? We look forward to reviewing your application!\n\nIND3",
-    "qualifications": [
-      "Customer service",
-      "English",
-      "Chemical handling safety procedures",
-      "Workplace hazard reporting",
-      "Permanent",
-      "Mops",
-      "Industrial setting",
-      "Proper waste disposal",
-      "Task prioritisation",
-      "Vacuum cleaners",
-      "Bathroom cleaning"
-    ],
-    "benefits": [],
-    "isEnriched": true,
-    "url": "https://www.simplyhired.ie/job/InwUtmF0X2wlMp7mpZ13qBai5TK_RpX4K4SU4FesgJ1ofTJs1VfpAQ",
-    "sources": [
-      {
-        "name": "SimplyHired.ie",
-        "url": "https://www.simplyhired.ie/job/InwUtmF0X2wlMp7mpZ13qBai5TK_RpX4K4SU4FesgJ1ofTJs1VfpAQ"
-      },
-      {
-        "name": "Talent.com",
-        "url": "https://ie.talent.com/view?id=631226797069109826"
-      }
-    ],
-    "postedAt": "2026-12-18T20:21:48.821Z",
-    "firstSeenAt": "2026-12-21T17:05:35.649Z",
-    "recommendedCv": {
-      "id": "cleaner",
-      "cvCode": "CV 01",
-      "label": "Cleaner (Limpeza)",
-      "cvFile": "CV_01_Cleaner_General_Cleaner_PT.md",
-      "matchedKeywords": [
-        "cleaning"
-      ]
-    },
-    "secondaryCv": null,
-    "alerts": [],
-    "specificRequirements": [],
-    "positives": [
-      "Part-time / Flexível"
-    ],
-    "fitScore": 97,
-    "fitTier": "high",
-    "fitLabel": "Alta chance",
-    "isNewToday": false
-  },
-  {
     "id": "643b2d168ac9",
     "title": "Cleaner - Bishopstown",
     "company": "BOYLE Sports",
@@ -164,6 +104,75 @@
       "Fins de semana / Turnos"
     ],
     "fitScore": 92,
+    "fitTier": "high",
+    "fitLabel": "Alta chance",
+    "isNewToday": false
+  },
+  {
+    "id": "211a9ad58192",
+    "title": "Cleaning Operative",
+    "company": "Apleona Ireland",
+    "rawLocation": "Carrigtohill, County Cork, IE",
+    "locationLabel": "Região de Cork",
+    "town": "cork",
+    "zone": "county",
+    "salary": "€14.80 an hour",
+    "contractType": "Full-time, Monday to Friday",
+    "schedule": "flexible",
+    "description": "The Cleaning Services Worker cleans and maintains assigned area(s) to meet customer and client satisfaction. Essential functions and responsibilities of the position may vary by Aramark location based on client requirements and business needs.\n\nA day in the life of a cleaning Operative:\n\nEnsure all designated areas are thoroughly cleaned.\n\nEnsure all equipment is used and stored as necessary.\n\nEnsure regular checks of equipment and report any deficiencies.\n\nCheck equipment is safe and working.\n\nAssist in linen systems.\n\nCarry out extra spring/deep cleaning tasks as the need arises.\n\nUse of site washing machine for internal laundry where appropriate.\n\nFollow the Health and Safety Regulations and Fire Policy.\n\nReport hazards to Management.\n\nMaintain component hygiene standards.\n\nFollow company or component policy in taking care of customer comments or complaints.\n\nEnsure that clothing, including footwear and headgear, and personal hygiene is of the highest standards at all times.\n\nParticipate in company training to improve your standard of performance.\n\nSuggest areas of improvement and take any corrective action, as required.\n\nCarry out any other reasonable instructions of the Aramark Management.\n\nQualifications\n\nPrevious experience in a similar role.\n\nAbility to work on own initiative or as part of a team\n\nCourteous manner\n\nFlexible approach to hours and duties\n\nAdditional Information\n\nAbout Aramark\n\nAramark Ireland is a leader in food, facilities, and workplace services, supporting clients across healthcare, education, business, and the public sector. With over 40 years in Ireland and more than 8,000 colleagues across Ireland and Northern Ireland, we are committed to service excellence, innovation, sustainability, and creating meaningful experiences for our clients, colleagues, and communities.\n\nAramark is committed to creating a diverse and inclusive workplace and welcomes applications from all candidates.",
+    "qualifications": [
+      "Customer service",
+      "English",
+      "Chemical handling safety procedures",
+      "Workplace hazard reporting",
+      "Permanent",
+      "Mops",
+      "Industrial setting",
+      "Proper waste disposal",
+      "Task prioritisation",
+      "Vacuum cleaners",
+      "Bathroom cleaning",
+      "Complaint handling",
+      "Safety inspections",
+      "Laundry",
+      "Deep cleaning tasks",
+      "Equipment inspection",
+      "Equipment pre-use inspection",
+      "Commercial cleaning"
+    ],
+    "benefits": [],
+    "isEnriched": true,
+    "url": "https://ie.talent.com/view?id=631226797069109826",
+    "sources": [
+      {
+        "name": "Talent.com",
+        "url": "https://ie.talent.com/view?id=631226797069109826"
+      },
+      {
+        "name": "SimplyHired.ie",
+        "url": "https://www.simplyhired.ie/job/InwUtmF0X2wlMp7mpZ13qBai5TK_RpX4K4SU4FesgJ1ofTJs1VfpAQ"
+      }
+    ],
+    "postedAt": "2026-12-22T08:58:13.237Z",
+    "firstSeenAt": "2026-12-21T17:05:35.649Z",
+    "recommendedCv": {
+      "id": "cleaner",
+      "cvCode": "CV 01",
+      "label": "Cleaner (Limpeza)",
+      "cvFile": "CV_01_Cleaner_General_Cleaner_PT.md",
+      "matchedKeywords": [
+        "cleaning",
+        "hygiene",
+        "facilities"
+      ]
+    },
+    "secondaryCv": null,
+    "alerts": [],
+    "specificRequirements": [],
+    "positives": [
+      "Part-time / Flexível"
+    ],
+    "fitScore": 89,
     "fitTier": "high",
     "fitLabel": "Alta chance",
     "isNewToday": false
@@ -555,61 +564,6 @@
       "Fins de semana / Turnos"
     ],
     "fitScore": 86,
-    "fitTier": "high",
-    "fitLabel": "Alta chance",
-    "isNewToday": false
-  },
-  {
-    "id": "374a621756b0",
-    "title": "Cleaning Operative",
-    "company": "Ireland",
-    "rawLocation": "Cork, County Cork",
-    "locationLabel": "Região de Cork",
-    "town": "cork",
-    "zone": "county",
-    "salary": "",
-    "contractType": "Full-time",
-    "schedule": "flexible",
-    "description": "The Cleaning Services Worker cleans and maintains assigned area(s) to meet customer and client satisfaction. Essential functions and responsibilities of the position may vary by Aramark location based on client requirements and business needs.\n\nA day in the life of a cleaning Operative:\n\nEnsure all designated areas are thoroughly cleaned.\n\nEnsure all equipment is used and stored as necessary.\n\nEnsure regular checks of equipment and report any deficiencies.\n\nCheck equipment is safe and working.\n\nAssist in linen systems.\n\nCarry out extra spring/deep cleaning tasks as the need arises.\n\nUse of site washing machine for internal laundry where appropriate.\n\nFollow the Health and Safety Regulations and Fire Policy.\n\nReport hazards to Management.\n\nMaintain component hygiene standards.\n\nFollow company or component policy in taking care of customer comments or complaints.\n\nEnsure that clothing, including footwear and headgear, and personal hygiene is of the highest standards at all times.\n\nParticipate in company training to improve your standard of performance.\n\nSuggest areas of improvement and take any corrective action, as required.\n\nCarry out any other reasonable instructions of the Aramark Management.\n\nQualifications\n\nPrevious experience in a similar role.\n\nAbility to work on own initiative or as part of a team\n\nCourteous manner\n\nFlexible approach to hours and duties\n\nAdditional Information\n\nAbout Aramark\n\nAramark Ireland is a leader in food, facilities, and workplace services, supporting clients across healthcare, education, business, and the public sector. With over 40 years in Ireland and more than 8,000 colleagues across Ireland and Northern Ireland, we are committed to service excellence, innovation, sustainability, and creating meaningful experiences for our clients, colleagues, and communities.\n\nAramark is committed to creating a diverse and inclusive workplace and welcomes applications from all candidates.",
-    "qualifications": [
-      "Workplace hazard reporting",
-      "Complaint handling",
-      "Safety inspections",
-      "Laundry",
-      "Deep cleaning tasks",
-      "Equipment inspection",
-      "Equipment pre-use inspection",
-      "Commercial cleaning"
-    ],
-    "benefits": [],
-    "isEnriched": true,
-    "url": "https://www.simplyhired.ie/job/UsHVKYAyxsImVDZdZsEO_sSWp77IhazIRVRtWJLRHWYwSoVAYXS3Ag",
-    "sources": [
-      {
-        "name": "SimplyHired.ie",
-        "url": "https://www.simplyhired.ie/job/UsHVKYAyxsImVDZdZsEO_sSWp77IhazIRVRtWJLRHWYwSoVAYXS3Ag"
-      }
-    ],
-    "postedAt": "2026-12-22T08:58:13.237Z",
-    "firstSeenAt": "2026-12-23T15:05:54.755Z",
-    "recommendedCv": {
-      "id": "cleaner",
-      "cvCode": "CV 01",
-      "label": "Cleaner (Limpeza)",
-      "cvFile": "CV_01_Cleaner_General_Cleaner_PT.md",
-      "matchedKeywords": [
-        "cleaning",
-        "hygiene",
-        "facilities"
-      ]
-    },
-    "secondaryCv": null,
-    "alerts": [],
-    "specificRequirements": [],
-    "positives": [
-      "Part-time / Flexível"
-    ],
-    "fitScore": 85,
     "fitTier": "high",
     "fitLabel": "Alta chance",
     "isNewToday": false
@@ -1567,107 +1521,6 @@
     "isNewToday": false
   },
   {
-    "id": "d5628d62165a",
-    "title": "General operative",
-    "company": "Noel Group",
-    "rawLocation": "Cork, County Cork",
-    "locationLabel": "Região de Cork",
-    "town": "cork",
-    "zone": "county",
-    "salary": "€29,432 - €31,512 per annum",
-    "contractType": "flexible",
-    "schedule": "flexible",
-    "description": "At Apleona, we are currently looking for a Skilled General Operative to join our team at our site in Model Farm Road, Cork\n\nWorking Pattern: Mon - Thurs, 15:30 - 01:45, 39 hours per week.\n\nMain duties and responsibilities\n\n• Carry out minor repairs and maintenance (e.g. doors, locks, fittings, fixtures)\n• Assist with basic plumbing, electrical, or mechanical tasks (within training/competency)\n• Maintain grounds and external areas (litter picking, basic landscaping, gritting in winter)\n• Set up and dismantle furniture for offices, events, or site changes\n• Assist with preventive planned maintenance (PPM) activities\n• Respond to reactive tasks and work orders logged by staff or the helpdesk\n• Support skilled trades or contractors during works\n• Report defects or issues that require escalation\n• Follow health & safety procedures, permits, and risk assessments\n• Conduct basic safety checks (fire exits, emergency lighting, housekeeping)\n• Assist with manual handling, COSHH, and PPE compliance\n• Report hazards, near misses, or unsafe conditions immediately\n• Support or supplement cleaning teams when required\n• Carry out deep cleans, clear spillages, or clean-up after works\n• Ensure storage areas, plant rooms, and workshops are kept tidy\n• Help with access arrangements, permits, or inductions\n• Set up work areas and ensure sites are left clean and safe\n• Complete job sheets, checklists, or maintenance logs\n• Use CMMS or work order systems (where applicable)\n• Communicate clearly with supervisors or site management about progress and issues\n• Assist during site moves, shutdowns, audits, or inspections\n\nQualifications and Experience\n\n• Experience in the following areas - Utilities / Facilities\n• Formal training / certification in any of the above\n• At least 3 years' relevant experience\n• Basic computer knowledge essential.\n• Proven track record in Maintenance in a similar environment.\n• Customer focused\n\nWe look forward to hearing from you!\n\nIND2",
-    "qualifications": [
-      "No degree",
-      "Warehouse",
-      "Forklift Licence",
-      "Manual handling protocols",
-      "Updating stock records",
-      "On-site parking",
-      "Computer skills",
-      "Plumbing system maintenance and repair",
-      "Record-keeping",
-      "Workplace hazard reporting",
-      "Permanent",
-      "Landscape maintenance",
-      "Preventative maintenance",
-      "Personal protective equipment (PPE) adherence",
-      "CMMS",
-      "Safety inspections",
-      "Corrective maintenance",
-      "Health and safety walkthroughs",
-      "Deep cleaning tasks",
-      "Safety equipment",
-      "Commercial cleaning",
-      "Facilities maintenance",
-      "Near-miss reporting",
-      "Waste removal"
-    ],
-    "benefits": [],
-    "isEnriched": true,
-    "url": "https://www.jobs.ie/job/general-operative/noel-group-job108489266",
-    "sources": [
-      {
-        "name": "Jobs.ie",
-        "url": "https://www.jobs.ie/job/general-operative/noel-group-job108489266"
-      },
-      {
-        "name": "Talent.com",
-        "url": "https://ie.talent.com/view?id=624433717787173774"
-      },
-      {
-        "name": "SimplyHired.ie",
-        "url": "https://www.simplyhired.ie/job/tLEEkDPgFuWyPtrhWsrf1dxZTAFLcYPKx013WoP3GPnV2J3n8dIoiA"
-      }
-    ],
-    "postedAt": "2026-12-21T20:47:44.000Z",
-    "firstSeenAt": "2026-12-12T23:19:20.628Z",
-    "recommendedCv": {
-      "id": "warehouse",
-      "cvCode": "CV 04",
-      "label": "Warehouse / Estoque",
-      "cvFile": "CV_04_Warehouse_Estoque_PT.md",
-      "matchedKeywords": [
-        "warehouse",
-        "stock",
-        "picking",
-        "general operative"
-      ]
-    },
-    "secondaryCv": null,
-    "alerts": [
-      {
-        "id": "experience",
-        "level": "medium",
-        "label": "Pede muita experiência",
-        "detail": "Pede vários anos de experiência ou função de liderança."
-      },
-      {
-        "id": "certificate-hard",
-        "level": "high",
-        "label": "Exige licença/certificado: Empilhadeira (Forklift)",
-        "detail": "Esta vaga pede um documento ou licença específica que precisa ter antes de trabalhar: Empilhadeira (Forklift)."
-      },
-      {
-        "id": "manual-handling",
-        "level": "info",
-        "label": "Pede Manual Handling (curso rápido)",
-        "detail": "É um curso curto e comum na Irlanda que dá para fazer online em poucas horas."
-      }
-    ],
-    "specificRequirements": [
-      "Empilhadeira (Forklift)"
-    ],
-    "positives": [
-      "Part-time / Flexível"
-    ],
-    "fitScore": 49,
-    "fitTier": "low",
-    "fitLabel": "Ver requisitos",
-    "isNewToday": false
-  },
-  {
     "id": "e604c31e3198",
     "title": "Deli Assistant",
     "company": "Greenergy",
@@ -1810,6 +1663,69 @@
       "Temporária / Evento"
     ],
     "fitScore": 45,
+    "fitTier": "low",
+    "fitLabel": "Ver requisitos",
+    "isNewToday": false
+  },
+  {
+    "id": "d5628d62165a",
+    "title": "General operative",
+    "company": "Noel Group",
+    "rawLocation": "Cork, County Cork",
+    "locationLabel": "Região de Cork",
+    "town": "cork",
+    "zone": "county",
+    "salary": "€29,432 - €31,512 per annum",
+    "contractType": "FULL_TIME",
+    "schedule": "flexible",
+    "description": "Noel Group are looking for Full Time General Operatives for a day shift in Ballincollig, Cork.\n\nRequirements\n\n• Manual Handing training\n• Must have 6 months of general operative experience.\n• Experience working in a busy environment and meeting targets.\n• Must be available weekends.\n• A valid driving licence is essential.\n• Fluent English and strong communication skills is required.\n\nBenefits\n\n• Upskilling throughout the Warehouse\n• Yearly Pay Scale Increase\n• Guaranteed full week Roster in advance\n• Paid Breaks with canteen area available\n\nShift :\n\n• Day shift Monday to Friday\n\nSkills:\nTime management organisation general warehouse",
+    "qualifications": [],
+    "benefits": [],
+    "isEnriched": true,
+    "url": "https://www.jobs.ie/job/general-operative/noel-group-job108489266",
+    "sources": [
+      {
+        "name": "Jobs.ie",
+        "url": "https://www.jobs.ie/job/general-operative/noel-group-job108489266"
+      },
+      {
+        "name": "Talent.com",
+        "url": "https://ie.talent.com/view?id=624433717787173774"
+      }
+    ],
+    "postedAt": "2026-12-21T20:47:44.000Z",
+    "firstSeenAt": "2026-12-27T14:44:40.003Z",
+    "recommendedCv": {
+      "id": "warehouse",
+      "cvCode": "CV 04",
+      "label": "Warehouse / Estoque",
+      "cvFile": "CV_04_Warehouse_Estoque_PT.md",
+      "matchedKeywords": [
+        "warehouse",
+        "general operative"
+      ]
+    },
+    "secondaryCv": null,
+    "alerts": [
+      {
+        "id": "driving",
+        "level": "high",
+        "label": "Exige carro / CNH",
+        "detail": "A vaga cita carteira de motorista ou carro próprio."
+      },
+      {
+        "id": "english",
+        "level": "high",
+        "label": "Inglês avançado",
+        "detail": "A vaga pede inglês fluente ou avançado."
+      }
+    ],
+    "specificRequirements": [],
+    "positives": [
+      "Part-time / Flexível",
+      "Fins de semana / Turnos"
+    ],
+    "fitScore": 39,
     "fitTier": "low",
     "fitLabel": "Ver requisitos",
     "isNewToday": false
@@ -2074,7 +1990,7 @@
       },
       {
         "name": "Talent.com",
-        "url": "https://ie.talent.com/view?id=574744306648027042"
+        "url": "https://ie.talent.com/view?id=650682096925739522"
       },
       {
         "name": "LinkedIn",
