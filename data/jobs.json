@@ -109,6 +109,51 @@
     "isNewToday": false
   },
   {
+    "id": "95056de2b07c",
+    "title": "Housekeeping Assistant",
+    "company": "Fernhill House Hotel & Gardens",
+    "rawLocation": "County Cork",
+    "locationLabel": "Região de Cork",
+    "town": "cork",
+    "zone": "county",
+    "salary": "€16.00 per hour",
+    "contractType": "FULL_TIME",
+    "schedule": "flexible",
+    "description": "Fernhill Hotel & Estate are currently recruiting for 2 x Full Time Housekeeping Assistants for our busy accommodation department.\n\nFull Time - 40 Hours per week - 5 Days per week\n\nExperience required\n\nEligible to live and work in Ireland\n\nYear Round Employment\n\nStaff Meals Provided\n\nWeekend work is part of this role\n\nStaff Accommodation available for the right candidate €500 per month including all utilities\n\nThe location is Clonakilty, Co. Cork\n\n.\n\nExpected Start Date:  As soon as possible\n\nSkills:\nHospitality Hotel Cleaning Accommodation Housekeeping",
+    "qualifications": [],
+    "benefits": [],
+    "isEnriched": true,
+    "url": "https://www.jobs.ie/job/housekeeping-assistant/fernhill-house-hotel-gardens-job108508781",
+    "sources": [
+      {
+        "name": "Jobs.ie",
+        "url": "https://www.jobs.ie/job/housekeeping-assistant/fernhill-house-hotel-gardens-job108508781"
+      }
+    ],
+    "postedAt": "2026-12-28T10:10:42.227Z",
+    "firstSeenAt": "2026-12-28T18:03:55.897Z",
+    "recommendedCv": {
+      "id": "housekeeper",
+      "cvCode": "CV 03",
+      "label": "Housekeeper (Hotel/Arrumação)",
+      "cvFile": "CV_03_Housekeeper_PT.md",
+      "matchedKeywords": [
+        "housekeeping"
+      ]
+    },
+    "secondaryCv": null,
+    "alerts": [],
+    "specificRequirements": [],
+    "positives": [
+      "Part-time / Flexível",
+      "Fins de semana / Turnos"
+    ],
+    "fitScore": 89,
+    "fitTier": "high",
+    "fitLabel": "Alta chance",
+    "isNewToday": true
+  },
+  {
     "id": "211a9ad58192",
     "title": "Cleaning Operative",
     "company": "Apleona Ireland",
@@ -407,73 +452,6 @@
     "isNewToday": false
   },
   {
-    "id": "45f0d691d3ae",
-    "title": "Part Time Household/cleaner",
-    "company": "Darraglynn Nursing Home",
-    "rawLocation": "Douglas, County Cork",
-    "locationLabel": "Douglas · Cork City",
-    "town": "douglas",
-    "zone": "city",
-    "salary": "€15.50 an hour",
-    "contractType": "Permanent, Part-time",
-    "schedule": "part-time",
-    "description": "Darraglynn Nursing Home is a purpose-built facility in Douglas, Cork. We care for 26 residents in our single-story building, set in mature landscaped gardens. We are currently looking for someone reliable and flexible to join our household team.\n\nWhat we offer:\n\n· Comprehensive induction training\n\n· Continuous training and development\n\n· Working in a friendly environment\n\n· Garda Vetting\n\nRole description:\n\nWe are seeking someone to work primarily in conjunction with the cleaning team, deep cleaning different areas of the building on a weekly basis. From time to time, the candidate will be required to cover holidays.\n\nAs such, full flexibility is required.\n\nCleaning;\n\n• Deep cleaning of all communal areas and residents’ bedrooms\n• Maintaining a high standard of cleanliness and hygiene throughout the home\n• Taking responsibility for safe use of cleaning products\n• Following infection prevention and control guidelines and procedures\n• Showing understanding and respect towards all residents and relatives\n\nRequirements:\n\n• Availability to work flexible days, including weekends\n• Cleaning experience in healthcare setting preferrable but not essential\n• Willing to participate in mandatory training (Infection Prevention and Control, Safeguarding Vulnerable Adults, etc)\n• Be able to work as part of a team and on their own initiative\n\nJob Types: Part-time, Permanent\n\nPay: €15.50 per hour\n\nBenefits:\n\n• Company pension\n• Employee discount\n• On-site parking\n\nWork authorisation:\n\n• Ireland (required)\n\nWork Location: In person",
-    "qualifications": [
-      "House cleaning assistance",
-      "Care home",
-      "Infection control",
-      "Infection prevention and control standards",
-      "Deep cleaning tasks",
-      "Commercial cleaning"
-    ],
-    "benefits": [
-      "Company pension",
-      "Employee discount",
-      "On-site parking"
-    ],
-    "isEnriched": true,
-    "url": "https://www.simplyhired.ie/job/W81LceO0oeD-pGQOaqQEQOo3hIml8REJbNTsEk9sWc4DZhbPsYYJqw",
-    "sources": [
-      {
-        "name": "SimplyHired.ie",
-        "url": "https://www.simplyhired.ie/job/W81LceO0oeD-pGQOaqQEQOo3hIml8REJbNTsEk9sWc4DZhbPsYYJqw"
-      }
-    ],
-    "postedAt": "2026-12-14T15:06:53.011Z",
-    "firstSeenAt": "2026-12-16T03:05:37.519Z",
-    "recommendedCv": {
-      "id": "cleaner",
-      "cvCode": "CV 01",
-      "label": "Cleaner (Limpeza)",
-      "cvFile": "CV_01_Cleaner_General_Cleaner_PT.md",
-      "matchedKeywords": [
-        "cleaner",
-        "cleaning",
-        "hygiene"
-      ]
-    },
-    "secondaryCv": null,
-    "alerts": [
-      {
-        "id": "certificate",
-        "level": "medium",
-        "label": "Requisito específico: Garda Vetting (antecedentes)",
-        "detail": "A vaga menciona um requisito ou curso específico: Garda Vetting (antecedentes)."
-      }
-    ],
-    "specificRequirements": [
-      "Garda Vetting (antecedentes)"
-    ],
-    "positives": [
-      "Part-time / Flexível",
-      "Fins de semana / Turnos"
-    ],
-    "fitScore": 87,
-    "fitTier": "high",
-    "fitLabel": "Alta chance",
-    "isNewToday": false
-  },
-  {
     "id": "118116380192",
     "title": "Kitchen Porter | Tradehouse Central",
     "company": "Tradehouse Central Bar & Kitchen",
@@ -706,52 +684,6 @@
         "detail": "É um curso curto e comum na Irlanda que dá para fazer online em poucas horas."
       }
     ],
-    "specificRequirements": [],
-    "positives": [
-      "Part-time / Flexível"
-    ],
-    "fitScore": 85,
-    "fitTier": "high",
-    "fitLabel": "Alta chance",
-    "isNewToday": false
-  },
-  {
-    "id": "b063c4481b85",
-    "title": "Cleaner",
-    "company": "OCS",
-    "rawLocation": "Cork, County Cork, Ireland",
-    "locationLabel": "Região de Cork",
-    "town": "cork",
-    "zone": "county",
-    "salary": "",
-    "contractType": "Full-time",
-    "schedule": "flexible",
-    "description": "About The Role:\n\nAs a Cleaner at OCS, you will play a crucial role in providing safe, clean environments in which our customers can thrive in their workspaces.\n\nBenefits for working with us:\n\n• Free Online Doctor Consultations via Web-doctor\n• Competitive Salary\n• Contributory Pension after qualifying period\n• 21 Days Annual Leave increasing with service to 26 Days\n• Additional Leave Day on your Birthday after 1 year service\n• Staff Benefits/Discount Programme\n• Employee Assistance Programme\n• Training and Development Opportunities\n• Free onsite Parking\n\nYour key responsibilities will include, but are not limited to:\n\n• Tidying up work areas, cleaning floors and communal areas.\n• Vacuuming, sweeping, mopping, emptying bins and other tasks as required.\n• You may come into regular contact with customers so you must be able to assist them if needed.\n• You must complete all relevant Health & Safety records and attend training courses when needed.\n\nThe ideal candidate should meet the following criteria:\n\n• You must have Right to Work in the EU\n• A background in cleaning would be advantageous.\n• Attention to detail and thoroughness in completing tasks.\n\nAbout The Company:\n\nOCS UK & Ireland is a leading facilities management company with 50,000+ colleagues and a turnover in excess of £2bn. We deliver innovative, award-winning services within facilities management, hard services, cleaning, security and catering.\n\nOur mission is to make people and places the best they can be for our colleagues, customers and the communities we serve. Our commitment to doing business the right way is rooted in our TRUE values - Trust, Respect, Unity, and Empowerment.\n\nWhy Work for OCS?\n\n✅ Award-Winning Employer : Ranked 36th on Glassdoor’s Best Companies to Work For 2025 — we value and motivate our people.\n\n🚀 Digital Learning : The OCS Academy offers digital courses and resources to help you build skills and grow your career.\n\n🙂 Retail Perks With our Hapi app, you can gain access to exclusive discounts, rewards and wellbeing resources.\n\n📝 Professional Growth : 600+ live learners across UK&I — Empowering colleagues with further development and qualifications!\n\n💰 Flexible Pay : Access a portion of earned wages before payday with our Wagestream App! (Contract Specific)\n\nHow to Apply:\n\nIf you are interested in joining a business that encourages professional development, career progression and the chance to work with inspirational people then please click apply and register your interest! You can also sign up to our job alerts when registering which will notify you when other suitable vacancies are available.\n\nWe are an equal opportunities employer and rely on a diverse workforce with a broad range of knowledge, skills, and backgrounds to deliver our goals. We offer an inclusive and welcoming environment and actively encourage applications from all individuals regardless of race, gender, nationality, religion, sexual orientation, disability, or age.",
-    "qualifications": [],
-    "benefits": [],
-    "isEnriched": true,
-    "url": "https://ie.linkedin.com/jobs/view/cleaner-at-ocs-4502216853",
-    "sources": [
-      {
-        "name": "LinkedIn",
-        "url": "https://ie.linkedin.com/jobs/view/cleaner-at-ocs-4502216853"
-      }
-    ],
-    "postedAt": "2026-12-14T00:00:00.000Z",
-    "firstSeenAt": "2026-12-21T22:41:40.900Z",
-    "recommendedCv": {
-      "id": "cleaner",
-      "cvCode": "CV 01",
-      "label": "Cleaner (Limpeza)",
-      "cvFile": "CV_01_Cleaner_General_Cleaner_PT.md",
-      "matchedKeywords": [
-        "cleaner",
-        "cleaning",
-        "facilities"
-      ]
-    },
-    "secondaryCv": null,
-    "alerts": [],
     "specificRequirements": [],
     "positives": [
       "Part-time / Flexível"
@@ -1029,66 +961,6 @@
     ],
     "postedAt": "2026-12-17T12:59:30.084Z",
     "firstSeenAt": "2026-12-23T15:05:54.757Z",
-    "recommendedCv": {
-      "id": "cleaner",
-      "cvCode": "CV 01",
-      "label": "Cleaner (Limpeza)",
-      "cvFile": "CV_01_Cleaner_General_Cleaner_PT.md",
-      "matchedKeywords": [
-        "cleaner",
-        "cleaning",
-        "hygiene"
-      ]
-    },
-    "secondaryCv": null,
-    "alerts": [
-      {
-        "id": "experience",
-        "level": "medium",
-        "label": "Pede muita experiência",
-        "detail": "Pede vários anos de experiência ou função de liderança."
-      }
-    ],
-    "specificRequirements": [],
-    "positives": [
-      "Part-time / Flexível",
-      "Treinamento incluso",
-      "Fins de semana / Turnos"
-    ],
-    "fitScore": 78,
-    "fitTier": "high",
-    "fitLabel": "Alta chance",
-    "isNewToday": false
-  },
-  {
-    "id": "8de17e7c2ee2",
-    "title": "Cleaning Operative",
-    "company": "Cleaning Contractors Ltd.",
-    "rawLocation": "Midleton, County Cork",
-    "locationLabel": "Midleton · Região de Cork",
-    "town": "midleton",
-    "zone": "county",
-    "salary": "€14.80 an hour",
-    "contractType": "Part-time, Holidays",
-    "schedule": "part-time",
-    "description": "Job Title: Store Cleaner – Tesco Midleton\nHours: 20 hours per week (5 days a week, 4:00 AM – 8:00 AM) + additional cover shifts as needed\n\nAbout the Role:\nWe are looking for a reliable and detail-oriented Store Cleaner to join our team at Tesco Midleton. You will play a vital role in ensuring our store is spotless, safe, and welcoming for both customers and colleagues before the main trading day begins.\n\nKey Responsibilities:\n\n• Perform thorough cleaning duties across the sales floor, restrooms, colleague areas, and back-of-house spaces.\n• Operate cleaning machinery and use cleaning materials safely in line with health and safety guidelines.\n• Maintain high standards of hygiene and presentation throughout the store.\n• Report any maintenance issues or low stock of cleaning supplies to the supervisor\n\nWhat We’re Looking For:\n\n• Ability to work early morning shifts (4:00 AM – 8:00 AM, 5 days a week).\n• Flexibility to take on extra cover shifts for holidays or absences when required.\n• Strong attention to detail and pride in keeping workspaces clean and tidy.\n• Ability to work independently as well as part of a team.\n• Previous cleaning or retail experience is an advantage, though full training will be provided.\n\nPay: €14.80 per hour\n\nApplication question(s):\n\n• This position requires a 4am start time, can you do this?\n\nWork authorisation:\n\n• Ireland (preferred)\n\nLocation:\n\n• Midleton, County Cork (preferred)\n\nWork Location: In person",
-    "qualifications": [
-      "Floor cleaning",
-      "Machine operation",
-      "Grocery store",
-      "Bathroom cleaning"
-    ],
-    "benefits": [],
-    "isEnriched": true,
-    "url": "https://www.simplyhired.ie/job/KKOu7XPe0B7rqVFvhVftsDxey1N4HtPOgSLJ8s76aQ9oUk4oIZOPqw",
-    "sources": [
-      {
-        "name": "SimplyHired.ie",
-        "url": "https://www.simplyhired.ie/job/KKOu7XPe0B7rqVFvhVftsDxey1N4HtPOgSLJ8s76aQ9oUk4oIZOPqw"
-      }
-    ],
-    "postedAt": "2026-12-14T10:14:45.558Z",
-    "firstSeenAt": "2026-12-16T03:05:37.520Z",
     "recommendedCv": {
       "id": "cleaner",
       "cvCode": "CV 01",
@@ -1436,86 +1308,6 @@
       "Fins de semana / Turnos"
     ],
     "fitScore": 54,
-    "fitTier": "medium",
-    "fitLabel": "Boa chance",
-    "isNewToday": false
-  },
-  {
-    "id": "7237f42fa2a1",
-    "title": "BP - Yard/Warehouse Operative",
-    "company": "James Mc Mahon, Limited",
-    "rawLocation": "Carrigaline, County Cork",
-    "locationLabel": "Carrigaline · Região de Cork",
-    "town": "carrigaline",
-    "zone": "county",
-    "salary": "",
-    "contractType": "",
-    "schedule": "unknown",
-    "description": "We're Hiring! Yard &Warehouse Operative – New Carrigaline Branch\n\nJoin a team where your contribution truly matters.\n\nMcMahons Builders Providers has been at the heart of the Irish building industry for nearly 200 years. With a network of now 13 branches, a Truss Manufacturing plant, and three Hardwood & Sheet Material centres, we proudly serve trade professionals, DIY enthusiasts, and homeowners alike.\n\nOur Carrigaline branch is our newest, greenfield branch, giving you the opportunity to help shape it from day-1 as a hands-on Yard/Warehouse Operative in our team.\n\nWhat the Role Involves\n\nThis is a fast-paced role where no two days are the same. You’ll be a key part of the team, helping to keep our yard running smoothly and ensuring our internal customers receive the best service possible.\n\nYour responsibilities will include:\n\nUnloading deliveries of building materials and stock.\n\nPicking and preparing customer orders with care and efficiency.\n\nLoading delivery trucks for dispatch.\n\nKeeping the yard, warehouse, and shop clean, safe, and well-organised.\n\nWorking closely with your team across transport and sales to ensure excellent customer service.\n\nSupporting with stock checks, cycle counts, and general warehouse organisation.\n\nPitching in wherever needed to keep things moving – especially during busy periods.\n\nFollowing all safety procedures and operational standards.\n\nWhat We're Looking For\n\nWe’re not just hiring for skills – we’re hiring for attitude. If you’re someone who takes initiative, works well under pressure, and enjoys being part of a team that supports each other, we’d love to hear from you.\n\nIdeal candidates will have:\n\nA forklift licence (or a willingness to obtain one – training can be provided).\n\nPrevious experience in a yard or warehouse role.\n\nSome knowledge of building materials – or a genuine interest in learning.\n\nStrong customer service skills and a friendly, approachable manner.\n\nGood communication skills and a team-focused mindset.\n\nA proactive attitude and the flexibility to jump in wherever needed.\n\nBasic computer literacy.\n\nWhy Join McMahons?\n\nWe value our people and offer a supportive working environment with real opportunities to grow. Our benefits include:\n\nCompetitive pay and pension scheme\n\nEmployee referral bonus\n\nPaid maternity/paternity leave\n\nService awards and increased holiday entitlement\n\nHealth and wellness supports, including annual health checks and EAP\n\nBike to work scheme\n\nDeath in service benefit (eligibility criteria apply)\n\nFurther education and training support\n\nGenerous staff discount\n\nOn-site parking\n\nReady to build your future with McMahons?\n\nApply today and become part of a trusted name in building supplies – where teamwork, service, and a can-do attitude make all the difference.",
-    "qualifications": [
-      "Customer service",
-      "No degree",
-      "Warehouse",
-      "Cleaning",
-      "Warehouse experience",
-      "Computer skills",
-      "Communication skills",
-      "Forklift Licence",
-      "Cycle-counting stock management",
-      "Bike to work scheme",
-      "Organising storage areas",
-      "Receiving shipments",
-      "Home improvements store",
-      "Materials handling",
-      "Cross-functional collaboration",
-      "Picking & packing",
-      "Order picker",
-      "Load & unload",
-      "On-site parking"
-    ],
-    "benefits": [
-      "Employee assistance program",
-      "Referral programme",
-      "Bike to work scheme",
-      "On-site parking"
-    ],
-    "isEnriched": true,
-    "url": "https://www.simplyhired.ie/job/8ikZvaSTr4b47x6VewvgH-6-AckcgebIP9u5k3sNsi91q_YtD9-J6w",
-    "sources": [
-      {
-        "name": "SimplyHired.ie",
-        "url": "https://www.simplyhired.ie/job/8ikZvaSTr4b47x6VewvgH-6-AckcgebIP9u5k3sNsi91q_YtD9-J6w"
-      }
-    ],
-    "postedAt": "2026-12-14T16:48:02.647Z",
-    "firstSeenAt": "2026-12-16T03:05:37.523Z",
-    "recommendedCv": {
-      "id": "warehouse",
-      "cvCode": "CV 04",
-      "label": "Warehouse / Estoque",
-      "cvFile": "CV_04_Warehouse_Estoque_PT.md",
-      "matchedKeywords": [
-        "warehouse",
-        "stock",
-        "picker",
-        "picking",
-        "packing"
-      ]
-    },
-    "secondaryCv": null,
-    "alerts": [
-      {
-        "id": "certificate-hard",
-        "level": "high",
-        "label": "Exige licença/certificado: Empilhadeira (Forklift)",
-        "detail": "Esta vaga pede um documento ou licença específica que precisa ter antes de trabalhar: Empilhadeira (Forklift)."
-      }
-    ],
-    "specificRequirements": [
-      "Empilhadeira (Forklift)"
-    ],
-    "positives": [],
-    "fitScore": 52,
     "fitTier": "medium",
     "fitLabel": "Boa chance",
     "isNewToday": false
@@ -1990,7 +1782,7 @@
       },
       {
         "name": "Talent.com",
-        "url": "https://ie.talent.com/view?id=621532464886258692"
+        "url": "https://ie.talent.com/view?id=574744306648027042"
       },
       {
         "name": "LinkedIn",
