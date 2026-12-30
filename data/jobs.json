@@ -117,7 +117,7 @@
     "town": "fermoy",
     "zone": "county",
     "salary": "€16.75 per hour",
-    "contractType": "PART_TIME, CONTRACTOR",
+    "contractType": "part-time",
     "schedule": "part-time",
     "description": "Come work with us\n\nCircle K, Junction 14, M8, Gortore, Fermoy, Co. Cork, P61 HP52 is now hiring for a Part-time, Cleaner.\n\nThe Successful Candidate will:\n\n• Work on a 15-hour weekly contract (2 days per week).\n• Be fully flexible to work throughout the week.\n\nGreat Perks\n\n• Hourly rate of €16.75 per hour.\n• Discounted Miles fuel.\n• Free K Coffee & Sandwich/Salad during your shift.\n• Permanent contracts with guaranteed weekly hours.\n• 20 days holidays per year pro rata.\n• Flexible working hours from 1 to 5 shifts per week.\n• Health & Wellness initiatives.\n• Career Progression Opportunities.\n• Bike to work scheme.\n• Employee assistance programme.\n\nA Typical Day Our retail stores are busy and fast-paced, so we take great pride in keeping our stores clean, safe, and welcoming for customers and colleagues. A typical day as a Cleaner in Circle K might include:\n\n• Cleaning all areas of the store including customer areas, staff areas, restrooms, and back-of-house.\n• Ensuring hygiene and safety standards are consistently maintained.\n• Working both independently and as part of a supportive team.\n• Reporting any issues or maintenance needs to management.\n\nIf you're interested, then we're interested. Apply Now!\n\nTo be considered for this role you will be redirected to and must complete the application process on our careers page. To start the process, click the Apply button below to Login/Register.",
     "qualifications": [],
@@ -202,7 +202,7 @@
     "fitScore": 89,
     "fitTier": "high",
     "fitLabel": "Alta chance",
-    "isNewToday": true
+    "isNewToday": false
   },
   {
     "id": "211a9ad58192",
@@ -311,76 +311,6 @@
     "specificRequirements": [],
     "positives": [
       "Part-time / Flexível"
-    ],
-    "fitScore": 89,
-    "fitTier": "high",
-    "fitLabel": "Alta chance",
-    "isNewToday": false
-  },
-  {
-    "id": "39b6d02c6551",
-    "title": "Aircraft Cleaning Agent - PART TIME - IRE",
-    "company": "Swissport",
-    "rawLocation": "Cork, County Cork, Ireland",
-    "locationLabel": "Região de Cork",
-    "town": "cork",
-    "zone": "county",
-    "salary": "€16.29 an hour",
-    "contractType": "part-time",
-    "schedule": "part-time",
-    "description": "Overview:\n\nJob Title: Aircraft Cleaning Services\n\nCompany: Swissport\n\nLocation: Cork Airport\n\nContract Type: Fixed term (31st of october)\n\nHours: Part Time / 30 hours per week, between Monday – Sunday (shift work)\n\nSalary: 16.29 per hour\n\nAbout the Company:\n\nSwissport is an award winning, leading provider of ground and air cargo services, dedicated to delivering efficient and reliable solutions to airlines and airports worldwide.\n\nAbout the Role:\n\nAs an Aircraft Cleaning Agent with Swissport, you will play a pivotal role in ensuring the cleanliness and presentation of aircraft interiors, contributing to a positive passenger experience.\n\nWhat we offer\n\nAt Swissport, we recognise that our people are our greatest asset. We are committed to creating a supportive working environment where our colleagues can develop and grow. Depending on the location and vacancy, our offering may include:\n\nCompetitive pay\n\nComprehensive role-specific training\n\nAccess to our Employee Assistance Programme and wellbeing initiatives\n\nFree on-site parking while at work, where available\n\nCompany pension scheme with employer contributions\n\nOpportunities for career development and progression within Swissport and the wider aviation industry\n\nStay Connected\n\nAirports are busiest in summer, so our need for colleagues changes through the year. Swissport StayConnected is how we try to keep good people with us through the quieter winter months. At the end of the season, eligible colleagues may be offered a place on StayConnected. You'd stay employed on reduced hours over winter, keeping your airport pass, training and vetting valid, so you're ready to step straight back in when the next busy season starts. Places depend on business needs at each airport and on your performance and attendance, so they can't be guaranteed.\n\nResponsibilities:\n\nKey Responsibilities:\n\nThoroughly clean and sanitize aircraft interiors, including passenger seating areas, galleys, lavatories, and crew rest compartments.\n\nVacuum, sweep, mop, and disinfect floors to maintain cleanliness standards and ensure passenger safety and comfort.\n\nDispose of waste and hazardous materials in accordance with established procedures and safety regulations.\n\nRestock and replenish supplies such as towels, blankets, and toiletries as needed.\n\nPerform routine inspections to identify and report any maintenance issues or cleanliness concerns to the appropriate personnel.\n\nAdhere to all safety protocols, including the proper use of personal protective equipment (PPE) and chemical handling procedures.\n\nEnsure deployment of the environmental processes and procedures. Referring to the QHSE Manual.\n\nQualifications:\n\nQualifications:\n\nPrevious experience in aircraft cleaning or janitorial services is preferred but not required.\n\nAttention to detail and a commitment to maintaining high cleanliness standards.\n\nAbility to work efficiently in a fast-paced and physically demanding environment.\n\nStrong communication skills and the ability to work effectively as part of a team.\n\nFlexibility to work a variety of shifts, including early mornings, evenings, weekends, and holidays.\n\nSwissport is an equal opportunity employer committed to diversity and inclusion in the workplace.",
-    "qualifications": [
-      "No degree",
-      "Communication skills",
-      "Chemical handling safety procedures",
-      "Sanitising surfaces",
-      "Mops",
-      "Personal protective equipment (PPE) adherence",
-      "Proper waste disposal",
-      "Company pension",
-      "Airport",
-      "Deep cleaning tasks",
-      "Safety equipment",
-      "Stocking",
-      "Vacuum cleaners",
-      "Fixed term",
-      "Bathroom cleaning",
-      "On-site parking"
-    ],
-    "benefits": [
-      "Employee assistance program",
-      "Company pension",
-      "On-site parking"
-    ],
-    "isEnriched": true,
-    "url": "https://ie.linkedin.com/jobs/view/aircraft-cleaning-agent-part-time-ire-at-swissport-4501816078",
-    "sources": [
-      {
-        "name": "LinkedIn",
-        "url": "https://ie.linkedin.com/jobs/view/aircraft-cleaning-agent-part-time-ire-at-swissport-4501816078"
-      },
-      {
-        "name": "SimplyHired.ie",
-        "url": "https://www.simplyhired.ie/job/Ws1Z59ynRd-Q-u2_Ln32Nj1-3BcRsj2_4fT6_I-60W8tLqLrTvJo-g"
-      }
-    ],
-    "postedAt": "2026-12-16T01:33:53.074Z",
-    "firstSeenAt": "2026-12-16T03:05:37.513Z",
-    "recommendedCv": {
-      "id": "cleaner",
-      "cvCode": "CV 01",
-      "label": "Cleaner (Limpeza)",
-      "cvFile": "CV_01_Cleaner_General_Cleaner_PT.md",
-      "matchedKeywords": [
-        "cleaning"
-      ]
-    },
-    "secondaryCv": null,
-    "alerts": [],
-    "specificRequirements": [],
-    "positives": [
-      "Part-time / Flexível",
-      "Fins de semana / Turnos"
     ],
     "fitScore": 89,
     "fitTier": "high",
@@ -564,62 +494,6 @@
     },
     "secondaryCv": null,
     "alerts": [],
-    "specificRequirements": [],
-    "positives": [
-      "Part-time / Flexível"
-    ],
-    "fitScore": 85,
-    "fitTier": "high",
-    "fitLabel": "Alta chance",
-    "isNewToday": false
-  },
-  {
-    "id": "80a39642e617",
-    "title": "Cleaner (part-time)",
-    "company": "PJ Facilities ltd",
-    "rawLocation": "Carrigaline, County Cork",
-    "locationLabel": "Carrigaline · Região de Cork",
-    "town": "carrigaline",
-    "zone": "county",
-    "salary": "From €15 an hour",
-    "contractType": "Permanent, Part-time",
-    "schedule": "part-time",
-    "description": "We need an experienced energetic person who can work by themselves and work as part of a team. The candidate needs to have a good knowledge of cleaning and is self motivated and can help us cater to our clients needs.\n\nPay: From €15.00 per hour\n\nApplication question(s):\n\n• Do you have a manual handling cert in date?\n\nLanguage:\n\n• English to a good standard (required)\n\nLocation:\n\n• Carrigaline, County Cork (preferred)\n\nWork Location: In person",
-    "qualifications": [
-      "Manual Handling Certificate",
-      "English",
-      "Cleaning"
-    ],
-    "benefits": [],
-    "isEnriched": true,
-    "url": "https://www.simplyhired.ie/job/cjC_si43dus01zfKT1Dklmi2zwZ_8so3OANRkifdV3QZrUE2hAtQRQ",
-    "sources": [
-      {
-        "name": "SimplyHired.ie",
-        "url": "https://www.simplyhired.ie/job/cjC_si43dus01zfKT1Dklmi2zwZ_8so3OANRkifdV3QZrUE2hAtQRQ"
-      }
-    ],
-    "postedAt": "2026-12-16T07:58:10.554Z",
-    "firstSeenAt": "2026-12-17T19:51:13.946Z",
-    "recommendedCv": {
-      "id": "cleaner",
-      "cvCode": "CV 01",
-      "label": "Cleaner (Limpeza)",
-      "cvFile": "CV_01_Cleaner_General_Cleaner_PT.md",
-      "matchedKeywords": [
-        "cleaner",
-        "cleaning"
-      ]
-    },
-    "secondaryCv": null,
-    "alerts": [
-      {
-        "id": "manual-handling",
-        "level": "info",
-        "label": "Pede Manual Handling (curso rápido)",
-        "detail": "É um curso curto e comum na Irlanda que dá para fazer online em poucas horas."
-      }
-    ],
     "specificRequirements": [],
     "positives": [
       "Part-time / Flexível"
@@ -1769,120 +1643,6 @@
     "positives": [
       "Fins de semana / Turnos"
     ],
-    "fitScore": 10,
-    "fitTier": "low",
-    "fitLabel": "Ver requisitos",
-    "isNewToday": false
-  },
-  {
-    "id": "4e6abd2518c3",
-    "title": "Social Media Executive",
-    "company": "Kearys Motor Group",
-    "rawLocation": "Cork, County Cork, Ireland",
-    "locationLabel": "Região de Cork",
-    "town": "cork",
-    "zone": "county",
-    "salary": "",
-    "contractType": "Full-time",
-    "schedule": "full-time",
-    "description": "Company Overview\n\nKeary’s Motor Group is Ireland’s largest family-owned motor group, with 18 dealerships in Dublin, Cork, Galway and Limerick. Our people come first, as we strive to recruit and retain the best people to meet our customers’ high expectations when buying and servicing their car, bike or van from Kearys.\n\nWith award-winning sales staff, dedicated financial advisors, a superb aftersales department, and a first-class business development centre, we are passionate about providing exemplary customer care. Working as a team we strive to achieve exceptional standards in this area, placing a strong emphasis on staff training, together with considerable facility development, which remains on-going.\n\nKearys Motor Group’s dedication to excellence and its strong reputation as an outstanding employer are perfectly aligned with the company’s core values – The Keary Way. The Keary Way comprises of three core pillars: People First, Customer Driven, and Professional.\n\nRole Overview\n\nKearys Motor Group is looking for top calibre candidates to join its winning team. We are currently seeking to recruit a full-time Social Media Executive to join our dynamic, growing team based in Kearys Kinsale Road, Cork. This is a hands-on role for a creative, camera-confident individual who will be the face and voice of Kearys across our social channels.\n\nLooking to move your career into next gear? Apply today to be a part of our success story.\n\nRole Responsibilities:\n\n• Present on camera, including model walkarounds, offer explainers, EV and finance Q&As, showroom tours, and staff and customer stories. Comfortable appearing on camera is a must.\n• Shoot and edit high-quality short-form video and photography for Instagram, TikTok, Facebook, YouTube and LinkedIn, ensuring on-brand storytelling.\n• Own the content calendar and execution across all social media channels, ensuring regular, engaging, and relevant communication to grow online presence and community interaction.\n• Manage comments and messages across our channels, responding promptly and building trust in the Kearys brand.\n• Bring fresh ideas and creative concepts to every campaign, identifying new formats, trends and collaborations.\n• Design engaging graphics in Canva or Adobe for social media, events, local press and radio.\n• Capture content at marketing events including product launches, sales events, open days and sponsorship partnerships.\n• Work closely with OEMs to deliver content that is aligned with brand guidelines.\n• Support paid social campaigns on Meta and TikTok with creative assets and performance optimisation.\n• Deliver monthly performance reports on reach, engagement, follower growth and social leads, uncovering opportunities for improvement.\n• Leverage AI tools to enhance content creation and efficiency, and monitor emerging social media and AI trends.\n• Ensure all content complies with OEM brand guidelines, advertising standards and GDPR.\n• Support the sales, aftersales and business development teams with tailored social content as required.\n\nRole Requirements:\n\n• Comfortable and confident on camera, in both recorded and live video.\n• Minimum of 2 years' experience creating social media content for a brand, agency or personal channels.\n• A portfolio of previous work, including video content.\n• Strong short-form video editing skills using CapCut, Premiere Pro or similar.\n• Proficiency in Canva and/or Adobe (Photoshop, Lightroom).\n• Hands-on experience with META Business Suite and TikTok, with a working knowledge of paid social.\n• Creative thinking, with a passion for fresh ideas and staying updated on social media trends.\n• Some experience using AI tools for content creation.\n• Excellent written and verbal communication skills.\n• Strong organisational skills with a high attention to detail and the ability to meet tight deadlines.\n• Full clean driver's licence is required.\n• An interest in the automotive industry and a qualification in Marketing, Media or a related field is desirable.\n\nHow to Apply: Interested candidates should submit their CV, a link to their portfolio and a short video of themselves on camera, along with a cover letter outlining their relevant experience and why they are the ideal candidate for this role.\n\nBenefits\n\n• 31 Days Paid Leave (inclusive of public holidays)\n• Company Pension\n• Healthcare Scheme\n• Employee Volunteer Day\n• 2 Company Days\n• Bike to Work Scheme\n• Referral Bonus\n• Milestone Programme\n• Professional & Personal Development\n• Rewards & Recognition\n• Employee Wellbeing Programme\n• 24/7 Employee Assistance Programme\n• Death in Service Benefit\n• Long Term Disability Scheme\n• Tax Saver scheme\n• Employee Recognition Programme\n• Sports and Social Club\n\n#INDMP",
-    "qualifications": [
-      "Marketing",
-      "Writing skills",
-      "Organisational skills",
-      "Communication skills",
-      "LinkedIn",
-      "Photography",
-      "Customer communication",
-      "Tax Saver Scheme",
-      "Sales support",
-      "Report writing",
-      "Customer relationship building",
-      "YouTube",
-      "Adobe Lightroom",
-      "Report generation",
-      "Facebook Advertising",
-      "Engagement-boosting social media campaigns",
-      "Branding consistency",
-      "Performance reporting",
-      "Video marketing",
-      "Customer enquiry handling",
-      "Graphic design",
-      "Bike to work scheme",
-      "Adobe Premiere Pro",
-      "Canva",
-      "General Data Protection Regulation (GDPR)",
-      "Photo editing",
-      "Customer service through social media",
-      "Company pension",
-      "Customer engagement",
-      "Brand storytelling",
-      "Product demos",
-      "Content scheduling",
-      "TikTok",
-      "Facebook",
-      "Product demonstrations",
-      "Car dealership",
-      "Instagram",
-      "Video editing"
-    ],
-    "benefits": [
-      "Annual leave",
-      "Employee assistance program",
-      "Referral programme",
-      "Tax Saver Scheme",
-      "Bike to work scheme",
-      "Company pension"
-    ],
-    "isEnriched": true,
-    "url": "https://ie.linkedin.com/jobs/view/social-media-executive-at-kearys-motor-group-4502127374",
-    "sources": [
-      {
-        "name": "LinkedIn",
-        "url": "https://ie.linkedin.com/jobs/view/social-media-executive-at-kearys-motor-group-4502127374"
-      },
-      {
-        "name": "SimplyHired.ie",
-        "url": "https://www.simplyhired.ie/job/UTRtbCacVn9T-AKqZearg6PiI3ut4wmokRM14L9KvRqwb_kP4_16PA"
-      }
-    ],
-    "postedAt": "2026-12-16T00:00:00.000Z",
-    "firstSeenAt": "2026-12-16T03:05:37.526Z",
-    "recommendedCv": {
-      "id": "marketing-creative",
-      "cvCode": "Portfólio / Criativo",
-      "label": "Design / Social / Vídeo",
-      "cvFile": "CV + Portfólio (Design / Social Media / Vídeo)",
-      "matchedKeywords": [
-        "graphic design",
-        "social media",
-        "content creation",
-        "tiktok"
-      ]
-    },
-    "secondaryCv": null,
-    "alerts": [
-      {
-        "id": "driving",
-        "level": "high",
-        "label": "Exige carro / CNH",
-        "detail": "A vaga cita carteira de motorista ou carro próprio."
-      },
-      {
-        "id": "experience",
-        "level": "medium",
-        "label": "Pede muita experiência",
-        "detail": "Pede vários anos de experiência ou função de liderança."
-      },
-      {
-        "id": "full-time-only",
-        "level": "medium",
-        "label": "Aparece como Full-time",
-        "detail": "Verifique se aceitam estudante ou se o horário bate com o seu."
-      }
-    ],
-    "specificRequirements": [],
-    "positives": [],
     "fitScore": 10,
     "fitTier": "low",
     "fitLabel": "Ver requisitos",
