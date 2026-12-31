@@ -157,7 +157,7 @@
     "fitScore": 89,
     "fitTier": "high",
     "fitLabel": "Alta chance",
-    "isNewToday": true
+    "isNewToday": false
   },
   {
     "id": "95056de2b07c",
@@ -603,7 +603,7 @@
     "fitScore": 82,
     "fitTier": "high",
     "fitLabel": "Alta chance",
-    "isNewToday": true
+    "isNewToday": false
   },
   {
     "id": "c69c928f446b",
@@ -647,137 +647,6 @@
     "alerts": [],
     "specificRequirements": [],
     "positives": [
-      "Fins de semana / Turnos"
-    ],
-    "fitScore": 78,
-    "fitTier": "high",
-    "fitLabel": "Alta chance",
-    "isNewToday": false
-  },
-  {
-    "id": "f8aea7a7a073",
-    "title": "DOC Evening Cleaner",
-    "company": "Sodexo",
-    "rawLocation": "Ringaskiddy, County Cork",
-    "locationLabel": "Ringaskiddy · Região de Cork",
-    "town": "ringaskiddy",
-    "zone": "county",
-    "salary": "€14.80 an hour",
-    "contractType": "Part-time",
-    "schedule": "part-time",
-    "description": "Job Introduction\n\nDOC Evening Cleaner\n\nRingaskiddy, Co. Cork – Part time\n\nPermanent, part-time position\n\n25 hours per week\n\nMostly Monday to Friday\n\nTypically 4:30pm – 9:30pm\n\n€14.80 per hour\n\nOn-site parking\n\nAccess to Sodexo Reward Hub\n\nOnline GP services\n\nTraining provided\n\nPlus our Sodexo employee benefits package\n\nMake a fresh start in a company that cares.\n\nJoin Sodexo as a DOC Evening Cleaner in Ringaskiddy, Co. Cork, and become part of a team dedicated to maintaining a clean, safe and welcoming environment. If you take pride in your work and have an eye for detail, we’d love to hear from you.\n\nWhat you'll do\n\nCarry out routine cleaning duties across designated areas of the facility.\n\nMaintain high standards of cleanliness, hygiene and presentation.\n\nVacuum, sweep, mop and disinfect surfaces.\n\nReplenish cleaning supplies and consumables as required.\n\nComplete cleaning records accurately and consistently.\n\nSafely handle cleaning products and equipment.\n\nFollow all health and safety procedures and site-specific cleaning protocols.\n\nReport any maintenance issues or potential hazards to your supervisor.\n\nWhat you'll bring\n\nPrevious cleaning experience would be advantageous, although training will be provided.\n\nExcellent attention to detail and pride in your work.\n\nA reliable, punctual and proactive approach.\n\nThe ability to work independently and as part of a team.\n\nGood communication and time management skills.\n\nA willingness to learn and follow established cleaning procedures.\n\nWhy Sodexo?:\n\nWorking with Sodexo is more than a job; it’s a chance to be part of something greater.\n\nBelong in a company and team that values you for you.\n\nAct with purpose and have an impact through your everyday actions.\n\nThrive in your own way.\n\nWe also offer a range of perks, rewards and benefits for our colleagues and their families:\n\nUnlimited access to an online platform offering wellbeing support\n\nAn extensive Employee Assistance Programme to help with everyday issues or life's larger problems, including legal and financial advice, support with work or personal issues impacting your wellbeing\n\nAccess to a 24hr virtual GP Service\n\nSodexo Discounts Scheme, offering great deals 24/7 across popular big-brand retailers\n\nSave for your future by becoming a member of the Pension Plan\n\nOpportunities to enable colleagues to grow and succeed throughout their career at Sodexo, including a variety of learning and development tools\n\nBike to Work Scheme to help colleagues to do their bit for the environment whilst keeping fit\n\nSodexo UK and Irelands enhanced benefits and leave policies\n\nA little more about Sodexo:\n\nAt Sodexo, our purpose is to create a better every day for everyone to build a better life for all. As the global leader in services that improve the Quality of Life, we operate in 55 countries, serving over 100million consumers each day through our unique combination of On-Site Food and FM Services, Benefits & Rewards Services and Personal & Home Services.\n\nWe are committed to being an inclusive employer. We are a forces friendly employer. We welcome and encourage applications from people with a diverse variety of experiences, backgrounds and identities. We encourage our employees to get involved with our Employee Networks such as Pride, Sodexo Parents & Carers, Sodexo Disability, Ability network, SoTogether, Generations and Origins.\n\nWe’re a Disability Confident Leader employer. We’re committed to changing attitudes towards disability, and making sure disabled people have the chance to fulfil their aspirations. We run a Disability Confident interview scheme for candidates with disabilities who meet the minimum selection criteria for the job.\n\nClick here to read more about what we do to promote an inclusive culture.\n\nReady to be part of something greater?\n\nJoin a team that values you for being you.\n\nSodexo reserves the right to close this advert early if we are in receipt of a high number of applications",
-    "qualifications": [
-      "Record-keeping",
-      "Workplace hazard reporting",
-      "Sanitising surfaces",
-      "Mops",
-      "Vacuum cleaners",
-      "Communication skills",
-      "Time management"
-    ],
-    "benefits": [
-      "Bike to work scheme",
-      "Employee assistance program",
-      "On-site parking"
-    ],
-    "isEnriched": true,
-    "url": "https://www.simplyhired.ie/job/NSxdEf8LT7JAY3XihmqltIRjhN6zv3P7yrNNxLEbAQoi0V7_P5vhTQ",
-    "sources": [
-      {
-        "name": "SimplyHired.ie",
-        "url": "https://www.simplyhired.ie/job/NSxdEf8LT7JAY3XihmqltIRjhN6zv3P7yrNNxLEbAQoi0V7_P5vhTQ"
-      }
-    ],
-    "postedAt": "2026-12-17T12:59:31.068Z",
-    "firstSeenAt": "2026-12-23T15:05:54.757Z",
-    "recommendedCv": {
-      "id": "cleaner",
-      "cvCode": "CV 01",
-      "label": "Cleaner (Limpeza)",
-      "cvFile": "CV_01_Cleaner_General_Cleaner_PT.md",
-      "matchedKeywords": [
-        "cleaner",
-        "cleaning",
-        "hygiene"
-      ]
-    },
-    "secondaryCv": null,
-    "alerts": [
-      {
-        "id": "experience",
-        "level": "medium",
-        "label": "Pede muita experiência",
-        "detail": "Pede vários anos de experiência ou função de liderança."
-      }
-    ],
-    "specificRequirements": [],
-    "positives": [
-      "Part-time / Flexível",
-      "Treinamento incluso",
-      "Fins de semana / Turnos"
-    ],
-    "fitScore": 78,
-    "fitTier": "high",
-    "fitLabel": "Alta chance",
-    "isNewToday": false
-  },
-  {
-    "id": "c488179712bc",
-    "title": "Lab Evening Cleaner",
-    "company": "Sodexo",
-    "rawLocation": "Ringaskiddy, County Cork",
-    "locationLabel": "Ringaskiddy · Região de Cork",
-    "town": "ringaskiddy",
-    "zone": "county",
-    "salary": "€14.80 an hour",
-    "contractType": "Part-time",
-    "schedule": "part-time",
-    "description": "Job Introduction\n\nLabs Evening Cleaner\n\nRingaskiddy, Co. Cork – Part time\n\nPermanent, part-time position\n\n25 hours per week\n\nMostly Monday to Friday\n\nTypically 4:30pm – 9:30pm\n\n€14.80 per hour\n\nOn-site parking\n\nAccess to Sodexo Reward Hub\n\nOnline GP services\n\nTraining provided\n\nPlus our Sodexo employee benefits package\n\nMake a fresh start in a company that cares.\n\nJoin Sodexo as a Labs Evening Cleaner in Ringaskiddy, Co. Cork, and play an important role in maintaining a safe, clean and hygienic laboratory environment. If you take pride in your work and have excellent attention to detail, we’d love to hear from you.\n\nWhat you'll do\n\nCarry out routine and specialist cleaning duties within designated laboratory areas.\n\nMaintain high standards of cleanliness and hygiene throughout the facility.\n\nFollow established cleaning procedures and site-specific protocols.\n\nComplete cleaning records accurately and consistently.\n\nSafely handle cleaning products, materials and equipment.\n\nEnsure compliance with all health and safety requirements.\n\nReport any maintenance issues or potential hazards to your supervisor.\n\nWhat you'll bring\n\nPrevious professional cleaning experience.\n\nExperience within a pharmaceutical or laboratory environment would be advantageous.\n\nExcellent attention to detail and high personal standards.\n\nThe ability to follow detailed procedures and instructions.\n\nA reliable, flexible and proactive approach to work.\n\nThe ability to work independently and as part of a team.\n\nA willingness to undertake training and development.\n\nWhy Sodexo?\n\nWorking with Sodexo is more than a job. It’s a chance to be part of something greater. You’ll belong in a company that values you for you, act with purpose and have an impact through your everyday actions, and thrive in your own way.\n\nIn addition, we offer:\n\nOn-site parking.\n\nAccess to our Sodexo Reward Hub, offering discounts and savings.\n\nAccess to online GP services.\n\nAn online platform offering mental health and wellbeing support.\n\nAn Employee Assistance Programme providing confidential advice and support.\n\nA company pension scheme.\n\nLearning and development opportunities to support your career progression.\n\nBike to Work Scheme.\n\nWe also offer a range of perks, rewards and benefits for our colleagues and their families:\n\nUnlimited access to an online platform offering wellbeing support\n\nAn extensive Employee Assistance Programme to help with everyday issues or life's larger problems, including legal and financial advice, support with work or personal issues impacting your wellbeing\n\nAccess to a 24hr virtual GP Service\n\nSodexo Discounts Scheme, offering great deals 24/7 across popular big-brand retailers\n\nSave for your future by becoming a member of the Pension Plan\n\nOpportunities to enable colleagues to grow and succeed throughout their career at Sodexo, including a variety of learning and development tools\n\nBike to Work Scheme to help colleagues to do their bit for the environment whilst keeping fit\n\nSodexo UK and Irelands enhanced benefits and leave policies\n\nA little more about Sodexo:\n\nAt Sodexo, our purpose is to create a better every day for everyone to build a better life for all. As the global leader in services that improve the Quality of Life, we operate in 55 countries, serving over 100million consumers each day through our unique combination of On-Site Food and FM Services, Benefits & Rewards Services and Personal & Home Services.\n\nWe are committed to being an inclusive employer. We are a forces friendly employer. We welcome and encourage applications from people with a diverse variety of experiences, backgrounds and identities. We encourage our employees to get involved with our Employee Networks such as Pride, Sodexo Parents & Carers, Sodexo Disability, Ability network, SoTogether, Generations and Origins.\n\nWe’re a Disability Confident Leader employer. We’re committed to changing attitudes towards disability, and making sure disabled people have the chance to fulfil their aspirations. We run a Disability Confident interview scheme for candidates with disabilities who meet the minimum selection criteria for the job.\n\nClick here to read more about what we do to promote an inclusive culture.\n\nReady to be part of something greater?\n\nJoin a team that values you for being you.\n\nSodexo reserves the right to close this advert early if we are in receipt of a high number of applications",
-    "qualifications": [
-      "Record-keeping",
-      "Workplace hazard reporting",
-      "Commercial cleaning"
-    ],
-    "benefits": [
-      "Bike to work scheme",
-      "Company pension",
-      "Employee assistance program",
-      "On-site parking"
-    ],
-    "isEnriched": true,
-    "url": "https://www.simplyhired.ie/job/AKapulcYu7Wx0QrLeGSgakdMqD0mPN7YYAHfxWrX3wUWJb7M1BmtUg",
-    "sources": [
-      {
-        "name": "SimplyHired.ie",
-        "url": "https://www.simplyhired.ie/job/AKapulcYu7Wx0QrLeGSgakdMqD0mPN7YYAHfxWrX3wUWJb7M1BmtUg"
-      }
-    ],
-    "postedAt": "2026-12-17T12:59:30.084Z",
-    "firstSeenAt": "2026-12-23T15:05:54.757Z",
-    "recommendedCv": {
-      "id": "cleaner",
-      "cvCode": "CV 01",
-      "label": "Cleaner (Limpeza)",
-      "cvFile": "CV_01_Cleaner_General_Cleaner_PT.md",
-      "matchedKeywords": [
-        "cleaner",
-        "cleaning",
-        "hygiene"
-      ]
-    },
-    "secondaryCv": null,
-    "alerts": [
-      {
-        "id": "experience",
-        "level": "medium",
-        "label": "Pede muita experiência",
-        "detail": "Pede vários anos de experiência ou função de liderança."
-      }
-    ],
-    "specificRequirements": [],
-    "positives": [
-      "Part-time / Flexível",
-      "Treinamento incluso",
       "Fins de semana / Turnos"
     ],
     "fitScore": 78,
@@ -845,6 +714,54 @@
     "fitTier": "medium",
     "fitLabel": "Boa chance",
     "isNewToday": false
+  },
+  {
+    "id": "cb77b0eb8a94",
+    "title": "Kitchen Porter for Scratch Bakery",
+    "company": "Bakestone Ltd.",
+    "rawLocation": "Killacloyne, County Cork, IE",
+    "locationLabel": "Região de Cork",
+    "town": "cork",
+    "zone": "county",
+    "salary": "",
+    "contractType": "",
+    "schedule": "unknown",
+    "description": "Kitchen Porter Wanted for Scratch Bakery\n\n(Monday to Friday- Daytime Hours!)\n\nWe're a small, passionate scratch bakery looking for an experienced Kitchen Porter to join our hardworking team.\n\nWhat You'll Do:\n\n• Keep our kitchen spotless and running smoothly\n• Support bakers with prep and clean-down\n• Manage deliveries and maintain organised storage\n• Be an essential part of a tight-knit morning team\n\nWho You Are:\n\n• Experienced in a fast-paced kitchen environment\n• An early riser\n• Super organised and reliable\n• Easy to get along with - team spirit is a must\n\nThis is a great role for someone who takes pride in their work and thrives in a calm, early-morning rhythm. If you love a clean kitchen and the smell of fresh bread, we'd love to hear from you.",
+    "qualifications": [],
+    "benefits": [],
+    "isEnriched": true,
+    "url": "https://ie.talent.com/view?id=614791419773001391",
+    "sources": [
+      {
+        "name": "Talent.com",
+        "url": "https://ie.talent.com/view?id=614791419773001391"
+      }
+    ],
+    "postedAt": "2026-12-30T21:08:05.000Z",
+    "firstSeenAt": "2026-12-31T15:37:42.646Z",
+    "recommendedCv": {
+      "id": "kitchen-porter",
+      "cvCode": "CV 02",
+      "label": "Kitchen Porter (Cozinha/Pratos)",
+      "cvFile": "CV_02_Kitchen_Porter_PT.md",
+      "matchedKeywords": [
+        "kitchen porter"
+      ]
+    },
+    "secondaryCv": {
+      "id": "housekeeper",
+      "cvCode": "CV 03",
+      "label": "Housekeeper (Hotel/Arrumação)"
+    },
+    "alerts": [],
+    "specificRequirements": [],
+    "positives": [
+      "Fins de semana / Turnos"
+    ],
+    "fitScore": 70,
+    "fitTier": "medium",
+    "fitLabel": "Boa chance",
+    "isNewToday": true
   },
   {
     "id": "1c26fa53d60d",
@@ -1323,92 +1240,6 @@
     "isNewToday": false
   },
   {
-    "id": "69b14f5fb1c5",
-    "title": "Forklift Driver / General Operative",
-    "company": "M.D. O'Shea and Sons",
-    "rawLocation": "Ballincollig, County Cork",
-    "locationLabel": "Ballincollig · Cork City",
-    "town": "ballincollig",
-    "zone": "city",
-    "salary": "€15–€16 an hour",
-    "contractType": "Permanent, Full-time",
-    "schedule": "full-time",
-    "description": "We are seeking an experienced forklift operator to join our team. The ideal candidate will have experience operating forklifts and be knowledgeable in material handling practices. The successful candidate will be responsible for moving and stacking materials, loading and unloading trucks and ensuring that all materials are handled safely and efficiently.\n\nResponsibilities:\n\nOperate forklifts to move, stack, load and unload materials\n\nEnsure that all materials are handled safely and efficiently, and follow established material handling procedures\n\nComplete required paperwork including delivery receipts.\n\nAssist with other tasks as needed, such as inventory management and general warehouse duties\n\nRequirements:\n\n• Valid forklift operator certification\n• Minimum of 2 years of experience operating forklifts in a warehouse or manufacturing environment\n• Ability to work in a fast-paced environment and handle multiple tasks simultaneously\n• Strong attention to detail and ability to follow established procedures\n• Good communication and interpersonal skills\n\nIf you’re interested in applying for this position, please submit your CV and any details outlining your qualifications and experience as a forklift operator.\n\nPay: €15.00-€16.00 per hour\n\nBenefits:\n\n• Bike to work scheme\n• Company events\n• Company pension\n• Employee assistance program\n• On-site parking\n• Sick pay\n\nWork Location: In person",
-    "qualifications": [
-      "Forklift",
-      "Warehouse",
-      "Warehouse experience",
-      "Communication skills",
-      "Record-keeping",
-      "Permanent",
-      "Forklift Licence",
-      "Industrial setting",
-      "Bike to work scheme",
-      "Company pension",
-      "Company events",
-      "Materials handling",
-      "Load & unload",
-      "On-site parking"
-    ],
-    "benefits": [
-      "Employee assistance program",
-      "Sick pay",
-      "Bike to work scheme",
-      "Company pension",
-      "Company events",
-      "On-site parking"
-    ],
-    "isEnriched": true,
-    "url": "https://www.simplyhired.ie/job/3fGF5IfOUYdd97dSZQyyaUkcvYhgUQB6n44MAaKvwailA8ifilgyiw",
-    "sources": [
-      {
-        "name": "SimplyHired.ie",
-        "url": "https://www.simplyhired.ie/job/3fGF5IfOUYdd97dSZQyyaUkcvYhgUQB6n44MAaKvwailA8ifilgyiw"
-      }
-    ],
-    "postedAt": "2026-12-17T13:33:56.078Z",
-    "firstSeenAt": "2026-12-17T19:51:13.949Z",
-    "recommendedCv": {
-      "id": "warehouse",
-      "cvCode": "CV 04",
-      "label": "Warehouse / Estoque",
-      "cvFile": "CV_04_Warehouse_Estoque_PT.md",
-      "matchedKeywords": [
-        "warehouse",
-        "general operative"
-      ]
-    },
-    "secondaryCv": null,
-    "alerts": [
-      {
-        "id": "experience",
-        "level": "medium",
-        "label": "Pede muita experiência",
-        "detail": "Pede vários anos de experiência ou função de liderança."
-      },
-      {
-        "id": "full-time-only",
-        "level": "medium",
-        "label": "Aparece como Full-time",
-        "detail": "Verifique se aceitam estudante ou se o horário bate com o seu."
-      },
-      {
-        "id": "certificate-hard",
-        "level": "high",
-        "label": "Exige licença/certificado: Empilhadeira (Forklift)",
-        "detail": "Esta vaga pede um documento ou licença específica que precisa ter antes de trabalhar: Empilhadeira (Forklift)."
-      }
-    ],
-    "specificRequirements": [
-      "Empilhadeira (Forklift)"
-    ],
-    "positives": [],
-    "fitScore": 32,
-    "fitTier": "low",
-    "fitLabel": "Ver requisitos",
-    "isNewToday": false
-  },
-  {
     "id": "da1aec25a3c5",
     "title": "Warehouse Associate",
     "company": "Failte Solar",
@@ -1582,7 +1413,7 @@
       },
       {
         "name": "Talent.com",
-        "url": "https://ie.talent.com/view?id=574744306648027042"
+        "url": "https://ie.talent.com/view?id=650682096925739522"
       },
       {
         "name": "LinkedIn",
