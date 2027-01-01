@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2027-01-01T15:58:45.054Z",
+  "updatedAt": "2027-01-01T21:45:22.880Z",
   "totalJobs": 22,
   "newsCount": 5,
   "newToday": 1,
@@ -30,9 +30,9 @@
       "name": "Talent.com Ireland",
       "requiresKey": false,
       "status": "ok",
-      "rawCount": 169,
-      "acceptedCount": 34,
-      "message": "34 vagas de Cork aproveitadas (de 169 lidas)"
+      "rawCount": 165,
+      "acceptedCount": 37,
+      "message": "37 vagas de Cork aproveitadas (de 165 lidas)"
     },
     {
       "id": "linkedin",
