@@ -60,55 +60,6 @@
     "isNewToday": false
   },
   {
-    "id": "159ead1dc8e6",
-    "title": "Cleaner",
-    "company": "The SpitJack",
-    "rawLocation": "Cork, County Cork",
-    "locationLabel": "Região de Cork",
-    "town": "cork",
-    "zone": "county",
-    "salary": "",
-    "contractType": "Permanent",
-    "schedule": "part-time",
-    "description": "The role;\n\nCleaner required for 3 hours per evening from 11pm to 2 am.\n\n6 shifts per week from Tuesday to Sunday.\n\nMust be available for an immediate start.",
-    "qualifications": [
-      "Cleaning"
-    ],
-    "benefits": [],
-    "isEnriched": true,
-    "url": "https://www.simplyhired.ie/job/NxQfMLdqLefjBlcyrlZHTG5ZZUfQq3LkbS3JFXZWJCI6TTD4h6GUUQ",
-    "sources": [
-      {
-        "name": "SimplyHired.ie",
-        "url": "https://www.simplyhired.ie/job/NxQfMLdqLefjBlcyrlZHTG5ZZUfQq3LkbS3JFXZWJCI6TTD4h6GUUQ"
-      }
-    ],
-    "postedAt": "2026-12-18T22:57:55.164Z",
-    "firstSeenAt": "2026-12-23T15:05:54.754Z",
-    "recommendedCv": {
-      "id": "cleaner",
-      "cvCode": "CV 01",
-      "label": "Cleaner (Limpeza)",
-      "cvFile": "CV_01_Cleaner_General_Cleaner_PT.md",
-      "matchedKeywords": [
-        "cleaner",
-        "cleaning"
-      ]
-    },
-    "secondaryCv": null,
-    "alerts": [],
-    "specificRequirements": [],
-    "positives": [
-      "Part-time / Flexível",
-      "Início imediato",
-      "Fins de semana / Turnos"
-    ],
-    "fitScore": 92,
-    "fitTier": "high",
-    "fitLabel": "Alta chance",
-    "isNewToday": false
-  },
-  {
     "id": "6b562dfb1c6b",
     "title": "Cleaner (Weekends)",
     "company": "Circle K Ireland Energy Group Limited",
@@ -625,7 +576,7 @@
     "fitScore": 70,
     "fitTier": "medium",
     "fitLabel": "Boa chance",
-    "isNewToday": true
+    "isNewToday": false
   },
   {
     "id": "cb77b0eb8a94",
@@ -721,83 +672,6 @@
     "specificRequirements": [],
     "positives": [],
     "fitScore": 70,
-    "fitTier": "medium",
-    "fitLabel": "Boa chance",
-    "isNewToday": false
-  },
-  {
-    "id": "20c1814a98c5",
-    "title": "Part-Time Kitchen Assistant & Kitchen Cleaner",
-    "company": "The Hungry B @ Barrett's Bar",
-    "rawLocation": "Ballinhassig, County Cork",
-    "locationLabel": "Ballinhassig · Região de Cork",
-    "town": "ballinhassig",
-    "zone": "county",
-    "salary": "€14.15–€16.00 an hour",
-    "contractType": "Part-time",
-    "schedule": "part-time",
-    "description": "​We are looking for a reliable and hands-on Kitchen Assistant to join our team at The Hungry B @ Barrett's Bar for an immediate start.\n\nWorking closely with our Head Chef, you will play a key role in keeping service running smoothly and leaving the kitchen spotless at the end of the shift.\n\n​~What You’ll Be Doing~\n​Supporting the Head Chef during service\n​Safe food handling and preparing/packaging food to high standards\n​General kitchen cleaning, sanitising, and closing down the kitchen after service\n​~Requirements~\n​Previous experience in food handling, packaging, and kitchen cleaning/close-down\n​Ability to work efficiently alongside the Head Chef HACCP knowledgeable. Fluent in English language.\n\n​**Own transport is needed (public transport/bus routes are not available or reliable for these shifts)**\n\n​Available for an immediate start\n​Available to work bank holidays\n\n~​Working Hours~\n​Thursday: 5:30 PM – approx. 9:30/10 PM\n​Friday & Saturday: 4:30 PM – approx. 9:30/10PM\n​Sunday: 3:30 PM – approx. 9:00/9.30PM\n\nThis role might suit a college student in the culinary arts or someone who has experience in the food industry.\n​Please send your CV to Barrettsbar109@gmail.com\n\nPay: €14.15-€16.00 per hour\n\nWork Location: In person",
-    "qualifications": [
-      "Kitchen health and safety standards",
-      "Food hygiene",
-      "English",
-      "Cleaning kitchen areas",
-      "Food safety sanitising procedures",
-      "HACCP",
-      "Packaging",
-      "Food industry",
-      "Food preparation"
-    ],
-    "benefits": [],
-    "isEnriched": true,
-    "url": "https://www.simplyhired.ie/job/kFaIlQMy9Cu5__hx1bdxIROZjwHQEZj6rPXI7T--xh3nbzRfsz2n1Q",
-    "sources": [
-      {
-        "name": "SimplyHired.ie",
-        "url": "https://www.simplyhired.ie/job/kFaIlQMy9Cu5__hx1bdxIROZjwHQEZj6rPXI7T--xh3nbzRfsz2n1Q"
-      }
-    ],
-    "postedAt": "2026-12-18T23:18:19.618Z",
-    "firstSeenAt": "2026-12-23T15:05:54.756Z",
-    "recommendedCv": {
-      "id": "cleaner",
-      "cvCode": "CV 01",
-      "label": "Cleaner (Limpeza)",
-      "cvFile": "CV_01_Cleaner_General_Cleaner_PT.md",
-      "matchedKeywords": [
-        "cleaner",
-        "cleaning",
-        "hygiene"
-      ]
-    },
-    "secondaryCv": {
-      "id": "kitchen-porter",
-      "cvCode": "CV 02",
-      "label": "Kitchen Porter (Cozinha/Pratos)"
-    },
-    "alerts": [
-      {
-        "id": "driving",
-        "level": "high",
-        "label": "Exige carro / CNH",
-        "detail": "A vaga cita carteira de motorista ou carro próprio."
-      },
-      {
-        "id": "certificate",
-        "level": "medium",
-        "label": "Requisito específico: HACCP / Higiene Alimentar",
-        "detail": "A vaga menciona um requisito ou curso específico: HACCP / Higiene Alimentar."
-      }
-    ],
-    "specificRequirements": [
-      "HACCP / Higiene Alimentar"
-    ],
-    "positives": [
-      "Part-time / Flexível",
-      "Início imediato",
-      "Fins de semana / Turnos"
-    ],
-    "fitScore": 58,
     "fitTier": "medium",
     "fitLabel": "Boa chance",
     "isNewToday": false
@@ -1235,7 +1109,7 @@
       },
       {
         "name": "Talent.com",
-        "url": "https://ie.talent.com/view?id=650682096925739522"
+        "url": "https://ie.talent.com/view?id=574744306648027042"
       },
       {
         "name": "LinkedIn",
